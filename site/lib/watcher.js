@@ -11,7 +11,7 @@ export const WATCHER = {
 };
 
 const SOURCE_TIER = {
-  submission: { points: 6, label: "Submitted site" },
+  submission: { points: 6, label: "User submission" },
   research: { points: 25, label: "Research organisation" },
   litigation: { points: 22, label: "Litigation outlet" },
   advocacy: { points: 18, label: "Advocacy organisation" },

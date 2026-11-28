@@ -311,7 +311,7 @@ export async function buildSignalFeed() {
   });
   if (submittedItems.length) {
     publishers.push({
-      publisher: "Submitted",
+      publisher: "User Submitted",
       kind: "submission",
       items: submittedItems.length,
       cleared: submittedItems.filter((item) => item.watcher.cleared).length,

@@ -41,7 +41,7 @@ bun site/verify-sources.js # check every feed, sample links, re-check dossier ci
 
 ## Submissions
 
-`POST /api/submit` takes a URL and a description, scores them with The Watcher immediately, and appends the entry to `site/data/submissions.json`. The next refresh merges submissions into the feed as rows published under the name Submitted, and scores them again alongside the feeds, where corroboration can move the number. A submission is held below the threshold until another publisher carries the same story, so a site cannot verify itself. The local server allows five submissions an hour per address and ignores the honeypot field. The static Worker returns 501 because it has no storage binding, so the form works where the local server runs and reports the limitation anywhere else.
+`POST /api/submit` takes a URL and a description, scores them with The Watcher immediately, and appends the entry to `site/data/submissions.json`. The next refresh merges submissions into the feed as rows carrying a User Submitted tag, with the site name in the publisher column, and scores them again alongside the feeds, where corroboration can move the number. A submission is held below the threshold until another publisher carries the same story, so a site cannot verify itself. The local server allows five submissions an hour per address and ignores the honeypot field. The static Worker returns 501 because it has no storage binding, so the form works where the local server runs and reports the limitation anywhere else.
 
 ## How an entry works
 

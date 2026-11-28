@@ -35,7 +35,7 @@ export function submissionToItem(entry) {
   return {
     title,
     url: entry.url,
-    publisher: "Submitted",
+    publisher: hostOf(entry.url),
     feedId: "submission",
     feedKind: "submission",
     published: entry.receivedAt || new Date().toISOString(),

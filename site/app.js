@@ -69,7 +69,7 @@ function visibleRows() {
   if (state.filter !== "ALL") rows = rows.filter((item) => item.codes.includes(state.filter));
   if (query) {
     rows = rows.filter((item) =>
-      [item.title, item.publisher, item.codes.join(" "), (item.matched || []).join(" ")]
+      [item.title, item.publisher, item.codes.join(" "), (item.matched || []).join(" "), item.submitted ? "user submitted" : ""]
         .join(" ")
         .toLowerCase()
         .includes(query),
@@ -165,6 +165,7 @@ function renderRows() {
     tr.append(codeCell(item));
 
     const titleCell = el("td", "t");
+    if (item.submitted) titleCell.append(el("span", "sub-chip", "User Submitted"), document.createTextNode(" "));
     const link = el("a", null, item.title);
     link.href = item.url;
     link.target = "_blank";

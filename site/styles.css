@@ -798,6 +798,34 @@ tr.cite-row td { padding: 0 0 18px; border-bottom: 1px solid var(--line); }
   color: var(--dim);
 }
 
+/* provenance tag */
+
+.sub-chip {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 1px 6px;
+  border: 1px solid var(--line-2);
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+
+.source-note {
+  margin: 0 0 26px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  line-height: 1.7;
+  letter-spacing: 0.02em;
+  color: var(--dim);
+  max-width: 78ch;
+}
+
+.source-note .sub-chip { margin: 0 2px; }
+
 /* manifesto dialog */
 
 dialog.manifesto {
