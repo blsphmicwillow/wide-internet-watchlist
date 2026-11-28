@@ -1,0 +1,253 @@
+{
+  "checkedAt": "2026-11-28T15:08:57.113Z",
+  "sample": 30,
+  "positives": 7,
+  "live": {
+    "threshold": 50,
+    "tp": 4,
+    "fp": 0,
+    "fn": 3,
+    "tn": 23,
+    "agreement": 0.9,
+    "precision": 1,
+    "recall": 0.571,
+    "wrong": [
+      {
+        "kind": "missed",
+        "title": "Egypt: Authorities must reverse decision to close Mada Masr and drop all charges against its editor in chief Lina Attalah",
+        "score": 38,
+        "why": "documented closure of a newsroom, censorship in scope"
+      },
+      {
+        "kind": "missed",
+        "title": "Voters Reject ALPRs and Surveillance Tech at the Ballot Box",
+        "score": 32,
+        "why": "election result, surveillance in scope"
+      },
+      {
+        "kind": "missed",
+        "title": "Mapping Facial Recognition use in Schools",
+        "score": 35,
+        "why": "published research mapping deployments"
+      }
+    ]
+  },
+  "bestOnSample": {
+    "threshold": 47,
+    "tp": 4,
+    "fp": 0,
+    "fn": 3,
+    "tn": 23,
+    "agreement": 0.9,
+    "precision": 1,
+    "recall": 0.571,
+    "wrong": [
+      {
+        "kind": "missed",
+        "title": "Egypt: Authorities must reverse decision to close Mada Masr and drop all charges against its editor in chief Lina Attalah",
+        "score": 38,
+        "why": "documented closure of a newsroom, censorship in scope"
+      },
+      {
+        "kind": "missed",
+        "title": "Voters Reject ALPRs and Surveillance Tech at the Ballot Box",
+        "score": 32,
+        "why": "election result, surveillance in scope"
+      },
+      {
+        "kind": "missed",
+        "title": "Mapping Facial Recognition use in Schools",
+        "score": 35,
+        "why": "published research mapping deployments"
+      }
+    ]
+  },
+  "scan": [
+    {
+      "threshold": 40,
+      "agreement": 0.8,
+      "precision": 0.571,
+      "recall": 0.571
+    },
+    {
+      "threshold": 41,
+      "agreement": 0.8,
+      "precision": 0.571,
+      "recall": 0.571
+    },
+    {
+      "threshold": 42,
+      "agreement": 0.8,
+      "precision": 0.571,
+      "recall": 0.571
+    },
+    {
+      "threshold": 43,
+      "agreement": 0.833,
+      "precision": 0.667,
+      "recall": 0.571
+    },
+    {
+      "threshold": 44,
+      "agreement": 0.833,
+      "precision": 0.667,
+      "recall": 0.571
+    },
+    {
+      "threshold": 45,
+      "agreement": 0.833,
+      "precision": 0.667,
+      "recall": 0.571
+    },
+    {
+      "threshold": 46,
+      "agreement": 0.867,
+      "precision": 0.8,
+      "recall": 0.571
+    },
+    {
+      "threshold": 47,
+      "agreement": 0.9,
+      "precision": 1,
+      "recall": 0.571
+    },
+    {
+      "threshold": 48,
+      "agreement": 0.9,
+      "precision": 1,
+      "recall": 0.571
+    },
+    {
+      "threshold": 49,
+      "agreement": 0.9,
+      "precision": 1,
+      "recall": 0.571
+    },
+    {
+      "threshold": 50,
+      "agreement": 0.9,
+      "precision": 1,
+      "recall": 0.571
+    },
+    {
+      "threshold": 51,
+      "agreement": 0.9,
+      "precision": 1,
+      "recall": 0.571
+    },
+    {
+      "threshold": 52,
+      "agreement": 0.9,
+      "precision": 1,
+      "recall": 0.571
+    },
+    {
+      "threshold": 53,
+      "agreement": 0.9,
+      "precision": 1,
+      "recall": 0.571
+    },
+    {
+      "threshold": 54,
+      "agreement": 0.9,
+      "precision": 1,
+      "recall": 0.571
+    },
+    {
+      "threshold": 55,
+      "agreement": 0.867,
+      "precision": 1,
+      "recall": 0.429
+    },
+    {
+      "threshold": 56,
+      "agreement": 0.867,
+      "precision": 1,
+      "recall": 0.429
+    },
+    {
+      "threshold": 57,
+      "agreement": 0.867,
+      "precision": 1,
+      "recall": 0.429
+    },
+    {
+      "threshold": 58,
+      "agreement": 0.833,
+      "precision": 1,
+      "recall": 0.286
+    },
+    {
+      "threshold": 59,
+      "agreement": 0.833,
+      "precision": 1,
+      "recall": 0.286
+    },
+    {
+      "threshold": 60,
+      "agreement": 0.833,
+      "precision": 1,
+      "recall": 0.286
+    },
+    {
+      "threshold": 61,
+      "agreement": 0.833,
+      "precision": 1,
+      "recall": 0.286
+    },
+    {
+      "threshold": 62,
+      "agreement": 0.833,
+      "precision": 1,
+      "recall": 0.286
+    },
+    {
+      "threshold": 63,
+      "agreement": 0.8,
+      "precision": 1,
+      "recall": 0.143
+    },
+    {
+      "threshold": 64,
+      "agreement": 0.8,
+      "precision": 1,
+      "recall": 0.143
+    },
+    {
+      "threshold": 65,
+      "agreement": 0.8,
+      "precision": 1,
+      "recall": 0.143
+    },
+    {
+      "threshold": 66,
+      "agreement": 0.8,
+      "precision": 1,
+      "recall": 0.143
+    },
+    {
+      "threshold": 67,
+      "agreement": 0.8,
+      "precision": 1,
+      "recall": 0.143
+    },
+    {
+      "threshold": 68,
+      "agreement": 0.8,
+      "precision": 1,
+      "recall": 0.143
+    },
+    {
+      "threshold": 69,
+      "agreement": 0.8,
+      "precision": 1,
+      "recall": 0.143
+    },
+    {
+      "threshold": 70,
+      "agreement": 0.8,
+      "precision": 1,
+      "recall": 0.143
+    }
+  ]
+}

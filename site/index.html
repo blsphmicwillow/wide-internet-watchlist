@@ -28,6 +28,7 @@
     <a href="#prohibitions">Prohibitions</a>
     <a href="#method">Method</a>
     <a href="#position">Position</a>
+    <a href="#operations">Operations</a>
   </nav>
 </header>
 
@@ -52,12 +53,12 @@
       <p class="label">01 / Watchlist</p>
       <div>
         <h2>Read, scored, sorted.</h2>
-        <p class="lede">The Watcher scores every headline from 0 to 100. At 55 the item moves to the verified base. Below it, the item waits in the open pool.</p>
+        <p class="lede">The Watcher scores every headline from 0 to 100. At 50 the item moves to the verified base. Below it, the item waits in the open pool.</p>
       </div>
     </div>
 
     <dl class="watcher" data-stagger aria-label="The Watcher, at a glance">
-      <div><dt>Threshold</dt><dd id="wThreshold">55</dd></div>
+      <div><dt>Threshold</dt><dd id="wThreshold">50</dd></div>
       <div><dt>Items read</dt><dd id="wRead">0</dd></div>
       <div><dt>Verified</dt><dd id="wCleared">0</dd></div>
       <div><dt>Median score</dt><dd id="wMedian">0</dd></div>
@@ -147,7 +148,7 @@
     <div class="method" data-reveal>
       <div class="method-text">
         <p>Each item is scored on six things: who published it, whether the text points to a document or a court, whether another publisher ran the same story, whether a practice code matched, whether the headline carries figures, and how recent it is. Hedging and promotion are scored down.</p>
-        <p>At 55 the item moves to the verified base. The word describes the threshold, not a fact. No person has read the article behind it, and nothing on this page has been checked against the underlying claim.</p>
+        <p>At 50 the item moves to the verified base. The word describes the threshold, not a fact. No person has read the article behind it, and nothing on this page has been checked against the underlying claim.</p>
         <p>The score is kept with its parts. Open any row and you can see which signals produced the number, including the ones that pushed it down.</p>
       </div>
       <dl class="grades">
@@ -155,6 +156,24 @@
         <div><dt>B</dt><dd>Forensic work, datasets, measurement, published method.</dd></div>
         <div><dt>C</dt><dd>Reporting from an established outlet. Counts, and less than a document.</dd></div>
       </dl>
+    </div>
+
+    <div class="publishers" data-reveal>
+      <h3>What each source contributes</h3>
+      <table class="pub">
+        <thead>
+          <tr>
+            <th scope="col">Source</th>
+            <th scope="col" class="k">Kind</th>
+            <th scope="col" class="n">Items</th>
+            <th scope="col" class="n">Verified</th>
+          </tr>
+        </thead>
+        <tbody id="publisherRows">
+          <tr><td colspan="4">Loading.</td></tr>
+        </tbody>
+      </table>
+      <p class="table-note">A source that never clears is still read. This shows what the rule does with each feed, not whether the feed is worth reading.</p>
     </div>
   </section>
 
@@ -218,6 +237,67 @@
     </div>
   </section>
 
+  <section id="operations" class="section">
+    <div class="section-head" data-reveal>
+      <p class="label">05 / Operations</p>
+      <div>
+        <h2>How this runs, and how to help.</h2>
+        <p class="lede">A small pipeline with a published rule. Everything described here can be checked in the repository.</p>
+      </div>
+    </div>
+
+    <div class="tabs" data-reveal>
+      <div class="tablist" role="tablist" aria-label="Operations">
+        <button class="tab" role="tab" id="tab-pipeline" aria-controls="panel-pipeline" aria-selected="true">How it works</button>
+        <button class="tab" role="tab" id="tab-support" aria-controls="panel-support" aria-selected="false" tabindex="-1">Support</button>
+        <button class="tab" role="tab" id="tab-speech" aria-controls="panel-speech" aria-selected="false" tabindex="-1">Free speech</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-pipeline" aria-labelledby="tab-pipeline" tabindex="0">
+        <div class="panel-text">
+          <p>Ten public feeds are fetched every ten minutes: research groups, a litigation outlet, advocacy organisations, and one newsroom. Nothing is scraped. Every row is the publisher's own headline, linked to the publisher.</p>
+          <p>Each headline is tagged against the eleven prohibitions, then scored by The Watcher. The browser sorts and filters what it receives, so the list responds without another request.</p>
+          <p>Once an hour a scheduled job rebuilds a snapshot and commits it. If live collection fails, the site serves that snapshot and says so. The scoring rule sits in the repository, so changing it changes the history, not only the output.</p>
+        </div>
+        <ol class="steps">
+          <li><span>01</span><div><b>Collect</b><em>10 feeds, every 10 minutes</em></div></li>
+          <li><span>02</span><div><b>Tag</b><em>11 prohibitions, keyword rule</em></div></li>
+          <li><span>03</span><div><b>Score</b><em>0 to 100, published weights</em></div></li>
+          <li><span>04</span><div><b>Publish</b><em>verified at 50, open below</em></div></li>
+          <li><span>05</span><div><b>Refresh</b><em>hourly snapshot, in git</em></div></li>
+        </ol>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-support" aria-labelledby="tab-support" tabindex="0" hidden>
+        <div class="panel-text">
+          <p>There is nothing to buy and no account to make. The useful support is distribution and correction: getting the record in front of people who decide, and telling it when it is wrong.</p>
+          <p>If you run a site, mirror the repository. If you write, cite a row with its date and score. If you know a document the list has missed, send the link.</p>
+        </div>
+        <ul class="panel-list">
+          <li>Share the page where procurement, policy, or newsroom decisions get made, not only where it is already agreed with.</li>
+          <li>Cite a row with its date, publisher, and score, so anyone can trace the claim back.</li>
+          <li>Mirror the repository. A record with one host is one outage away from disappearing.</li>
+          <li>Send sources in any language, especially court filings, procurement records, and export licences.</li>
+          <li>Report a wrong row. Publishing the working is what makes a correction possible.</li>
+        </ul>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-speech" aria-labelledby="tab-speech" tabindex="0" hidden>
+        <div class="panel-text">
+          <p>Free expression is not only the right to speak. It is the right to reach an audience without a filter deciding, in advance and at scale, that the audience should not hear it.</p>
+          <p>That makes the infrastructure of speech part of the argument: encryption that is not weakened, moderation that is published and appealable, and platforms that cannot be bought into silence by a state or an owner.</p>
+        </div>
+        <ul class="panel-list">
+          <li>Oppose compelled scanning and backdoors. A safe channel for everyone is the only channel that protects the person who needs it.</li>
+          <li>Require moderation rules and removal orders to be published, with a route to appeal to a person.</li>
+          <li>Protect anonymous and pseudonymous speech, which is how most whistleblowers and minorities speak first.</li>
+          <li>Keep a log of what was removed. Deletion without a record is censorship that leaves no evidence.</li>
+          <li>Defend the right to report on power, including the power that builds the filters.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="footer">
@@ -228,6 +308,7 @@
       <a href="#prohibitions">Prohibitions</a>
       <a href="#method">Method</a>
       <a href="#position">Position</a>
+      <a href="#operations">Operations</a>
     </nav>
     <span class="footer-note">Text CC BY 4.0, code MIT</span>
   </div>

@@ -22,7 +22,7 @@ if (ok < Math.ceil(payload.feeds.length / 2)) {
 }
 
 const hash = createHash("sha256")
-  .update(JSON.stringify({ items: payload.items, watcher: payload.watcher }))
+  .update(JSON.stringify({ items: payload.items, watcher: payload.watcher, publishers: payload.publishers }))
   .digest("hex")
   .slice(0, 16);
 
@@ -43,6 +43,7 @@ const snapshot = {
   snapshot: true,
   hash,
   watcher: payload.watcher,
+  publishers: payload.publishers,
   items: payload.items,
   feeds: payload.feeds,
 };

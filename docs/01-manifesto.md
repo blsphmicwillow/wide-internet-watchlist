@@ -222,9 +222,10 @@ Entries are re-checked at least every six months. A re-check that finds no chang
 Verification of collected items is done by The Watcher, a scoring pass in the code, not by a person.
 
 1. Every collected headline is scored from 0 to 100. The score sums weighted signals: the kind of publisher, whether the text points to a court, a regulator, documents, or technical work, whether another publisher ran the same story, whether a practice code matched, whether the headline carries figures, and how recent the item is. Hedging, promotion, and tags that match only a summary are scored down.
-2. An item at 55 or above moves to the verified base. Below 55 it stays in the open pool. The threshold is published on the site and stated in the code.
+2. An item at 50 or above moves to the verified base, and only where a documentary signal or a second publisher is present. Below that it stays in the open pool. The threshold is published on the site and stated in the code.
 3. The score travels with its parts. Every row can be opened to show which signals produced the number, including the ones that reduced it.
 4. The Watcher reads the headline and the publisher's summary. It does not read the article, and it cannot establish that a claim is true. The site says so wherever the word verified appears.
+5. The score is calibrated against a hand-labelled sample stored in `site/data/calibration.json`, and the agreement is reported in `site/data/calibration-report.json`. The current sample is thirty items, stratified across the score range; it is one labeler's judgment and is treated as a check on the rule, not as ground truth.
 
 The rules are in `site/lib/watcher.js`. They are versioned with the repository, and a change to them changes every score.
 
@@ -233,7 +234,7 @@ The rules are in `site/lib/watcher.js`. They are versioned with the repository, 
 | Status | Meaning | Minimum evidence |
 | --- | --- | --- |
 | Alleged | A specific, sourced claim exists and has not yet been verified. Publication at this status states the allegation and its source, without endorsement. | At least one Grade A, B, or C source, plus a documented verification plan |
-| Verified | The item cleared the published score. The word describes the threshold, not a finding that the claim is true. | Watcher score of 55 or above, with the signals recorded |
+| Verified | The item cleared the published score. The word describes the threshold, not a finding that the claim is true. | Watcher score of 50 or above with a documentary or corroboration gate, and the signals recorded |
 | Disputed | Verification produced a material conflict between sources, or the named entity has contested a material fact and the registry cannot resolve it. Published with the conflict stated. | Recorded reviewer disagreement or a documented contest with sources |
 | Withdrawn | An entry that no longer meets the standard, for example because a source failed, a deployment ended, or a finding was corrected. Retained with a public reason. | Decision recorded by both reviewers |
 

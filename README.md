@@ -31,6 +31,7 @@ Two maintenance scripts sit beside it:
 ```
 bun site/refresh.js        # rebuild site/data/signals.json, the static fallback
 bun site/tag-audit.js      # score the tagger on labelled headlines, audit live tags
+bun site/calibrate.js      # measure The Watcher against a hand-labelled sample
 bun site/verify-sources.js # check every feed, sample links, re-check dossier citations
 ```
 
@@ -42,7 +43,7 @@ bun site/verify-sources.js # check every feed, sample links, re-check dossier ci
 
 A claim that a named entity meets one stated test, supported by documents anyone can open. Primary documents first, reproducible technical work second, reporting third.
 
-Collected headlines are scored from 0 to 100 by The Watcher (`site/lib/watcher.js`), which weighs the publisher, documentary language, independent repetition, figures, and recency. At 55 an item moves to the verified base. The score is a reading of how a claim is reported, not a finding that it is true, and the site says so on every row. Open a row to see the signals behind its number.
+Collected headlines are scored from 0 to 100 by The Watcher (`site/lib/watcher.js`), which weighs the publisher, documentary language, independent repetition, figures, and recency. At 50 an item moves to the verified base, and only if a document or a second publisher supports it. The score is a reading of how a claim is reported, not a finding that it is true, and the site says so on every row. Open a row to see the signals behind its number. The score is calibrated against thirty hand-labelled items in `site/data/calibration.json`; `site/calibrate.js` reports agreement, precision and recall, and stores the result in `site/data/calibration-report.json`.
 
 ## Independence
 

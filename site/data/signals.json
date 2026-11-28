@@ -1,13 +1,75 @@
 {
-  "generatedAt": "2026-11-28T14:57:10.220Z",
+  "generatedAt": "2026-11-28T15:08:57.086Z",
   "snapshot": true,
-  "hash": "78948c24039d2927",
+  "hash": "23cce67159ff7f40",
   "watcher": {
-    "threshold": 55,
+    "threshold": 50,
     "read": 60,
-    "cleared": 8,
-    "median": 35
+    "cleared": 9,
+    "median": 33
   },
+  "publishers": [
+    {
+      "publisher": "Citizen Lab",
+      "kind": "research",
+      "items": 8,
+      "cleared": 3
+    },
+    {
+      "publisher": "EFF",
+      "kind": "advocacy",
+      "items": 12,
+      "cleared": 0
+    },
+    {
+      "publisher": "The Record",
+      "kind": "news",
+      "items": 5,
+      "cleared": 0
+    },
+    {
+      "publisher": "Access Now",
+      "kind": "advocacy",
+      "items": 6,
+      "cleared": 0
+    },
+    {
+      "publisher": "noyb",
+      "kind": "litigation",
+      "items": 3,
+      "cleared": 3
+    },
+    {
+      "publisher": "Privacy International",
+      "kind": "research",
+      "items": 4,
+      "cleared": 2
+    },
+    {
+      "publisher": "Amnesty International",
+      "kind": "advocacy",
+      "items": 12,
+      "cleared": 0
+    },
+    {
+      "publisher": "AlgorithmWatch",
+      "kind": "research",
+      "items": 3,
+      "cleared": 0
+    },
+    {
+      "publisher": "Lighthouse Reports",
+      "kind": "research",
+      "items": 1,
+      "cleared": 0
+    },
+    {
+      "publisher": "EDRi",
+      "kind": "advocacy",
+      "items": 6,
+      "cleared": 1
+    }
+  ],
   "items": [
     {
       "title": "The Biometric Dragnet",
@@ -44,6 +106,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "gate": true,
         "cleared": true
       }
     },
@@ -80,6 +145,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "gate": true,
         "cleared": true
       }
     },
@@ -125,6 +193,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "gate": true,
         "cleared": true
       }
     },
@@ -155,6 +226,42 @@
           }
         ],
         "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "gate": true,
+        "cleared": true
+      }
+    },
+    {
+      "title": "Win! Tribunal orders UK Government to come clean about secret order to Apple",
+      "url": "https://privacyinternational.org/news-analysis/5896/win-tribunal-orders-uk-government-come-clean-about-secret-order-apple",
+      "publisher": "Privacy International",
+      "feedId": "privacyinternational",
+      "feedKind": "research",
+      "published": "2026-11-19T12:26:34.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 54,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Court or legal record",
+            "delta": 25
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "gate": true,
         "cleared": true
       }
     },
@@ -189,40 +296,42 @@
           }
         ],
         "corroborating": 1,
+        "documentary": true,
+        "promotional": false,
+        "gate": true,
         "cleared": true
       }
     },
     {
-      "title": "EU transforms Frontex into a high-tech deportation command centre",
-      "url": "https://edri.org/our-work/eu-transforms-frontex-into-a-high-tech-deportation-command-centre/",
-      "publisher": "EDRi",
-      "feedId": "edri",
-      "feedKind": "advocacy",
-      "published": "2026-11-19T08:30:02.000Z",
+      "title": "Jon Penney Delivers Testimony to the House of Commons Sub-Committee on International Human Rights",
+      "url": "https://citizenlab.ca/jon-penney-delivers-testimony-to-the-house-of-commons-sub-committee-on-international-human-rights/",
+      "publisher": "Citizen Lab",
+      "feedId": "citizenlab",
+      "feedKind": "research",
+      "published": "2026-11-16T18:33:54.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 56,
+        "score": 54,
         "reasons": [
           {
-            "label": "Advocacy organisation",
-            "delta": 18
+            "label": "Research organisation",
+            "delta": 25
           },
           {
-            "label": "Regulatory finding",
-            "delta": 20
-          },
-          {
-            "label": "Independent corroboration",
-            "delta": 14
+            "label": "Court or legal record",
+            "delta": 25
           },
           {
             "label": "Published this month",
             "delta": 4
           }
         ],
-        "corroborating": 1,
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "gate": true,
         "cleared": true
       }
     },
@@ -257,6 +366,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "gate": true,
         "cleared": true
       }
     },
@@ -287,6 +399,9 @@
           }
         ],
         "corroborating": 1,
+        "documentary": true,
+        "promotional": false,
+        "gate": true,
         "cleared": true
       }
     },
@@ -321,6 +436,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -341,7 +459,7 @@
       ],
       "matchIn": "summary",
       "watcher": {
-        "score": 52,
+        "score": 40,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -349,7 +467,7 @@
           },
           {
             "label": "Court or legal record",
-            "delta": 25
+            "delta": 13
           },
           {
             "label": "Practice matched",
@@ -365,6 +483,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -400,6 +521,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -431,6 +555,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -465,6 +592,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -495,6 +625,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -514,7 +647,7 @@
       ],
       "matchIn": "title",
       "watcher": {
-        "score": 48,
+        "score": 38,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -522,7 +655,7 @@
           },
           {
             "label": "Documents or records",
-            "delta": 20
+            "delta": 10
           },
           {
             "label": "Practice matched",
@@ -530,6 +663,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -561,6 +697,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -591,6 +730,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -617,6 +759,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -647,6 +792,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "gate": true,
         "cleared": false
       }
     },
@@ -673,6 +821,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -703,6 +854,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -729,6 +883,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -755,6 +912,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -781,6 +941,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -795,7 +958,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 50,
+        "score": 38,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -803,7 +966,7 @@
           },
           {
             "label": "Court or legal record",
-            "delta": 25
+            "delta": 13
           },
           {
             "label": "Published this week",
@@ -811,6 +974,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -841,6 +1007,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "gate": true,
         "cleared": false
       }
     },
@@ -867,6 +1036,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -893,6 +1065,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -907,7 +1082,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 42,
+        "score": 32,
         "reasons": [
           {
             "label": "Established newsroom",
@@ -915,7 +1090,7 @@
           },
           {
             "label": "Documents or records",
-            "delta": 20
+            "delta": 10
           },
           {
             "label": "Published this week",
@@ -923,6 +1098,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -953,6 +1131,9 @@
           }
         ],
         "corroborating": 1,
+        "documentary": false,
+        "promotional": false,
+        "gate": true,
         "cleared": false
       }
     },
@@ -979,6 +1160,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1009,6 +1193,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1023,7 +1210,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 45,
+        "score": 35,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1031,7 +1218,7 @@
           },
           {
             "label": "Regulatory finding",
-            "delta": 20
+            "delta": 10
           },
           {
             "label": "Published this week",
@@ -1039,6 +1226,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1053,7 +1243,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 45,
+        "score": 35,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1061,7 +1251,7 @@
           },
           {
             "label": "Documents or records",
-            "delta": 20
+            "delta": 10
           },
           {
             "label": "Published this week",
@@ -1069,6 +1259,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1095,6 +1288,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1121,6 +1317,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1135,7 +1334,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 50,
+        "score": 38,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1143,7 +1342,7 @@
           },
           {
             "label": "Court or legal record",
-            "delta": 25
+            "delta": 13
           },
           {
             "label": "Published this week",
@@ -1151,6 +1350,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1165,7 +1367,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 50,
+        "score": 38,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1173,7 +1375,7 @@
           },
           {
             "label": "Court or legal record",
-            "delta": 25
+            "delta": 13
           },
           {
             "label": "Published this week",
@@ -1181,6 +1383,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1207,6 +1412,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1233,6 +1441,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1259,6 +1470,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1285,6 +1499,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1311,6 +1528,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1337,6 +1557,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1367,6 +1590,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1381,7 +1607,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 42,
+        "score": 32,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1389,7 +1615,7 @@
           },
           {
             "label": "Regulatory finding",
-            "delta": 20
+            "delta": 10
           },
           {
             "label": "Published this month",
@@ -1397,6 +1623,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1423,36 +1652,9 @@
           }
         ],
         "corroborating": 0,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Win! Tribunal orders UK Government to come clean about secret order to Apple",
-      "url": "https://privacyinternational.org/news-analysis/5896/win-tribunal-orders-uk-government-come-clean-about-secret-order-apple",
-      "publisher": "Privacy International",
-      "feedId": "privacyinternational",
-      "feedKind": "research",
-      "published": "2026-11-19T12:26:34.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 54,
-        "reasons": [
-          {
-            "label": "Research organisation",
-            "delta": 25
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 25
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1487,6 +1689,46 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "EU transforms Frontex into a high-tech deportation command centre",
+      "url": "https://edri.org/our-work/eu-transforms-frontex-into-a-high-tech-deportation-command-centre/",
+      "publisher": "EDRi",
+      "feedId": "edri",
+      "feedKind": "advocacy",
+      "published": "2026-11-19T08:30:02.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 46,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Regulatory finding",
+            "delta": 10
+          },
+          {
+            "label": "Independent corroboration",
+            "delta": 14
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 1,
+        "documentary": false,
+        "promotional": false,
+        "gate": true,
         "cleared": false
       }
     },
@@ -1501,7 +1743,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 42,
+        "score": 32,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1509,7 +1751,7 @@
           },
           {
             "label": "Regulatory finding",
-            "delta": 20
+            "delta": 10
           },
           {
             "label": "Published this month",
@@ -1517,6 +1759,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1543,6 +1788,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1569,6 +1817,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1583,7 +1834,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 42,
+        "score": 32,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1591,7 +1842,7 @@
           },
           {
             "label": "Documents or records",
-            "delta": 20
+            "delta": 10
           },
           {
             "label": "Published this month",
@@ -1599,6 +1850,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1613,7 +1867,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 42,
+        "score": 32,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1621,7 +1875,7 @@
           },
           {
             "label": "Documents or records",
-            "delta": 20
+            "delta": 10
           },
           {
             "label": "Published this month",
@@ -1629,6 +1883,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1659,6 +1916,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "gate": true,
         "cleared": false
       }
     },
@@ -1673,7 +1933,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 47,
+        "score": 35,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1681,7 +1941,7 @@
           },
           {
             "label": "Court or legal record",
-            "delta": 25
+            "delta": 13
           },
           {
             "label": "Published this month",
@@ -1689,6 +1949,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1715,6 +1978,9 @@
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1729,7 +1995,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 32,
+        "score": 8,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1737,7 +2003,7 @@
           },
           {
             "label": "Court or legal record",
-            "delta": 25
+            "delta": 13
           },
           {
             "label": "Published this month",
@@ -1746,9 +2012,16 @@
           {
             "label": "Not a report of an event",
             "delta": -15
+          },
+          {
+            "label": "Documents appear only in its own promotion",
+            "delta": -12
           }
         ],
         "corroborating": 0,
+        "documentary": false,
+        "promotional": true,
+        "gate": false,
         "cleared": false
       }
     },
@@ -1775,32 +2048,9 @@
           }
         ],
         "corroborating": 0,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Gemeinsame Stellungnahme zum Digitale-Medien-Staatsvertrag (DMStV)",
-      "url": "https://algorithmwatch.org/de/stellungnahme-dmstv/",
-      "publisher": "AlgorithmWatch",
-      "feedId": "algorithmwatch",
-      "feedKind": "research",
-      "published": "2026-11-17T14:36:39.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 29,
-        "reasons": [
-          {
-            "label": "Research organisation",
-            "delta": 25
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "gate": false,
         "cleared": false
       }
     }

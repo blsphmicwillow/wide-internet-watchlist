@@ -3,6 +3,7 @@ const CODES = ["P01","P02","P03","P04","P05","P06","P07","P08","P09","P10","P11"
 const state = {
   items: [],
   feeds: [],
+  publishers: [],
   watcher: { threshold: 55, read: 0, cleared: 0, median: 0 },
   tier: "verified",
   filter: "ALL",
@@ -28,6 +29,7 @@ const els = {
   wRead: document.getElementById("wRead"),
   wCleared: document.getElementById("wCleared"),
   wMedian: document.getElementById("wMedian"),
+  publisherRows: document.getElementById("publisherRows"),
   statRead: document.getElementById("statRead"),
   statVerified: document.getElementById("statVerified"),
   tableNote: document.querySelector(".table-note"),
@@ -153,7 +155,7 @@ function renderRows() {
     const score = el("td", "sc");
     const inner = el("div", "sc-inner");
     inner.append(el("span", "score-n", String(item.watcher.score)));
-    const bar = el("span", "bar");
+    const bar = el("span", "score-bar");
     const fill = el("i");
     bar.append(fill);
     inner.append(bar);
@@ -188,7 +190,7 @@ function renderRows() {
   els.body.append(frag);
 
   requestAnimationFrame(() => {
-    const bars = els.body.querySelectorAll(".bar i");
+    const bars = els.body.querySelectorAll(".score-bar i");
     bars.forEach((bar, index) => {
       bar.style.width = `${rows[index].watcher.score}%`;
     });
@@ -222,15 +224,12 @@ function detailRow(item) {
     box.append(el("p", "why-note", "No signal fired."));
   }
 
-  box.append(
-    el(
-      "p",
-      "why-note",
-      item.watcher.cleared
-        ? "Above the threshold, so it sits in the verified base. A machine score, not a fact check."
-        : "Below the threshold. It stays in the open pool.",
-    ),
-  );
+  const note = item.watcher.cleared
+    ? "Above the threshold, with a document or independent corroboration. A machine score, not a fact check."
+    : item.watcher.score >= state.watcher.threshold
+      ? `The score clears ${state.watcher.threshold}, but no document or corroboration was found, so it stays in the pool.`
+      : "Below the threshold. It stays in the open pool.";
+  box.append(el("p", "why-note", note));
 
   td.append(box);
   tr.append(td);
@@ -388,6 +387,28 @@ function renderWatcher() {
   els.tableNote.textContent = `Scores come from The Watcher, which reads headlines and publisher summaries. At ${watcher.threshold} the item moves to the verified base. A score is not a fact check.`;
 }
 
+function renderPublishers() {
+  if (!els.publisherRows) return;
+  const rows = state.publishers;
+  els.publisherRows.replaceChildren();
+  if (!rows.length) {
+    const tr = el("tr");
+    const td = el("td", null, "No source data yet.");
+    td.colSpan = 4;
+    tr.append(td);
+    els.publisherRows.append(tr);
+    return;
+  }
+  for (const publisher of rows) {
+    const tr = el("tr");
+    tr.append(el("td", null, publisher.publisher));
+    tr.append(el("td", "k", publisher.kind));
+    tr.append(el("td", publisher.items ? "n" : "n zero", String(publisher.items)));
+    tr.append(el("td", publisher.cleared ? "n" : "n zero", String(publisher.cleared)));
+    els.publisherRows.append(tr);
+  }
+}
+
 function setTier(tier) {
   state.tier = tier;
   for (const button of [els.tierVerified, els.tierAll]) {
@@ -426,6 +447,7 @@ async function load() {
       watcher: item.watcher || { score: 0, reasons: [], cleared: false },
     }));
     state.feeds = payload.feeds || [];
+    state.publishers = payload.publishers || [];
     state.watcher = payload.watcher || {
       threshold: 55,
       read: state.items.length,
@@ -445,6 +467,7 @@ async function load() {
 
     renderFilters();
     renderWatcher();
+    renderPublishers();
     renderRows();
     renderStatus(payload);
   } catch (error) {
@@ -460,31 +483,33 @@ async function load() {
 }
 
 function initTabs() {
-  const tabs = [...document.querySelectorAll('[role="tab"]')];
-  if (!tabs.length) return;
+  for (const list of document.querySelectorAll(".tablist")) {
+    const tabs = [...list.querySelectorAll('[role="tab"]')];
+    if (!tabs.length) continue;
 
-  const select = (tab) => {
-    for (const other of tabs) {
-      const on = other === tab;
-      other.setAttribute("aria-selected", on ? "true" : "false");
-      other.tabIndex = on ? 0 : -1;
-      document.getElementById(other.getAttribute("aria-controls")).hidden = !on;
-    }
-    tab.focus();
-  };
+    const select = (tab) => {
+      for (const other of tabs) {
+        const on = other === tab;
+        other.setAttribute("aria-selected", on ? "true" : "false");
+        other.tabIndex = on ? 0 : -1;
+        document.getElementById(other.getAttribute("aria-controls")).hidden = !on;
+      }
+      tab.focus();
+    };
 
-  tabs.forEach((tab) => {
-    tab.addEventListener("click", () => select(tab));
-    tab.addEventListener("keydown", (event) => {
-      const i = tabs.indexOf(tab);
-      if (event.key === "ArrowRight") select(tabs[(i + 1) % tabs.length]);
-      else if (event.key === "ArrowLeft") select(tabs[(i - 1 + tabs.length) % tabs.length]);
-      else if (event.key === "Home") select(tabs[0]);
-      else if (event.key === "End") select(tabs[tabs.length - 1]);
-      else return;
-      event.preventDefault();
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => select(tab));
+      tab.addEventListener("keydown", (event) => {
+        const i = tabs.indexOf(tab);
+        if (event.key === "ArrowRight") select(tabs[(i + 1) % tabs.length]);
+        else if (event.key === "ArrowLeft") select(tabs[(i - 1 + tabs.length) % tabs.length]);
+        else if (event.key === "Home") select(tabs[0]);
+        else if (event.key === "End") select(tabs[tabs.length - 1]);
+        else return;
+        event.preventDefault();
+      });
     });
-  });
+  }
 }
 
 function initTools() {

@@ -4,7 +4,7 @@ Wide Internet Watchlist, v0.1, 28 November 2026.
 
 ## What it is
 
-A public list of eleven technology practices that should be prohibited, and a record of specific instances where they are in use. Each record is tied to documents anyone can open and graded by evidence type. Collected headlines are scored by The Watcher, a published rule that puts an item in the verified base at 55 of 100.
+A public list of eleven technology practices that should be prohibited, and a record of specific instances where they are in use. Each record is tied to documents anyone can open and graded by evidence type. Collected headlines are scored by The Watcher, a published rule that puts an item in the verified base at 50 of 100.
 
 It is a project, not an organisation. There is no company, no association, no membership, and no employees.
 
@@ -28,7 +28,7 @@ There is no salary line because nobody is paid, and no legal budget. The site pu
 
 ## What it needs, which is not money
 
-1. **Calibration.** A set of headlines read by a person and compared against the score, so the 55 threshold can be defended with numbers rather than intuition.
+1. **Calibration.** A set of headlines read by a person and compared against the score, so the 50 threshold can be defended with numbers rather than intuition.
 2. **Archived copies.** Fourteen sources need permanent archive links and retained hashes before the first entry meets its own standard.
 3. **Translations.** Spanish and Portuguese first, so the record is not English-only.
 4. **Corrections.** Anyone who knows a citation is wrong, or that an entry is out of date, should be able to say so and see the correction logged.

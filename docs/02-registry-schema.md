@@ -68,7 +68,7 @@ One row per entry.
 | Status | Gate |
 | --- | --- |
 | `alleged` | At least one admissible source. `status_reason` names the source type and the verification step planned. |
-| `verified` | `watcher_score` of 55 or above, with `watcher_reasons` present. The score reads how the claim is reported, not whether it is true. |
+| `verified` | `watcher_score` of 50 or above with the documentary or corroboration gate met, and `watcher_reasons` present. The score reads how the claim is reported, not whether it is true. |
 | `disputed` | Recorded reviewer disagreement, or a contest by the entity that the evidence cannot settle. Conflict stated in `status_reason`. |
 | `withdrawn` | Score and reason recorded. `withdrawn_reason` set. Row retained. |
 

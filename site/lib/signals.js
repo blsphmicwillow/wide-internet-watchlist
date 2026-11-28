@@ -276,11 +276,22 @@ export async function buildSignalFeed() {
     median: shownScores.length ? shownScores[Math.floor(shownScores.length / 2)] : 0,
   };
 
+  const publishers = FEEDS.map((feed) => {
+    const mine = shownItems.filter((item) => item.feedId === feed.id);
+    return {
+      publisher: feed.publisher,
+      kind: feed.kind,
+      items: mine.length,
+      cleared: mine.filter((item) => item.watcher.cleared).length,
+    };
+  });
+
   const payload = {
     generatedAt: new Date().toISOString(),
     ttlSeconds: CACHE_TTL_MS / 1000,
     note: "Headlines from public feeds, tagged by keyword and scored by The Watcher. A score is a reading of how the claim is reported, not a finding that it is true.",
     watcher: shown,
+    publishers,
     items: shownItems,
     feeds: status,
     cached: false,

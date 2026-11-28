@@ -7,7 +7,7 @@
 
 export const WATCHER = {
   name: "The Watcher",
-  threshold: 55,
+  threshold: 50,
 };
 
 const SOURCE_TIER = {
@@ -74,12 +74,19 @@ export function scoreItem(item, peers = []) {
   const tier = SOURCE_TIER[item.feedKind];
   if (tier) add(tier.label, tier.points);
 
-  let documentary = 0;
+  let documentary = null;
   if (LEGAL.test(text)) documentary = ["Court or legal record", 25];
   else if (REGULATORY.test(text)) documentary = ["Regulatory finding", 20];
   else if (DOCUMENTARY.test(text)) documentary = ["Documents or records", 20];
   else if (TECHNICAL.test(text)) documentary = ["Technical or research work", 15];
-  if (documentary) add(documentary[0], documentary[1]);
+  // A summary is the publisher's own framing. Document language in a summary
+  // counts in full only for research and litigation publishers, whose output
+  // is the document. For others it counts half, and cannot open the gate.
+  const documentaryInTitle =
+    LEGAL.test(title) || REGULATORY.test(title) || DOCUMENTARY.test(title) || TECHNICAL.test(title);
+  const documentaryCounts =
+    Boolean(documentary) && (documentaryInTitle || item.feedKind === "research" || item.feedKind === "litigation");
+  if (documentary) add(documentary[0], documentaryCounts ? documentary[1] : Math.round(documentary[1] * 0.5));
 
   const corroborating = peers.filter((peer) => sameStory(item, peer));
   if (corroborating.length >= 2) add(`${corroborating.length} independent publishers`, 20);
@@ -100,15 +107,32 @@ export function scoreItem(item, peers = []) {
   const hedges = (text.match(HEDGE) || []).length;
   if (hedges) add("Hedged language", -Math.min(8, hedges * 4));
 
-  if (PROMOTION.test(title)) add("Not a report of an event", -15);
+  const promotion =
+    PROMOTION.test(title) ||
+    /\b(press release|sponsored|in partnership with|our new|our own|we are proud)\b/.test(text);
+  if (promotion) add("Not a report of an event", -15);
+
+  // A vendor announcement can carry documentary words in its own blurb. If
+  // the document language exists only outside the headline, and the piece is
+  // promotional, the words are the subject describing itself.
+  const selfPromotional = promotion && Boolean(documentary) && !documentaryInTitle;
+  if (selfPromotional) add("Documents appear only in its own promotion", -12);
+
   if (item.matchIn === "summary") add("Tag matched in summary only", -5);
 
   score = Math.max(0, Math.min(100, Math.round(score)));
+
+  // A good publisher and a number are not evidence of a document. To leave
+  // the open pool an item needs one documentary signal, or a second publisher.
+  const gate = documentaryCounts || corroborating.length > 0;
   return {
     score,
     reasons,
     corroborating: corroborating.length,
-    cleared: score >= WATCHER.threshold,
+    documentary: documentaryCounts,
+    promotional: selfPromotional,
+    gate,
+    cleared: score >= WATCHER.threshold && gate,
   };
 }
 
