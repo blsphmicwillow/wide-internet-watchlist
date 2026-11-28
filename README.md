@@ -1,0 +1,48 @@
+# Tech Prohibitions Registry
+
+Working title. Private draft repository.
+
+A public registry of prohibited technology practices, and a manifesto that defines them.
+
+## What this is
+
+We publish two things. A manifesto that sets out a short list of technology practices no state or company should design, deploy, export, or operate, each with a test that can be applied to facts. And a registry that records specific instances of those practices, each tied to verifiable public evidence and each carrying a review status.
+
+The purpose is to give legislators, regulators, courts, procurement officers, and journalists a vocabulary and an evidence record, so that prohibition can be argued from documents rather than from sentiment.
+
+## Scope
+
+Commercial and state abuse of technology in peacetime governance and in the private sector: policing, borders, welfare, migration, employment, education, essential services, and online expression. Conduct in armed conflict is out of scope and is left to the institutions that govern it.
+
+See `docs/01-manifesto.md`, section 1.2, for the full scope statement.
+
+## Principles
+
+- Evidence before assertion. No entry is published without a citation that a second reviewer has opened and checked.
+- Bright lines, not balancing tests. A practice either meets a stated test or it does not.
+- Actor-neutral. The same practice is prohibited whether a state or a company operates it.
+- No silent edits. Corrections are versioned and dated.
+- Non-profit, independent of both vendors and governments.
+
+## Contents
+
+- `docs/01-manifesto.md` - Manifesto structure: preamble, 11 bright-line prohibitions (P01 to P11), evidence standard, signatory pledge, open questions.
+
+## Status
+
+Phase 1, internal draft. Nothing in this repository is published, citable, or open for signature yet.
+
+## Roadmap
+
+1. Manifesto structure (current)
+2. Registry schema
+3. First case dossier
+4. Funder and partner brief
+
+## Legal form
+
+Intended as a Swiss non-profit. Legal form, liability for published findings, and funding rules are unresolved and recorded as open questions in the manifesto, section 5.
+
+## Contributing
+
+By invitation during Phase 1.
