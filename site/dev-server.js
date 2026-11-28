@@ -1,4 +1,6 @@
-import { buildSignalFeed } from "./lib/signals.js";
+import { buildSignalFeed, classify } from "./lib/signals.js";
+import { SUBMISSIONS_FILE, submissionToItem } from "./lib/submissions.js";
+import { scoreItem } from "./lib/watcher.js";
 
 const STATIC_FILES = new Map([
   ["/", ["index.html", "text/html; charset=utf-8"]],
@@ -10,7 +12,7 @@ const STATIC_FILES = new Map([
 ]);
 
 const ROOT = new URL(".", import.meta.url).pathname;
-const INBOX = new URL("../submissions.json", import.meta.url).pathname;
+
 const PORT = Number(process.env.WIW_PORT || 8788);
 
 // Five submissions an hour per address. The site is local, so this is mostly
@@ -55,7 +57,6 @@ const server = Bun.serve({
       const clean = (value, max) => String(value ?? "").trim().slice(0, max);
       const site = clean(body.url, 500);
       const details = clean(body.details, 2000);
-      const contact = clean(body.contact, 200);
 
       if (!/^https?:\/\/[^\s/]+\.[^\s]+/i.test(site)) {
         return Response.json({ error: "That address does not look like a URL." }, { status: 400 });
@@ -63,11 +64,7 @@ const server = Bun.serve({
       if (details.length < 10) {
         return Response.json({ error: "Add a sentence about what to review." }, { status: 400 });
       }
-      if (contact && !contact.includes("@")) {
-        return Response.json({ error: "That contact address looks wrong." }, { status: 400 });
-      }
-
-      const file = Bun.file(INBOX);
+      const file = Bun.file(SUBMISSIONS_FILE);
       let inbox = [];
       if (await file.exists()) {
         try {
@@ -76,16 +73,23 @@ const server = Bun.serve({
           inbox = [];
         }
       }
-      inbox.push({
+      const entry = {
         id: crypto.randomUUID(),
         receivedAt: new Date().toISOString(),
         url: site,
         details,
-        contact: contact || null,
-      });
-      await Bun.write(INBOX, `${JSON.stringify(inbox, null, 2)}\n`);
+      };
+      inbox.push(entry);
+      await Bun.write(SUBMISSIONS_FILE, `${JSON.stringify(inbox, null, 2)}\n`);
 
-      return Response.json({ ok: true }, { status: 201 });
+      // Read it immediately so the sender learns what the score is. The next
+      // refresh scores it again alongside the feeds, where corroboration can
+      // change the number.
+      const item = submissionToItem(entry);
+      const tag = classify(item);
+      const reading = scoreItem({ ...item, ...tag }, []);
+
+      return Response.json({ ok: true, score: reading.score }, { status: 201 });
     }
 
     if (url.pathname === "/api/signals") {

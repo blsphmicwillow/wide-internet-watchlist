@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-11-28T15:22:23.002Z",
+  "generatedAt": "2026-11-28T15:28:56.410Z",
   "snapshot": true,
-  "hash": "6d25d3b4c13d0535",
+  "hash": "6412e6a95ed2d68b",
   "watcher": {
     "threshold": 50,
     "read": 60,
-    "cleared": 9,
-    "median": 33
+    "cleared": 8,
+    "median": 32
   },
   "publishers": [
     {
       "publisher": "Citizen Lab",
       "kind": "research",
-      "items": 8,
+      "items": 10,
       "cleared": 3
     },
     {
@@ -30,44 +30,44 @@
     {
       "publisher": "Access Now",
       "kind": "advocacy",
-      "items": 6,
+      "items": 12,
       "cleared": 0
     },
     {
       "publisher": "noyb",
       "kind": "litigation",
-      "items": 3,
+      "items": 12,
       "cleared": 3
     },
     {
       "publisher": "Privacy International",
       "kind": "research",
-      "items": 4,
+      "items": 9,
       "cleared": 2
     },
     {
       "publisher": "Amnesty International",
       "kind": "advocacy",
-      "items": 12,
+      "items": 0,
       "cleared": 0
     },
     {
       "publisher": "AlgorithmWatch",
       "kind": "research",
-      "items": 3,
+      "items": 0,
       "cleared": 0
     },
     {
       "publisher": "Lighthouse Reports",
       "kind": "research",
-      "items": 1,
+      "items": 0,
       "cleared": 0
     },
     {
       "publisher": "EDRi",
       "kind": "advocacy",
-      "items": 6,
-      "cleared": 1
+      "items": 0,
+      "cleared": 0
     }
   ],
   "items": [
@@ -108,6 +108,8 @@
         "corroborating": 0,
         "documentary": true,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": true,
         "cleared": true
       }
@@ -147,6 +149,8 @@
         "corroborating": 0,
         "documentary": true,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": true,
         "cleared": true
       }
@@ -195,6 +199,8 @@
         "corroborating": 0,
         "documentary": true,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": true,
         "cleared": true
       }
@@ -228,6 +234,8 @@
         "corroborating": 0,
         "documentary": true,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": true,
         "cleared": true
       }
@@ -261,43 +269,8 @@
         "corroborating": 0,
         "documentary": true,
         "promotional": false,
-        "gate": true,
-        "cleared": true
-      }
-    },
-    {
-      "title": "New report documents authoritarian use of technology across the globe",
-      "url": "https://edri.org/our-work/new-report-documents-authoritarian-use-of-technology-across-the-globe/",
-      "publisher": "EDRi",
-      "feedId": "edri",
-      "feedKind": "advocacy",
-      "published": "2026-11-19T08:30:47.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 56,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Documents or records",
-            "delta": 20
-          },
-          {
-            "label": "Independent corroboration",
-            "delta": 14
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 1,
-        "documentary": true,
-        "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": true,
         "cleared": true
       }
@@ -331,6 +304,8 @@
         "corroborating": 0,
         "documentary": true,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": true,
         "cleared": true
       }
@@ -368,6 +343,8 @@
         "corroborating": 0,
         "documentary": true,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": true,
         "cleared": true
       }
@@ -401,6 +378,8 @@
         "corroborating": 1,
         "documentary": true,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": true,
         "cleared": true
       }
@@ -438,53 +417,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Data retention is mass surveillance of people’s phone and internet activity",
-      "url": "https://edri.org/our-work/data-retention-is-mass-surveillance-of-peoples-phone-and-internet-activity/",
-      "publisher": "EDRi",
-      "feedId": "edri",
-      "feedKind": "advocacy",
-      "published": "2026-11-09T14:09:09.000Z",
-      "codes": [
-        "P07"
-      ],
-      "matched": [
-        "location data",
-        "privacy",
-        "data protection"
-      ],
-      "matchIn": "summary",
-      "watcher": {
-        "score": 40,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 13
-          },
-          {
-            "label": "Practice matched",
-            "delta": 10
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          },
-          {
-            "label": "Tag matched in summary only",
-            "delta": -5
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -523,6 +457,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -557,6 +493,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -594,6 +532,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -627,6 +567,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -665,6 +607,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -699,6 +643,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -732,35 +678,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Georgia: Near-total impunity after two years of human rights violations in response to protests",
-      "url": "https://www.amnesty.org/en/latest/news/2026/11/georgia-near-total-impunity-after-two-years-of-human-rights-violations-in-response-to-protests/",
-      "publisher": "Amnesty International",
-      "feedId": "amnesty",
-      "feedKind": "advocacy",
-      "published": "2026-11-27T14:20:11.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 28,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -794,6 +713,8 @@
         "corroborating": 0,
         "documentary": true,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": true,
         "cleared": false
       }
@@ -823,6 +744,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -856,6 +779,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -885,6 +810,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -914,102 +841,9 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "How to collaborate with scientists",
-      "url": "https://www.lighthousereports.com/how-to-collaborate-with-scientists/",
-      "publisher": "Lighthouse Reports",
-      "feedId": "lighthouse",
-      "feedKind": "research",
-      "published": "2026-11-26T15:31:58.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 35,
-        "reasons": [
-          {
-            "label": "Research organisation",
-            "delta": 25
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Philippines: Duterte trial a defining test for justice, accountability and future of the ICC",
-      "url": "https://www.amnesty.org/en/latest/news/2026/11/philippines-duterte-trial-a-defining-test-for-justice-accountability-and-future-of-the-icc/",
-      "publisher": "Amnesty International",
-      "feedId": "amnesty",
-      "feedKind": "advocacy",
-      "published": "2026-11-26T12:46:41.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 38,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 13
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Sri Lanka: UN report underscores need to end decades-long impunity for conflict-related crimes",
-      "url": "https://www.amnesty.org/en/latest/news/2026/11/sri-lanka-un-report-underscores-need-to-end-decades-long-impunity-for-conflict-related-crimes/",
-      "publisher": "Amnesty International",
-      "feedId": "amnesty",
-      "feedKind": "advocacy",
-      "published": "2026-11-26T12:16:50.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 45,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Documents or records",
-            "delta": 20
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "gate": true,
         "cleared": false
       }
     },
@@ -1038,35 +872,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Indonesia: One year after devastating Aceh floods, communities face renewed flood risk as recovery stalls",
-      "url": "https://www.amnesty.org/en/latest/news/2026/11/indonesia-one-year-after-aceh-floods-communities-face-flood-risk-as-recovery-stalls/",
-      "publisher": "Amnesty International",
-      "feedId": "amnesty",
-      "feedKind": "advocacy",
-      "published": "2026-11-26T06:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -1100,6 +907,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -1133,6 +942,8 @@
         "corroborating": 1,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": true,
         "cleared": false
       }
@@ -1162,6 +973,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -1195,72 +1008,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "“I have never gotten used to the news”: Duaa Dhainy’s campaigning to halt Saudi Arabia’s executions and save lives",
-      "url": "https://www.amnesty.org/en/latest/news/2026/11/i-have-never-gotten-used-to-the-news-duaa-dhainys-campaigning-to-halt-saudi-arabias-executions-and-save-lives/",
-      "publisher": "Amnesty International",
-      "feedId": "amnesty",
-      "feedKind": "advocacy",
-      "published": "2026-11-25T13:03:16.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 35,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Regulatory finding",
-            "delta": 10
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Israel/OPT: Women and girls bear the crushing toll of Israel’s ongoing genocide in Gaza",
-      "url": "https://www.amnesty.org/en/latest/news/2026/11/women-and-girls-bear-the-crushing-toll-of-israels-ongoing-genocide-in-gaza/",
-      "publisher": "Amnesty International",
-      "feedId": "amnesty",
-      "feedKind": "advocacy",
-      "published": "2026-11-25T00:01:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 35,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Documents or records",
-            "delta": 10
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -1290,6 +1039,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -1319,101 +1070,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Europe: Judgments on ‘instrumentalization’ of migration a devastating blow to the absolute prohibition of torture",
-      "url": "https://www.amnesty.org/en/latest/news/2026/11/instrumentalization-of-migration/",
-      "publisher": "Amnesty International",
-      "feedId": "amnesty",
-      "feedKind": "advocacy",
-      "published": "2026-11-24T17:42:44.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 38,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 13
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Egypt: Authorities must reverse decision to close Mada Masr and drop all charges against its editor in chief Lina Attalah",
-      "url": "https://www.amnesty.org/en/latest/news/2026/11/egypt-authorities-must-reverse-decision-to-close-mada-masr-and-drop-all-charges-against-its-editor-in-chief-lina-attalah/",
-      "publisher": "Amnesty International",
-      "feedId": "amnesty",
-      "feedKind": "advocacy",
-      "published": "2026-11-24T10:04:49.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 38,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 13
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Ethiopia: Lethal artillery strikes on civilian neighbourhoods in Tigray’s Alamata city must be investigated as war crimes",
-      "url": "https://www.amnesty.org/en/latest/news/2026/11/ethiopia-lethal-artillery-strikes-on-civilian-neighbourhoods-in-tigrays-alamata-city-must-be-investigated-as-war-crimes/",
-      "publisher": "Amnesty International",
-      "feedId": "amnesty",
-      "feedKind": "advocacy",
-      "published": "2026-11-24T03:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -1443,6 +1101,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -1472,126 +1132,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Bangladesh: Proposed changes to cyber laws risk granting authorities excessive power to police online content",
-      "url": "https://www.amnesty.org/en/latest/news/2026/11/bangladesh-proposed-changes-to-cyber-laws-risk-granting-authorities-excessive-power-to-police-online-content/",
-      "publisher": "Amnesty International",
-      "feedId": "amnesty",
-      "feedKind": "advocacy",
-      "published": "2026-11-23T13:02:18.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Statement zum Innenausschuss: AlgorithmWatch warnt vor Fiasko bei KI-Migrationsverwaltungsgesetz",
-      "url": "https://algorithmwatch.org/de/statement-zum-innenausschuss-algorithmwatch-warnt-vor-fiasko-bei-ki-migrationsverwaltungsgesetz/",
-      "publisher": "AlgorithmWatch",
-      "feedId": "algorithmwatch",
-      "feedKind": "research",
-      "published": "2026-11-23T06:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 32,
-        "reasons": [
-          {
-            "label": "Research organisation",
-            "delta": 25
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Mali: Write for Rights global campaign supporting arbitrarily detained trader and influencer Rokiatou ‘Rose Vie Chère’ Doumbia",
-      "url": "https://www.amnesty.org/en/latest/news/2026/11/mali-campaign-rokiatou-doumbia/",
-      "publisher": "Amnesty International",
-      "feedId": "amnesty",
-      "feedKind": "advocacy",
-      "published": "2026-11-23T01:01:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "COP31: Resistance stops ‘polluters’ charter’ as summit fails people and planet",
-      "url": "https://www.amnesty.org/en/latest/news/2026/11/cop31-resistance-stops-polluters-charter-as-summit-fails-people-and-planet/",
-      "publisher": "Amnesty International",
-      "feedId": "amnesty",
-      "feedKind": "advocacy",
-      "published": "2026-11-22T14:12:03.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 33,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -1625,6 +1167,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -1654,113 +1198,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "EDRi-gram, 19 November 2026",
-      "url": "https://edri.org/our-work/edri-gram-19-november-2026/",
-      "publisher": "EDRi",
-      "feedId": "edri",
-      "feedKind": "advocacy",
-      "published": "2026-11-19T08:50:54.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 15,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          },
-          {
-            "label": "Promotional framing",
-            "delta": -15
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "EU transforms Frontex into a high-tech deportation command centre",
-      "url": "https://edri.org/our-work/eu-transforms-frontex-into-a-high-tech-deportation-command-centre/",
-      "publisher": "EDRi",
-      "feedId": "edri",
-      "feedKind": "advocacy",
-      "published": "2026-11-19T08:30:02.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 46,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Regulatory finding",
-            "delta": 10
-          },
-          {
-            "label": "Independent corroboration",
-            "delta": 14
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 1,
-        "documentary": false,
-        "promotional": false,
-        "gate": true,
-        "cleared": false
-      }
-    },
-    {
-      "title": "One year later, a broad coalition tells EU lawmakers: do not simplify away people’s rights with the Digital Omnibus",
-      "url": "https://edri.org/our-work/one-year-later-digital-omnibus-broad-coalition-tells-eu-lawmakers-do-not-simplify-peoples-rights/",
-      "publisher": "EDRi",
-      "feedId": "edri",
-      "feedKind": "advocacy",
-      "published": "2026-11-19T06:00:46.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 32,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Regulatory finding",
-            "delta": 10
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -1790,35 +1229,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Job Opening: Operations Manager*in (Office, Events, Projektmanagement)",
-      "url": "https://algorithmwatch.org/de/job-opening-operations-managerin/",
-      "publisher": "AlgorithmWatch",
-      "feedId": "algorithmwatch",
-      "feedKind": "research",
-      "published": "2026-11-18T16:38:51.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 29,
-        "reasons": [
-          {
-            "label": "Research organisation",
-            "delta": 25
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -1852,6 +1264,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -1885,40 +1299,9 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "The Commission invites feedback on its social media ban proposal – join us in venting your frustration!",
-      "url": "https://edri.org/our-work/participate-in-the-public-consultation-on-the-european-commissions-kids-act-proposal/",
-      "publisher": "EDRi",
-      "feedId": "edri",
-      "feedKind": "advocacy",
-      "published": "2026-11-18T11:34:58.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 42,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Regulatory finding",
-            "delta": 20
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "gate": true,
         "cleared": false
       }
     },
@@ -1951,6 +1334,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -1980,6 +1365,8 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
@@ -2021,17 +1408,19 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": true,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }
     },
     {
-      "title": "AI and Elections",
-      "url": "https://algorithmwatch.org/en/ai-and-elections/",
-      "publisher": "AlgorithmWatch",
-      "feedId": "algorithmwatch",
+      "title": "PI's submission to the UK government's Make Work Pay consultation",
+      "url": "https://privacyinternational.org/advocacy/5890/pis-submission-uk-governments-make-work-pay-consultation",
+      "publisher": "Privacy International",
+      "feedId": "privacyinternational",
       "feedKind": "research",
-      "published": "2026-11-17T14:42:29.000Z",
+      "published": "2026-11-16T10:54:48.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
@@ -2050,6 +1439,655 @@
         "corroborating": 0,
         "documentary": false,
         "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Security Agencies Worldwide Found to Use Ad-Based Surveillance System",
+      "url": "https://citizenlab.ca/security-agencies-worldwide-found-to-use-ad-based-surveillance-system/",
+      "publisher": "Citizen Lab",
+      "feedId": "citizenlab",
+      "feedKind": "research",
+      "published": "2026-11-12T20:31:26.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 29,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Citizen Lab Researchers Win IRTF Applied Networking Research Prize",
+      "url": "https://citizenlab.ca/citizen-lab-researchers-win-irtf-applied-networking-research-prize/",
+      "publisher": "Citizen Lab",
+      "feedId": "citizenlab",
+      "feedKind": "research",
+      "published": "2026-11-03T16:19:27.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 29,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "What are the dangers of Intelligence Agencies using AI tools for surveillance?",
+      "url": "https://privacyinternational.org/news-analysis/5881/what-are-dangers-intelligence-agencies-using-ai-tools-surveillance",
+      "publisher": "Privacy International",
+      "feedId": "privacyinternational",
+      "feedKind": "research",
+      "published": "2026-11-03T15:09:54.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 29,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Artifical Intelligence Agencies: The Use and Regulation of AI in UK Intelligence Agencies",
+      "url": "https://privacyinternational.org/report/5880/artifical-intelligence-agencies-use-and-regulation-ai-uk-intelligence-agencies",
+      "publisher": "Privacy International",
+      "feedId": "privacyinternational",
+      "feedKind": "research",
+      "published": "2026-11-03T14:57:24.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 29,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Artificial Intelligence Agencies",
+      "url": "https://privacyinternational.org/long-read/5879/artificial-intelligence-agencies",
+      "publisher": "Privacy International",
+      "feedId": "privacyinternational",
+      "feedKind": "research",
+      "published": "2026-11-03T14:25:35.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 29,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "CPJ outraged by Egypt court conviction of journalist Lina Attalah, order of Mada Masr’s closure",
+      "url": "https://www.accessnow.org/press-release/mada-masrs-closure/",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2026-10-28T20:26:06.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 43,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Court or legal record",
+            "delta": 25
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": false
+      }
+    },
+    {
+      "title": "EU transforms Frontex into a high-tech deportation command centre",
+      "url": "https://www.accessnow.org/press-release/eu-transforms-frontex-into-a-high-tech-deportation-command-centre/",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2026-10-28T14:49:23.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 32,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Independent corroboration",
+            "delta": 14
+          }
+        ],
+        "corroborating": 1,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": false
+      }
+    },
+    {
+      "title": "AI training platform Outlier illegally surveils European platform workers",
+      "url": "https://noyb.eu/en/ai-training-platform-outlier-illegally-surveils-european-platform-workers",
+      "publisher": "noyb",
+      "feedId": "noyb",
+      "feedKind": "litigation",
+      "published": "2026-10-27T06:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 42,
+        "reasons": [
+          {
+            "label": "Litigation outlet",
+            "delta": 22
+          },
+          {
+            "label": "Documents or records",
+            "delta": 20
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Urgent global call following the referral of Mada Masr Editor-in-Chief Lina Attalah to trial",
+      "url": "https://www.accessnow.org/press-release/https-www-accessnow-org-press-release-urgent-global-call-following-the-referral-of-mada-masr-editor-in-chief-lina-attalah-to-trial/",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2026-10-23T17:06:33.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 18,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "AI: EU Member States approve “digital expropriation” for AI companies",
+      "url": "https://noyb.eu/en/ai-eu-member-states-approve-digital-expropriation-europeans-ai-companies",
+      "publisher": "noyb",
+      "feedId": "noyb",
+      "feedKind": "litigation",
+      "published": "2026-10-23T10:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 22,
+        "reasons": [
+          {
+            "label": "Litigation outlet",
+            "delta": 22
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Openness in AI development: a path to long-term independence",
+      "url": "https://www.accessnow.org/openness-in-ai-development/?pk_campaign=feed&pk_kwd=openness-in-ai-development",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2026-10-21T14:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 18,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Investigating dual-use technology: the war machine doesn’t stop",
+      "url": "https://privacyinternational.org/long-read/5876/investigating-dual-use-technology-war-machine-doesnt-stop",
+      "publisher": "Privacy International",
+      "feedId": "privacyinternational",
+      "feedKind": "research",
+      "published": "2026-10-19T13:08:10.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Annual Report 2025 out now!",
+      "url": "https://noyb.eu/en/annual-report-2025-out-now",
+      "publisher": "noyb",
+      "feedId": "noyb",
+      "feedKind": "litigation",
+      "published": "2026-10-13T07:29:34.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 40,
+        "reasons": [
+          {
+            "label": "Litigation outlet",
+            "delta": 22
+          },
+          {
+            "label": "Court or legal record",
+            "delta": 25
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Promotional framing",
+            "delta": -15
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Ranking: Who in the EU Parliament fights for your privacy – and who for Big Tech?!",
+      "url": "https://noyb.eu/en/ranking-who-eu-parliament-fights-your-privacy-and-who-big-tech",
+      "publisher": "noyb",
+      "feedId": "noyb",
+      "feedKind": "litigation",
+      "published": "2026-10-12T04:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 42,
+        "reasons": [
+          {
+            "label": "Litigation outlet",
+            "delta": 22
+          },
+          {
+            "label": "Regulatory finding",
+            "delta": 20
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Access Now at CIPESA’s 2026 FIFAfrica",
+      "url": "https://www.accessnow.org/event/2026-fifafrica/",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2026-10-01T13:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 26,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "AI: EU Member States plan “digital expropriation” of Europeans in the interest of AI companies",
+      "url": "https://noyb.eu/en/ai-eu-member-states-plan-digital-expropriation-europeans-interest-ai-companies",
+      "publisher": "noyb",
+      "feedId": "noyb",
+      "feedKind": "litigation",
+      "published": "2026-09-21T04:06:31.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 42,
+        "reasons": [
+          {
+            "label": "Litigation outlet",
+            "delta": 22
+          },
+          {
+            "label": "Documents or records",
+            "delta": 20
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": false
+      }
+    },
+    {
+      "title": "SCHUFA insists on shadow database. noyb lawsuit now certain",
+      "url": "https://noyb.eu/en/schufa-insists-shadow-database-noyb-lawsuit-now-certain",
+      "publisher": "noyb",
+      "feedId": "noyb",
+      "feedKind": "litigation",
+      "published": "2026-09-10T06:31:49.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 47,
+        "reasons": [
+          {
+            "label": "Litigation outlet",
+            "delta": 22
+          },
+          {
+            "label": "Court or legal record",
+            "delta": 25
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Open Letter: Civil society coalition urges EU to kill the cookie banner!",
+      "url": "https://noyb.eu/en/open-letter-civil-society-coalition-urges-eu-kill-cookie-banner",
+      "publisher": "noyb",
+      "feedId": "noyb",
+      "feedKind": "litigation",
+      "published": "2026-09-10T05:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 42,
+        "reasons": [
+          {
+            "label": "Litigation outlet",
+            "delta": 22
+          },
+          {
+            "label": "Regulatory finding",
+            "delta": 20
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Supreme Court: CRIF illegally collected data of millions in Austria. Way clear for class action!",
+      "url": "https://noyb.eu/en/supreme-court-crif-illegally-collected-data-millions-austria-way-clear-class-action",
+      "publisher": "noyb",
+      "feedId": "noyb",
+      "feedKind": "litigation",
+      "published": "2026-09-01T08:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 47,
+        "reasons": [
+          {
+            "label": "Litigation outlet",
+            "delta": 22
+          },
+          {
+            "label": "Court or legal record",
+            "delta": 25
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": false
+      }
+    },
+    {
+      "title": "‘Shadow database’ scandal: noyb sends SCHUFA cease-and-desist letter; interest list for class action opened",
+      "url": "https://noyb.eu/en/shadow-database-scandal-noyb-sends-schufa-cease-and-desist-letter-interest-list-class-action",
+      "publisher": "noyb",
+      "feedId": "noyb",
+      "feedKind": "litigation",
+      "published": "2026-08-26T04:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 42,
+        "reasons": [
+          {
+            "label": "Litigation outlet",
+            "delta": 22
+          },
+          {
+            "label": "Documents or records",
+            "delta": 20
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Protecting Defenders Online: United Nations Human Rights Council 49th Session Side Event",
+      "url": "https://www.accessnow.org/event/protecting-defenders-online-united-nations-human-rights-council-49th-session-side-event/",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2022-03-29T17:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 11,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Promotional framing",
+            "delta": -15
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
         "gate": false,
         "cleared": false
       }

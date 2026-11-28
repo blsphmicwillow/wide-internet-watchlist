@@ -11,6 +11,7 @@ export const WATCHER = {
 };
 
 const SOURCE_TIER = {
+  submission: { points: 6, label: "Submitted site" },
   research: { points: 25, label: "Research organisation" },
   litigation: { points: 22, label: "Litigation outlet" },
   advocacy: { points: 18, label: "Advocacy organisation" },
@@ -122,6 +123,13 @@ export function scoreItem(item, peers = []) {
 
   score = Math.max(0, Math.min(100, Math.round(score)));
 
+  // A submission is one person's claim about a site. It cannot verify itself:
+  // until another publisher carries the same story, the score is held below
+  // the threshold, however documented the description reads.
+  const submittedItem = item.feedKind === "submission";
+  const limited = submittedItem && corroborating.length === 0;
+  if (limited) score = Math.min(score, WATCHER.threshold - 1);
+
   // A good publisher and a number are not evidence of a document. To leave
   // the open pool an item needs one documentary signal, or a second publisher.
   const gate = documentaryCounts || corroborating.length > 0;
@@ -131,6 +139,8 @@ export function scoreItem(item, peers = []) {
     corroborating: corroborating.length,
     documentary: documentaryCounts,
     promotional: selfPromotional,
+    submitted: submittedItem,
+    limited,
     gate,
     cleared: score >= WATCHER.threshold && gate,
   };

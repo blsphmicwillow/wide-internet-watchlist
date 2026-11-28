@@ -1,4 +1,5 @@
 import { scoreItems } from "./watcher.js";
+import { loadSubmissions, submissionToItem } from "./submissions.js";
 
 export const FEEDS = [
   { id: "citizenlab", publisher: "Citizen Lab", url: "https://citizenlab.ca/feed/", kind: "research" },
@@ -251,13 +252,26 @@ export async function buildSignalFeed() {
     unique.push({ ...item, codes: tag.codes, matched: tag.matched, matchIn: tag.matchIn });
   }
 
+  // Submissions are read like any other item, then marked so the list can
+  // show where they came from and so the scorer can refuse to let a site
+  // verify itself.
+  const submissions = await loadSubmissions();
+  for (const entry of submissions.slice(-50)) {
+    if (!entry || !entry.url) continue;
+    const item = submissionToItem(entry);
+    if (seen.has(item.url)) continue;
+    seen.add(item.url);
+    const tag = classify(item);
+    unique.push({ ...item, codes: tag.codes, matched: tag.matched, matchIn: tag.matchIn, submitted: true });
+  }
+
   const { items: scored, stats } = scoreItems(unique);
   const publishable = scored.map(({ summary, ...rest }) => rest);
 
   // Cleared items first, then flagged items, then newest. A feed of 60
   // chronologically sorted headlines buries the few that matter.
   const time = (item) => (item.published ? Date.parse(item.published) : 0);
-  publishable.sort((a, b) => {
+  const order = (a, b) => {
     const ac = a.watcher.cleared ? 1 : 0;
     const bc = b.watcher.cleared ? 1 : 0;
     if (ac !== bc) return bc - ac;
@@ -265,9 +279,19 @@ export async function buildSignalFeed() {
     const bf = b.codes.length ? 1 : 0;
     if (af !== bf) return bf - af;
     return time(b) - time(a);
-  });
+  };
 
-  const shownItems = publishable.slice(0, MAX_ITEMS);
+  // Submissions keep a reserved seat, so a fresh batch of feeds cannot push
+  // them out before anyone has read them.
+  const feedItems = publishable.filter((item) => !item.submitted);
+  const submittedItems = publishable.filter((item) => item.submitted);
+  const reserved = Math.min(submittedItems.length, 10);
+  const shownItems = [
+    ...feedItems.slice(0, MAX_ITEMS - reserved),
+    ...submittedItems.slice(0, reserved),
+  ];
+  shownItems.sort(order);
+
   const shownScores = shownItems.map((item) => item.watcher.score).sort((a, b) => a - b);
   const shown = {
     threshold: stats.threshold,
@@ -285,6 +309,14 @@ export async function buildSignalFeed() {
       cleared: mine.filter((item) => item.watcher.cleared).length,
     };
   });
+  if (submittedItems.length) {
+    publishers.push({
+      publisher: "Submitted",
+      kind: "submission",
+      items: submittedItems.length,
+      cleared: submittedItems.filter((item) => item.watcher.cleared).length,
+    });
+  }
 
   const payload = {
     generatedAt: new Date().toISOString(),

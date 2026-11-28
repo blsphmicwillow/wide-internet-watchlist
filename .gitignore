@@ -7,6 +7,3 @@ Thumbs.db
 .env.*
 !.env.example
 .tools/
-
-# visitor submissions, kept out of git
-/submissions.json

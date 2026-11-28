@@ -29,6 +29,7 @@
     <a href="#method">Method</a>
     <a href="#position">Position</a>
     <a href="#operations">Operations</a>
+    <a href="#manifestoDialog" data-manifesto>Manifesto</a>
   </nav>
 </header>
 
@@ -319,11 +320,6 @@
         <textarea id="submitDetails" name="details" rows="5" maxlength="2000" required placeholder="The practice, where it is used, and any document that shows it."></textarea>
       </div>
 
-      <div class="field">
-        <label for="submitContact">Contact, optional</label>
-        <input id="submitContact" name="contact" type="email" maxlength="200" placeholder="you@example.com">
-      </div>
-
       <div class="field trap" aria-hidden="true">
         <label for="submitWebsite">Website</label>
         <input id="submitWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
@@ -331,7 +327,7 @@
 
       <div class="form-foot">
         <button class="send" type="submit">Send for review</button>
-        <p class="form-note">Kept private with the project. No account and no tracking.</p>
+        <p class="form-note">Read by The Watcher when it arrives and published as a row at the next refresh. Do not send anything private.</p>
       </div>
 
       <p class="form-status" id="submitStatus" role="status" aria-live="polite"></p>
@@ -349,11 +345,21 @@
       <a href="#method">Method</a>
       <a href="#position">Position</a>
       <a href="#operations">Operations</a>
+      <a href="#manifestoDialog" data-manifesto>Manifesto</a>
       <a href="#submit">Submit</a>
     </nav>
     <span class="footer-note">Text CC BY 4.0, code MIT</span>
   </div>
 </footer>
+
+<dialog class="manifesto" id="manifestoDialog" aria-labelledby="manifestoTitle">
+  <div class="manifesto-inner">
+    <p class="label">Manifesto</p>
+    <h2 id="manifestoTitle">Work In Progress</h2>
+    <p class="manifesto-sub">A Manifesto of a free-er internet is on the works, we will share with you our aim and potential future of a better and safer lifestyle.</p>
+    <button class="send" id="manifestoClose" type="button">Close</button>
+  </div>
+</dialog>
 
 <script src="/app.js" type="module"></script>
 </body>

@@ -798,6 +798,49 @@ tr.cite-row td { padding: 0 0 18px; border-bottom: 1px solid var(--line); }
   color: var(--dim);
 }
 
+/* manifesto dialog */
+
+dialog.manifesto {
+  border: 1px solid var(--line-2);
+  background: var(--bg);
+  color: var(--fg);
+  padding: 0;
+  width: calc(100% - 40px);
+  max-width: 620px;
+}
+
+dialog.manifesto::backdrop { background: rgba(0, 0, 0, 0.74); }
+
+dialog.manifesto[open] {
+  animation: dialog-in 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes dialog-in {
+  from { opacity: 0; transform: translateY(12px) scale(0.99); }
+  to { opacity: 1; transform: none; }
+}
+
+.manifesto-inner { padding: 48px 44px 40px; }
+
+.manifesto-inner h2 {
+  margin: 0;
+  font-size: clamp(30px, 4.4vw, 46px);
+  font-weight: 400;
+  letter-spacing: -0.03em;
+}
+
+.manifesto-sub {
+  margin: 20px 0 34px;
+  max-width: 46ch;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+@media (max-width: 680px) {
+  .manifesto-inner { padding: 34px 24px 28px; }
+}
+
 /* submit form */
 
 .inline-link {

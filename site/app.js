@@ -229,7 +229,10 @@ function detailRow(item) {
     : item.watcher.score >= state.watcher.threshold
       ? `The score clears ${state.watcher.threshold}, but no document or corroboration was found, so it stays in the pool.`
       : "Below the threshold. It stays in the open pool.";
-  box.append(el("p", "why-note", note));
+  const prefix = item.watcher.limited
+    ? "Submitted site. The score stays below the threshold until another publisher carries the same story. "
+    : "";
+  box.append(el("p", "why-note", prefix + note));
 
   td.append(box);
   tr.append(td);
@@ -583,6 +586,25 @@ function initMotion() {
   for (const target of targets) observer.observe(target);
 }
 
+function initManifesto() {
+  const dialog = document.getElementById("manifestoDialog");
+  if (!dialog) return;
+
+  for (const trigger of document.querySelectorAll("[data-manifesto]")) {
+    trigger.addEventListener("click", (event) => {
+      event.preventDefault();
+      dialog.showModal();
+    });
+  }
+
+  const close = document.getElementById("manifestoClose");
+  if (close) close.addEventListener("click", () => dialog.close());
+
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+}
+
 function initForm() {
   const form = document.getElementById("submitForm");
   if (!form) return;
@@ -591,7 +613,6 @@ function initForm() {
   const button = form.querySelector('button[type="submit"]');
   const url = document.getElementById("submitUrl");
   const details = document.getElementById("submitDetails");
-  const contact = document.getElementById("submitContact");
   const trap = document.getElementById("submitWebsite");
 
   const say = (message, kind) => {
@@ -605,7 +626,6 @@ function initForm() {
     const data = {
       url: url.value.trim(),
       details: details.value.trim(),
-      contact: contact.value.trim(),
       website: trap.value,
     };
 
@@ -632,7 +652,13 @@ function initForm() {
       const result = await response.json().catch(() => ({}));
       if (!response.ok) throw new Error(result.error || `HTTP ${response.status}`);
       form.reset();
-      say("Received. It is in the review queue.", "ok");
+      const score = typeof result.score === "number" ? result.score : null;
+      say(
+        score === null
+          ? "Received. It joins the list at the next refresh."
+          : `Received. The Watcher read it at ${score} of 100; it joins the list at the next refresh.`,
+        "ok",
+      );
     } catch (error) {
       say(`Not sent. ${String(error.message || error)}`, "error");
     } finally {
@@ -644,6 +670,7 @@ function initForm() {
 initTabs();
 initTools();
 initForm();
+initManifesto();
 initMotion();
 els.refresh.addEventListener("click", load);
 load();
