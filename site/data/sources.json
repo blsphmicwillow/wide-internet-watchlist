@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T14:39:35.071Z",
+  "checkedAt": "2026-11-28T14:45:13.992Z",
   "feeds": [
     {
       "publisher": "Citizen Lab",
@@ -8,7 +8,7 @@
       "status": 200,
       "items": 10,
       "newest": "2026-11-25T18:54:06.000Z",
-      "ms": 521,
+      "ms": 850,
       "sampled": [
         {
           "url": "https://citizenlab.ca/",
@@ -31,7 +31,7 @@
       "status": 200,
       "items": 50,
       "newest": "2026-11-27T08:00:01.000Z",
-      "ms": 192,
+      "ms": 203,
       "sampled": [
         {
           "url": "https://www.eff.org/rss/updates.xml",
@@ -54,7 +54,7 @@
       "status": 200,
       "items": 5,
       "newest": "2026-11-27T14:15:00.000Z",
-      "ms": 557,
+      "ms": 556,
       "sampled": [
         {
           "url": "https://therecord.media/feed",
@@ -77,7 +77,7 @@
       "status": 200,
       "items": 15,
       "newest": "2026-11-26T08:51:32.000Z",
-      "ms": 328,
+      "ms": 408,
       "sampled": [
         {
           "url": "https://www.accessnow.org/",
@@ -100,7 +100,7 @@
       "status": 200,
       "items": 294,
       "newest": "2026-10-29T10:47:23.000Z",
-      "ms": 1028,
+      "ms": 1091,
       "sampled": [
         {
           "url": "https://noyb.eu/en",
@@ -123,7 +123,7 @@
       "status": 200,
       "items": 10,
       "newest": "2026-11-19T12:26:34.000Z",
-      "ms": 177,
+      "ms": 196,
       "sampled": [
         {
           "url": "https://privacyinternational.org/",
@@ -146,7 +146,7 @@
       "status": 200,
       "items": 12,
       "newest": "2026-11-27T14:20:11.000Z",
-      "ms": 120,
+      "ms": 136,
       "sampled": [
         {
           "url": "https://www.amnesty.org/en/latest/news/2026/11/georgia-near-total-impunity-after-two-years-of-human-rights-violations-in-response-to-protests/",
@@ -169,7 +169,7 @@
       "status": 200,
       "items": 10,
       "newest": "2026-11-23T06:00:00.000Z",
-      "ms": 353,
+      "ms": 363,
       "sampled": [
         {
           "url": "https://algorithmwatch.org",
@@ -192,7 +192,7 @@
       "status": 200,
       "items": 10,
       "newest": "2026-11-26T15:31:58.000Z",
-      "ms": 342,
+      "ms": 374,
       "sampled": [
         {
           "url": "https://www.lighthousereports.com/",
@@ -215,7 +215,7 @@
       "status": 200,
       "items": 20,
       "newest": "2026-11-19T08:50:54.000Z",
-      "ms": 448,
+      "ms": 427,
       "sampled": [
         {
           "url": "https://edri.org/",

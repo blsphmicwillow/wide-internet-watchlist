@@ -92,11 +92,11 @@ function renderRows() {
 
     const codeCell = el("td", "c");
     if (item.codes.length) {
+      const weak = item.matchIn === "summary";
       for (const code of item.codes) {
-        const chip = el("span", "code-chip", code);
-        chip.title = item.matched && item.matched.length
-          ? `matched: ${item.matched.join(", ")}`
-          : "auto-tagged";
+        const chip = el("span", weak ? "code-chip weak" : "code-chip", code);
+        const terms = item.matched && item.matched.length ? `matched: ${item.matched.join(", ")}` : "auto-tagged";
+        chip.title = weak ? `${terms} (summary only, not the headline)` : terms;
         codeCell.append(chip);
       }
     } else {
@@ -137,11 +137,11 @@ function renderStatus(payload) {
 
 async function fetchSignals() {
   try {
-    const live = await fetch("/api/signals", { headers: { Accept: "application/json" } });
+    const live = await fetch("/api/signals", { headers: { Accept: "application/json" }, cache: "no-store" });
     if (!live.ok) throw new Error(`HTTP ${live.status}`);
     return await live.json();
   } catch (error) {
-    const snapshot = await fetch("/data/signals.json", { headers: { Accept: "application/json" } });
+    const snapshot = await fetch("/data/signals.json", { headers: { Accept: "application/json" }, cache: "no-store" });
     if (!snapshot.ok) throw error;
     const payload = await snapshot.json();
     return { ...payload, snapshot: true };
@@ -209,6 +209,68 @@ function initTabs() {
   });
 }
 
+function initMotion() {
+  const targets = [...document.querySelectorAll("[data-reveal], [data-stagger]")];
+  if (!targets.length) return;
+
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce || !("IntersectionObserver" in window)) {
+    for (const target of targets) target.classList.add("in");
+    return;
+  }
+
+  for (const target of targets) {
+    if (!target.hasAttribute("data-stagger")) continue;
+    [...target.children].forEach((child, index) => child.style.setProperty("--i", index));
+  }
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.add("in");
+        observer.unobserve(entry.target);
+      }
+    },
+    { rootMargin: "0px 0px -10% 0px", threshold: 0.1 },
+  );
+
+  for (const target of targets) observer.observe(target);
+}
+
+function initCounters() {
+  const nodes = [...document.querySelectorAll("[data-count]")];
+  if (!nodes.length) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const run = (node) => {
+    const to = Number(node.dataset.count);
+    if (!to) return;
+    const started = performance.now();
+    const tick = (now) => {
+      const progress = Math.min(1, (now - started) / 850);
+      node.textContent = String(Math.round(to * (1 - Math.pow(1 - progress, 3))));
+      if (progress < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        run(entry.target);
+        observer.unobserve(entry.target);
+      }
+    },
+    { threshold: 0.5 },
+  );
+
+  for (const node of nodes) observer.observe(node);
+}
+
 initTabs();
+initMotion();
+initCounters();
 els.refresh.addEventListener("click", load);
 load();

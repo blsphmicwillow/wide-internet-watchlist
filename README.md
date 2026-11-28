@@ -30,8 +30,11 @@ Two maintenance scripts sit beside it:
 
 ```
 bun site/refresh.js        # rebuild site/data/signals.json, the static fallback
+bun site/tag-audit.js      # score the tagger on labelled headlines, audit live tags
 bun site/verify-sources.js # check every feed, sample links, re-check dossier citations
 ```
+
+`tag-audit.js` runs the keyword tagger against twenty hand-labelled headlines and exits non-zero if fewer than ninety percent get the code a reader would give. It then audits the live feed and records how many tags rest only on the publisher's summary rather than the headline; those rows carry a dashed code on the site. Written to `site/data/tag-audit.json`.
 
 `refresh.js` writes only when the collected content changes, so the repository does not fill with identical snapshots. `.github/workflows/refresh.yml` runs it hourly and commits the result, which keeps the list current without anyone opening the page. If live collection fails, the site serves the snapshot and says so.
 

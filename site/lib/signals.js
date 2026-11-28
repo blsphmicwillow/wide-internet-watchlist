@@ -59,7 +59,7 @@ const TERMS = {
     ["addictive", 1], ["manipulat", 1], ["algorithm", 1], ["targeting", 1],
   ],
   P07: [
-    ["data broker", 2], ["data brokering", 2], ["adtech", 2], ["data sharing", 2],
+    ["data broker", 2], ["data brokering", 2], ["adtech", 2], ["data sharing", 1],
     ["location data", 2], ["data marketplace", 2], ["personal data", 1], ["privacy", 1],
     ["tracking", 1], ["cookies", 1], ["data protection", 1], ["gdpr", 1],
   ],
@@ -157,22 +157,36 @@ function parseFeed(xml, feed) {
   return items;
 }
 
-function classify(item) {
+export function classify(item) {
   // Headlines are thin. Classify on the publisher's own summary as well,
-  // but never republish that summary.
-  const haystack = ` ${item.title.toLowerCase()} ${(item.summary || "").toLowerCase()} `;
+  // but never republish that summary, and record where the match came from
+  // so that summary-only tags can be marked as weaker in the ledger.
+  const title = (item.title || "").toLowerCase();
+  // Roundups mention every subject in the news that week. Their summaries
+  // would tag them with half the registry, so they are read by headline only.
+  const isRoundup = /(roundup|round-up|newsletter|digest|this week|weekly|edri-gram|annual report|briefing)/.test(title);
+  const summary = isRoundup ? "" : (item.summary || "").toLowerCase();
   const scored = [];
 
   for (const [code, terms] of Object.entries(TERMS)) {
     let score = 0;
+    let titleHits = 0;
+    let specificHits = 0;
     const matched = [];
     for (const [term, weight] of terms) {
-      if (haystack.includes(term)) {
+      const inTitle = title.includes(term);
+      if (inTitle || summary.includes(term)) {
         score += weight;
+        if (weight >= 2) specificHits += 1;
+        if (inTitle) titleHits += 1;
         matched.push(term);
       }
     }
-    if (score >= MIN_SCORE) scored.push({ code, score, matched });
+    // Generic words such as "privacy" or "police" describe the field, not the
+    // practice. A code needs at least one term specific enough to stand alone.
+    if (score >= MIN_SCORE && specificHits > 0) {
+      scored.push({ code, score, matched, titleHits });
+    }
   }
 
   scored.sort((a, b) => b.score - a.score);
@@ -180,6 +194,7 @@ function classify(item) {
   return {
     codes: top.map((s) => s.code),
     matched: top.flatMap((s) => s.matched).slice(0, 4),
+    matchIn: top.length && top.every((s) => s.titleHits === 0) ? "summary" : "title",
   };
 }
 
@@ -230,7 +245,7 @@ export async function buildSignalFeed() {
     seen.add(item.url);
     const tag = classify(item);
     const { summary, ...pub } = item;
-    unique.push({ ...pub, codes: tag.codes, matched: tag.matched });
+    unique.push({ ...pub, codes: tag.codes, matched: tag.matched, matchIn: tag.matchIn });
   }
 
   // Flagged items first, then newest first within each group. A feed of

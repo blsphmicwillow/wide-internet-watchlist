@@ -1,0 +1,42 @@
+{
+  "checkedAt": "2026-11-28T14:45:34.476Z",
+  "fixtures": {
+    "total": 20,
+    "correct": 20,
+    "precision": 1,
+    "misses": []
+  },
+  "live": {
+    "items": 60,
+    "tagged": 12,
+    "summaryOnly": 2,
+    "summaryOnlyShare": 0.167,
+    "examples": [
+      {
+        "codes": [
+          "P07"
+        ],
+        "publisher": "EDRi",
+        "title": "Data retention is mass surveillance of people’s phone and internet activity",
+        "matched": [
+          "location data",
+          "privacy",
+          "data protection"
+        ]
+      },
+      {
+        "codes": [
+          "P04"
+        ],
+        "publisher": "Citizen Lab",
+        "title": "Politicians in U.S. and E.U. Say Targeted Ads Are a Security Risk",
+        "matched": [
+          "spyware"
+        ]
+      }
+    ],
+    "feedsOk": 10,
+    "feeds": 10
+  },
+  "hash": "2a4848747c9b8d12"
+}

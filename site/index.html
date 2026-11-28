@@ -6,7 +6,12 @@
 <meta name="color-scheme" content="dark">
 <title>Wide Internet Watchlist</title>
 <meta name="description" content="A public record of technology practices that should be prohibited, and where they are in use.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wide Internet Watchlist">
+<meta property="og:description" content="A public record of technology practices that should be prohibited, and where they are in use.">
+<meta name="theme-color" content="#0a0b0c">
 <link rel="stylesheet" href="/styles.css">
+<script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
 
@@ -23,24 +28,25 @@
     <a href="#prohibitions">Prohibitions</a>
     <a href="#method">Method</a>
     <a href="#position">Position</a>
+    <a href="#follow-ups">Follow-ups</a>
   </nav>
 </header>
 
 <main id="top">
 
   <section class="masthead">
-    <h1>Some technology<br>should not be built.</h1>
-    <p class="sub">A public record of the practices that should be prohibited, and where they are in use.</p>
-    <div class="statline" aria-label="Registry at a glance">
-      <span><b>11</b> prohibitions</span>
-      <span><b>1</b> entry</span>
-      <span><b>0</b> verified</span>
-      <span><b>10</b> sources</span>
+    <h1 data-reveal>Some technology<br>should not be built.</h1>
+    <p class="sub" data-reveal>A public record of the practices that should be prohibited, and where they are in use.</p>
+    <div class="statline" data-stagger aria-label="Registry at a glance">
+      <span><b data-count="11">11</b> prohibitions</span>
+      <span><b data-count="1">1</b> entry</span>
+      <span><b data-count="0">0</b> verified</span>
+      <span><b data-count="10">10</b> sources</span>
     </div>
   </section>
 
   <section id="watchlist" class="section">
-    <div class="section-head">
+    <div class="section-head" data-reveal>
       <p class="label">01 / Watchlist</p>
       <div>
         <h2>Signals, unreviewed.</h2>
@@ -58,7 +64,7 @@
 
     <p class="feed-line" id="feedStatus" aria-live="polite">Connecting to sources.</p>
 
-    <table class="ledger">
+    <table class="ledger" data-reveal>
       <thead>
         <tr>
           <th scope="col" class="n">No.</th>
@@ -77,7 +83,7 @@
   </section>
 
   <section id="prohibitions" class="section">
-    <div class="section-head">
+    <div class="section-head" data-reveal>
       <p class="label">02 / Prohibitions</p>
       <div>
         <h2>Eleven tests.</h2>
@@ -85,7 +91,7 @@
       </div>
     </div>
 
-    <ol class="codes">
+    <ol class="codes" data-stagger>
       <li><span class="code">P01</span><h3>Mass biometric identification</h3><p>Identifying or tracking people by face, voice, gait, or iris across a population or in public space, without individualised judicial authorisation.</p></li>
       <li><span class="code">P02</span><h3>Population-scale social scoring</h3><p>Composite scores drawn from behaviour or association that gate access to services, travel, or work, with no notice, no reasons, and no appeal.</p></li>
       <li><span class="code">P03</span><h3>Automated censorship at scale</h3><p>Systematic suppression of lawful expression by keyword, hash, filter, or ranking, under state instruction or state pressure, without individual review.</p></li>
@@ -101,7 +107,7 @@
   </section>
 
   <section id="method" class="section">
-    <div class="section-head">
+    <div class="section-head" data-reveal>
       <p class="label">03 / Method</p>
       <div>
         <h2>What an entry has to survive.</h2>
@@ -109,7 +115,7 @@
       </div>
     </div>
 
-    <div class="method">
+    <div class="method" data-reveal>
       <div class="method-text">
         <p>Primary documents come first: judgments, contracts, procurement and export records, regulatory decisions. Reproducible technical work comes second. Reporting comes third, and can open a case but cannot close one.</p>
         <p>Every citation is opened by a second person, who confirms it supports the sentence it is attached to. The entity named gets fourteen days to respond, and the response is published beside the entry.</p>
@@ -124,7 +130,7 @@
   </section>
 
   <section id="position" class="section">
-    <div class="section-head">
+    <div class="section-head" data-reveal>
       <p class="label">04 / Position</p>
       <div>
         <h2>What follows from the record.</h2>
@@ -132,7 +138,7 @@
       </div>
     </div>
 
-    <div class="tabs">
+    <div class="tabs" data-reveal>
       <div class="tablist" role="tablist" aria-label="Positions">
         <button class="tab" role="tab" id="tab-security" aria-controls="panel-security" aria-selected="true">Technological security</button>
         <button class="tab" role="tab" id="tab-open" aria-controls="panel-open" aria-selected="false" tabindex="-1">An open-source future</button>
@@ -183,6 +189,83 @@
     </div>
   </section>
 
+  <section id="follow-ups" class="section">
+    <div class="section-head" data-reveal>
+      <p class="label">05 / Follow-ups</p>
+      <div>
+        <h2>What is still missing.</h2>
+        <p class="lede">Kept on the page so the gaps are part of the record. No dates, because a date would be a promise.</p>
+      </div>
+    </div>
+
+    <ol class="follow-ups" data-stagger>
+      <li>
+        <span class="fu-n">01</span>
+        <div>
+          <h3>A second reviewer</h3>
+          <p>The first entry stays at alleged until someone other than its author opens all fourteen citations and signs them.</p>
+        </div>
+        <span class="fu-state">waiting</span>
+      </li>
+      <li>
+        <span class="fu-n">02</span>
+        <div>
+          <h3>Archived copies</h3>
+          <p>A live link is not evidence. Every citation needs a dated archive, because two of them already refuse anything but a browser.</p>
+        </div>
+        <span class="fu-state">open</span>
+      </li>
+      <li>
+        <span class="fu-n">03</span>
+        <div>
+          <h3>A legal read</h3>
+          <p>One lawyer, once, before the first entry is marked verified. Publishing the second one without it would be careless.</p>
+        </div>
+        <span class="fu-state">open</span>
+      </li>
+      <li>
+        <span class="fu-n">04</span>
+        <div>
+          <h3>A corrections address</h3>
+          <p>A mailbox and a public correction log, so that being wrong is visible and can be fixed in the same place it was published.</p>
+        </div>
+        <span class="fu-state">open</span>
+      </li>
+      <li>
+        <span class="fu-n">05</span>
+        <div>
+          <h3>Publishing the site</h3>
+          <p>It runs on a laptop and deploys nowhere. Hosting comes after the review, not before it.</p>
+        </div>
+        <span class="fu-state">open</span>
+      </li>
+      <li>
+        <span class="fu-n">06</span>
+        <div>
+          <h3>An endpoint for entries</h3>
+          <p>The schema exists. A JSON endpoint for entries, separate from the signal feed, does not yet.</p>
+        </div>
+        <span class="fu-state">planned</span>
+      </li>
+      <li>
+        <span class="fu-n">07</span>
+        <div>
+          <h3>Sources outside English</h3>
+          <p>Spanish and Portuguese first, then Arabic and French. The practices are not English-language practices.</p>
+        </div>
+        <span class="fu-state">planned</span>
+      </li>
+      <li>
+        <span class="fu-n">08</span>
+        <div>
+          <h3>A mirror of the record</h3>
+          <p>One maintainer is a single point of failure. The record should survive its author losing interest.</p>
+        </div>
+        <span class="fu-state">planned</span>
+      </li>
+    </ol>
+  </section>
+
 </main>
 
 <footer class="footer">
@@ -193,8 +276,9 @@
       <a href="#prohibitions">Prohibitions</a>
       <a href="#method">Method</a>
       <a href="#position">Position</a>
+      <a href="#follow-ups">Follow-ups</a>
     </nav>
-    <span class="footer-note">&copy; 2026</span>
+    <span class="footer-note">Text CC BY 4.0, code MIT</span>
   </div>
 </footer>
 

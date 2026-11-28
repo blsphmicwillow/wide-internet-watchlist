@@ -25,6 +25,9 @@ jobs:
       - name: Rebuild snapshot
         run: bun site/refresh.js
 
+      - name: Audit the tags
+        run: bun site/tag-audit.js
+
       - name: Commit when the content changed
         run: |
           if [ -z "$(git status --porcelain site/data)" ]; then
