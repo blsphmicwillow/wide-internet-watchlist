@@ -1,11 +1,6 @@
 const CODES = ["P01","P02","P03","P04","P05","P06","P07","P08","P09","P10","P11"];
 
-const state = {
-  items: [],
-  feeds: [],
-  filter: "ALL",
-  loading: false,
-};
+const state = { items: [], feeds: [], filter: "ALL", loading: false };
 
 const els = {
   filters: document.getElementById("filters"),
@@ -13,6 +8,7 @@ const els = {
   stamp: document.getElementById("stamp"),
   status: document.getElementById("feedStatus"),
   refresh: document.getElementById("refresh"),
+  updated: document.getElementById("updated"),
 };
 
 function el(tag, className, text) {
@@ -20,6 +16,11 @@ function el(tag, className, text) {
   if (className) node.className = className;
   if (text !== undefined) node.textContent = text;
   return node;
+}
+
+function clock(iso) {
+  const d = new Date(iso);
+  return `${String(d.getUTCHours()).padStart(2, "0")}:${String(d.getUTCMinutes()).padStart(2, "0")}`;
 }
 
 function counts() {
@@ -49,7 +50,7 @@ function renderFilters() {
     chip.dataset.code = code;
     chip.setAttribute("aria-pressed", "false");
     if (n === 0) {
-      chip.classList.add("empty");
+      chip.classList.add("quiet");
       chip.disabled = true;
     }
     els.filters.append(chip);
@@ -76,8 +77,8 @@ function renderRows() {
   els.body.replaceChildren();
 
   if (!rows.length) {
-    const tr = el("tr", "empty-row");
-    const td = el("td", null, state.loading ? "Retrieving public feeds." : "No items match this filter.");
+    const tr = el("tr", "filler");
+    const td = el("td", null, state.loading ? "Retrieving public feeds." : "Nothing matches this filter.");
     td.colSpan = 5;
     tr.append(td);
     els.body.append(tr);
@@ -85,73 +86,62 @@ function renderRows() {
   }
 
   const frag = document.createDocumentFragment();
-  for (const item of rows) {
+  rows.forEach((item, index) => {
     const tr = el("tr");
 
-    const date = el("td", "col-date", item.published ? item.published.slice(0, 10) : "undated");
-    date.title = item.published || "no date in feed";
+    tr.append(el("td", "n", String(index + 1).padStart(2, "0")));
+    tr.append(el("td", "d", item.published ? item.published.slice(0, 10) : "undated"));
 
-    const codeCell = el("td", "col-code");
+    const codeCell = el("td", "c");
     if (item.codes.length) {
       for (const code of item.codes) {
-        const chip = el("span", "tag code", code);
+        const chip = el("span", "code-chip", code);
         chip.title = item.matched && item.matched.length
-          ? `Auto-tagged on: ${item.matched.join(", ")}`
+          ? `matched: ${item.matched.join(", ")}`
           : "auto-tagged";
         codeCell.append(chip);
       }
     } else {
-      codeCell.append(el("span", "tag plain", "NO CODE"));
+      codeCell.append(el("span", "no-code", "none"));
     }
+    tr.append(codeCell);
 
-    const titleCell = el("td", "col-title");
+    const titleCell = el("td", "t");
     const link = el("a", null, item.title);
     link.href = item.url;
     link.target = "_blank";
     link.rel = "noopener noreferrer nofollow";
     titleCell.append(link);
+    tr.append(titleCell);
 
-    const source = el("td", "col-source", item.publisher);
-    const statusCell = el("td", "col-state");
-    statusCell.append(el("span", "state", "unreviewed"));
-
-    tr.append(date, codeCell, titleCell, source, statusCell);
+    tr.append(el("td", "s", item.publisher));
     frag.append(tr);
-  }
+  });
   els.body.append(frag);
 }
 
-function renderFeedStatus(payload) {
+function renderStatus(payload) {
   const ok = payload.feeds.filter((f) => f.ok).length;
   const total = payload.feeds.length;
   const failed = payload.feeds.filter((f) => !f.ok);
 
-  els.status.replaceChildren();
-  els.status.append(
-    el("span", "live-dot"),
-    el("span", null, `${total} sources, ${ok} responding`),
-  );
+  els.status.replaceChildren(el("span", null, `${total} sources, ${ok} responding`));
   if (failed.length) {
-    const detail = el(
-      "span",
-      "status-warn",
-      ` | unavailable: ${failed.map((f) => f.publisher).join(", ")}`,
-    );
-    detail.title = failed.map((f) => `${f.publisher}: ${f.error}`).join("\n");
-    els.status.append(detail);
+    const warn = el("span", "warn", `, ${failed.map((f) => f.publisher).join(", ")} unavailable`);
+    warn.title = failed.map((f) => `${f.publisher}: ${f.error}`).join("\n");
+    els.status.append(warn);
   }
+  if (payload.cached) els.status.append(el("span", null, " (cached)"));
 
-  const when = new Date(payload.generatedAt);
-  const hh = String(when.getUTCHours()).padStart(2, "0");
-  const mm = String(when.getUTCMinutes()).padStart(2, "0");
-  els.stamp.textContent = `updated ${hh}:${mm} UTC${payload.cached ? " (cached)" : ""}`;
+  els.stamp.textContent = `updated ${clock(payload.generatedAt)} UTC`;
+  if (els.updated) els.updated.textContent = `${clock(payload.generatedAt)} UTC`;
 }
 
 async function load() {
   if (state.loading) return;
   state.loading = true;
   els.refresh.disabled = true;
-  els.refresh.textContent = "Refreshing";
+  els.refresh.textContent = "Reloading";
   els.status.textContent = "Connecting to sources.";
 
   try {
@@ -165,10 +155,10 @@ async function load() {
 
     renderFilters();
     renderRows();
-    renderFeedStatus(payload);
+    renderStatus(payload);
   } catch (error) {
     els.body.replaceChildren();
-    const tr = el("tr", "empty-row");
+    const tr = el("tr", "filler");
     const td = el("td", null, `Signals unavailable. ${String(error.message || error)}`);
     td.colSpan = 5;
     tr.append(td);
@@ -178,7 +168,7 @@ async function load() {
   } finally {
     state.loading = false;
     els.refresh.disabled = false;
-    els.refresh.textContent = "Refresh";
+    els.refresh.textContent = "Reload";
   }
 }
 

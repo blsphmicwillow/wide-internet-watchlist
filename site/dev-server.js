@@ -8,7 +8,7 @@ const STATIC_FILES = new Map([
 ]);
 
 const ROOT = new URL(".", import.meta.url).pathname;
-const PORT = Number(process.env.TPR_PORT || 8788);
+const PORT = Number(process.env.WIW_PORT || 8788);
 
 const server = Bun.serve({
   hostname: "127.0.0.1",
@@ -45,4 +45,4 @@ const server = Bun.serve({
   },
 });
 
-console.log(`TPR site running at http://127.0.0.1:${server.port}`);
+console.log(`WIW site running at http://127.0.0.1:${server.port}`);

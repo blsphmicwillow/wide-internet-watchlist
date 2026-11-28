@@ -1,4 +1,4 @@
-# The Tech Prohibitions Manifesto
+# The Wide Internet Watchlist Manifesto
 
 Working draft v0.1, 28 November 2026.
 Status: internal draft. Not published, not citable, not yet open for signature.
@@ -248,7 +248,7 @@ Corrections are published with a date and a reason. Silent editing is prohibited
 
 Findings are stated as findings about practices and systems, not about the character or intent of individuals. Where a claim is contested, the entry says so.
 
-Legal review is required before first publication of a "verified" entry, and before any entry naming an individual. Applicable questions of personality rights, defamation, and data protection under Swiss law, and the position of a Swiss-registered non-profit publishing about foreign and domestic actors, are to be verified with counsel before publication. Nothing in this document is legal advice.
+Legal review is required before first publication of a "verified" entry, and before any entry naming an individual. Applicable questions of personality rights, defamation, and data protection under Swiss law, and the position of an unaffiliated project maintained from Switzerland publishing about foreign and domestic actors, are to be verified with counsel before publication. Nothing in this document is legal advice.
 
 Automated tooling may assist with discovery, translation, and drafting, but cannot originate a finding, verify a source, or set a status. Every status is set by two named human reviewers under 3.5.
 
@@ -295,9 +295,10 @@ The registry's authority at each stage rests on the evidence record, not on the 
 
 Items to resolve before version 1.0. Each is marked with the reason it is open.
 
-1. **Legal form.** Association (Verein) versus foundation under Swiss law; the effect of each on grant eligibility, on liability for published findings, and on the ability to receive restricted foreign funding. To verify with counsel.
+1. **Continuity.** The project has one maintainer and no legal entity. What happens to the archive if that person stops, and whether the record should be mirrored or escrowed somewhere independent. To decide.
 2. **Publication liability.** Whether naming entities at "alleged" status, before right of reply, creates unacceptable exposure under Swiss personality law. To verify with counsel.
 3. **Reviewer independence.** Whether paid reviewers can satisfy 3.5, and what conflict-of-interest disclosure is sufficient. To verify.
 4. **Threshold numbers.** The defaults in 1.4(5) and P10 (24 hours) need empirical grounding before they are frozen.
 5. **Cross-border effect.** Whether a Swiss entity can lawfully publish findings about actors in jurisdictions with blocking or anti-defamation regimes, and what jurisdictional exposure follows.
-6. **Funding independence.** What funding sources would compromise the registry's standing, and whether a published funding policy is sufficient.
+6. **Pressure.** How to answer a legal threat from a well-resourced entity when there is no organisation to absorb it, and what counsel or insurance arrangement is proportionate. To decide with counsel.
+7. **Publication liability without an entity.** Whether a sole maintainer publishing findings from Switzerland carries personal exposure that an incorporated body would not, and whether that changes what may be published. To verify with counsel.

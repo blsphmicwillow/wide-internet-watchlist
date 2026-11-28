@@ -1,6 +1,6 @@
 # Case Dossier: NSO Group Technologies Limited and Pegasus
 
-Entry `TPR-2026-0001`. Practice code P04, export and transfer of repression technology.
+Entry `WIW-2026-0001`. Practice code P04, export and transfer of repression technology.
 
 Draft v1, 28 November 2026. Status: **alleged**, pending independent second review. This is a proof of concept for the schema, not a published finding.
 
@@ -10,7 +10,7 @@ Draft v1, 28 November 2026. Status: **alleged**, pending independent second revi
 
 | Field | Value |
 | --- | --- |
-| `entry_id` | TPR-2026-0001 |
+| `entry_id` | WIW-2026-0001 |
 | `version` | 1 |
 | `practice_code` | P04 |
 | `secondary_codes` | none |

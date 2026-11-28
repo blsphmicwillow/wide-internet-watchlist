@@ -1,69 +1,45 @@
-# Tech Prohibitions Registry
+# Wide Internet Watchlist
 
-Working title. Private draft repository.
+A public list of the technology practices that should be prohibited, and a running record of where they are in use.
 
-A public registry of prohibited technology practices, and a manifesto that defines them.
+Free to read, free to copy, free to argue with. No company, no membership, no sponsor, and no funding to declare.
 
-## What this is
+## Why this exists
 
-We publish two things. A manifesto that sets out a short list of technology practices no state or company should design, deploy, export, or operate, each with a test that can be applied to facts. And a registry that records specific instances of those practices, each tied to verifiable public evidence and each carrying a review status.
+The evidence about these practices is scattered: a judgment in one jurisdiction, a procurement record in another, a forensic report somewhere else. Nobody keeps it in one place in a form that a regulator, a journalist, or a curious person can use. This is an attempt to keep that place.
 
-The purpose is to give legislators, regulators, courts, procurement officers, and journalists a vocabulary and an evidence record, so that prohibition can be argued from documents rather than from sentiment.
+## What is here
 
-## Scope
+- `docs/01-manifesto.md` - Eleven prohibitions, each with a definition, a red-line test, and observable indicators; the evidence standard; the signatory pledge.
+- `docs/02-registry-schema.md` - The entry, evidence, and audit-log model, with status gates and a spreadsheet layout.
+- `docs/03-case-dossier-wiw-2026-0001.md` - First entry, on NSO Group and Pegasus, at alleged status with fourteen graded citations.
+- `docs/04-project-brief.md` - What the project is, what it costs, and what it needs instead of money.
+- `site/` - The public site and the signal feed.
 
-Commercial and state abuse of technology in peacetime governance and in the private sector: policing, borders, welfare, migration, employment, education, essential services, and online expression. Conduct in armed conflict is out of scope and is left to the institutions that govern it.
-
-See `docs/01-manifesto.md`, section 1.2, for the full scope statement.
-
-## Principles
-
-- Evidence before assertion. No entry is published without a citation that a second reviewer has opened and checked.
-- Bright lines, not balancing tests. A practice either meets a stated test or it does not.
-- Actor-neutral. The same practice is prohibited whether a state or a company operates it.
-- No silent edits. Corrections are versioned and dated.
-- Non-profit, independent of both vendors and governments.
-
-## Contents
-
-- `docs/01-manifesto.md` - Manifesto structure: preamble, 11 bright-line prohibitions (P01 to P11), evidence standard, signatory pledge, open questions.
-- `docs/02-registry-schema.md` - Entry, evidence, and audit-log data model, status rules, and the spreadsheet layout.
-- `docs/03-case-dossier-tpr-2026-0001.md` - Proof-of-concept entry on NSO Group and Pegasus, with graded citations and the review gate.
-- `docs/04-funder-brief.md` - One-page brief for funders and partners, with a minimal budget.
-
-## Website
-
-`site/` holds the public site and the signal service.
-
-- `index.html`, `styles.css`, `app.js`: the static front end.
-- `lib/signals.js`: feed list, RSS parser, keyword tagger, cache.
-- `dev-server.js`: local preview, no dependencies, on `127.0.0.1:8788`.
-- `worker.js`: Cloudflare Worker entry point serving assets and `/api/signals`.
-
-Run it locally:
+## Running the site
 
 ```
 bun site/dev-server.js
 ```
 
-The signals feed aggregates ten public RSS feeds, tags headlines against P01 to P11 by keyword, and marks every item unreviewed. It is not part of the registry and makes no findings.
+Serves `http://127.0.0.1:8788`, with the feed API at `/api/signals`. No dependencies, no build step.
+
+`site/lib/signals.js` aggregates ten public RSS feeds, tags headlines against P01 to P11 by weighted keyword, and marks every row unreviewed. `site/worker.js` is the Cloudflare Worker entry point for later hosting; it has not been run under workerd yet.
+
+## How an entry works
+
+A claim that a named entity meets one stated test, supported by documents anyone can open. Primary documents first, reproducible technical work second, reporting third. A second reviewer opens every citation. The entity gets fourteen days to reply, and the reply is published beside the entry. Two signatures before anything is verified.
+
+There is currently one maintainer, so nothing is verified. The first entry is at alleged for exactly that reason.
+
+## Independence
+
+No sponsor, no vendor, no government, no advertising. The site has no accounts, no analytics, and no cookies. If the project ever needs money, it will be for a domain or a lawyer, and it will be written on the page.
 
 ## Status
 
-Phase 1, internal draft. Nothing in this repository is published, citable, or open for signature yet. The case dossier is a schema demonstration, not a finding.
+Phase 1, draft, November 2026. Eleven prohibitions, one entry at alleged, zero verified. Missing: archived copies for the first entry, a second reviewer, and a legal read before anything is published as verified.
 
-## Roadmap
+## Corrections
 
-1. Manifesto structure (done, v0.1 draft)
-2. Registry schema (done, v0.1 draft)
-3. First case dossier (done, draft at alleged status)
-4. Funder and partner brief (done, v0.1 draft)
-5. Second review of the first entry, archive copies, and legal opinion on publication liability
-
-## Legal form
-
-Intended as a Swiss non-profit. Legal form, liability for published findings, and funding rules are unresolved and recorded as open questions in the manifesto, section 5.
-
-## Contributing
-
-By invitation during Phase 1.
+Corrections are wanted. Until there is a public address, the issue tracker on this repository is the route.

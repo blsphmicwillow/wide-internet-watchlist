@@ -4,248 +4,169 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Tech Prohibitions Registry</title>
-<meta name="description" content="A public registry of prohibited technology practices, with evidence graded and cited.">
+<title>Wide Internet Watchlist</title>
+<meta name="description" content="A public list of technology practices that should be prohibited, and a running record of where they are in use.">
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
 
-<header class="topbar">
-  <a class="brand" href="#top" aria-label="Tech Prohibitions Registry, home">
-    <svg class="mark" viewBox="0 0 22 22" aria-hidden="true">
-      <rect x="0" y="9" width="4" height="13"></rect>
-      <rect x="7" y="4" width="4" height="18"></rect>
-      <rect x="14" y="0" width="4" height="22"></rect>
-    </svg>
-    <span class="brand-text">
-      <strong>TPR</strong>
-      <span>Tech Prohibitions Registry</span>
-    </span>
-  </a>
-  <nav class="nav" aria-label="Sections">
-    <a href="#signals">Signals</a>
+<header class="masthead">
+  <div class="masthead-left">
+    <span class="wordmark">Wide Internet Watchlist</span>
+    <span class="masthead-meta">Est. 2026 &middot; maintained from Switzerland</span>
+  </div>
+  <nav class="masthead-nav" aria-label="Sections">
+    <a href="#watchlist">Watchlist</a>
     <a href="#prohibitions">Prohibitions</a>
     <a href="#method">Method</a>
+    <a href="#notes">Notes</a>
   </nav>
-  <span class="status-pill"><span class="dot"></span>Phase 1 &middot; draft</span>
+  <span class="version">v0.1 &middot; draft</span>
 </header>
+<div class="double-rule" role="presentation"></div>
 
-<main id="top">
+<main>
 
-  <section class="hero">
-    <div class="hero-copy">
-      <p class="eyebrow">[ 00 ] &nbsp;Prohibitions, not policy</p>
-      <h1>Prohibited technology,<br>recorded against a&nbsp;fixed test.</h1>
-      <p class="lede">A public registry of technology practices that no state or company should design, procure, deploy, export, or operate. Every entry is cited, graded, and open to contest.</p>
-      <div class="hero-actions">
-        <a class="btn" href="#prohibitions">The eleven prohibitions</a>
-        <a class="btn ghost" href="#method">Evidence standard</a>
-      </div>
+  <article class="opening">
+    <div class="gutter" aria-hidden="true">00</div>
+    <div class="opening-main">
+      <h1>Some technology<br>should not be built.</h1>
+      <p class="standfirst">This is a public list of the practices that cross that line, and a running record of where they are in use. Everything here comes from documents anyone can open, and it is free to read, copy, and argue with.</p>
+      <p class="byline">Started in November 2026. One maintainer. No sponsor, no membership, no funding to declare.</p>
     </div>
-
-    <aside class="console" aria-label="Registry status">
-      <div class="console-head">
-        <span>registry.state</span>
-        <span class="console-live"><span class="dot"></span>draft</span>
-      </div>
-      <dl class="console-rows">
-        <div><dt>prohibitions</dt><dd>11</dd></div>
-        <div><dt>entries</dt><dd>1</dd></div>
-        <div><dt>verified</dt><dd>0</dd></div>
-        <div><dt>sources</dt><dd>10</dd></div>
-        <div><dt>reviewers</dt><dd>0</dd></div>
+    <aside class="opening-margin" aria-label="Current state">
+      <dl class="state">
+        <div><dt>Prohibitions</dt><dd>11</dd></div>
+        <div><dt>Entries</dt><dd>1</dd></div>
+        <div><dt>Verified</dt><dd>0</dd></div>
+        <div><dt>Sources</dt><dd>10</dd></div>
+        <div><dt>Watchlist</dt><dd id="updated">&mdash;</dd></div>
       </dl>
-      <p class="console-foot">No entry has passed second review. Nothing here is a finding.</p>
+      <p class="margin-note">One entry exists, at alleged. Nothing has passed a second review, so nothing is a finding.</p>
     </aside>
-  </section>
+  </article>
 
-  <section class="metrics" aria-label="Registry at a glance">
-    <div class="metric"><span class="metric-num">11</span><span class="metric-label">Bright-line prohibitions</span></div>
-    <div class="metric"><span class="metric-num">03</span><span class="metric-label">Evidence grades</span></div>
-    <div class="metric"><span class="metric-num">02</span><span class="metric-label">Reviewers per entry</span></div>
-    <div class="metric"><span class="metric-num">00</span><span class="metric-label">Entries at verified</span></div>
-  </section>
+  <section id="watchlist" class="section">
+    <div class="gutter" aria-hidden="true">&sect;1</div>
+    <div class="section-main">
+      <h2>The watchlist</h2>
+      <p class="section-intro">Collected from ten public feeds every ten minutes, and tagged against the prohibitions by keyword. A machine does the tagging, nobody has read these rows, and most of them are not violations. Treat the list as leads, not as entries.</p>
 
-  <section id="signals" class="section">
-    <div class="section-head">
-      <div class="section-title">
-        <span class="idx">[ 01 ]</span>
-        <h2>Signals</h2>
+      <div class="ledger-bar">
+        <div class="filters" id="filters" role="group" aria-label="Filter by practice code"></div>
+        <div class="ledger-meta">
+          <span id="stamp" class="stamp">retrieving</span>
+          <button class="link-button" id="refresh" type="button">Reload</button>
+        </div>
       </div>
-      <p class="section-note">Live headlines from ten public feeds, auto-tagged against the prohibitions. Not reviewed. A tag is a pointer to look at, not a finding.</p>
-    </div>
 
-    <div class="toolbar">
-      <div class="filters" id="filters" role="group" aria-label="Filter by practice code"></div>
-      <div class="toolbar-right">
-        <span class="stamp" id="stamp">retrieving</span>
-        <button class="btn small" id="refresh" type="button">Refresh</button>
-      </div>
-    </div>
+      <p class="source-line" id="feedStatus" aria-live="polite">Connecting to sources.</p>
 
-    <p class="feed-status" id="feedStatus" aria-live="polite">Connecting to sources.</p>
-
-    <div class="table-wrap">
-      <table class="feed">
+      <table class="ledger">
         <thead>
           <tr>
-            <th scope="col" class="col-date">Date</th>
-            <th scope="col" class="col-code">Code</th>
+            <th scope="col" class="n">#</th>
+            <th scope="col" class="d">Date</th>
+            <th scope="col" class="c">Code</th>
             <th scope="col">Item</th>
-            <th scope="col" class="col-source">Source</th>
-            <th scope="col" class="col-state">Status</th>
+            <th scope="col" class="s">Source</th>
           </tr>
         </thead>
         <tbody id="feedBody">
-          <tr class="loading-row"><td colspan="5">Retrieving public feeds.</td></tr>
+          <tr class="filler"><td colspan="5">Retrieving public feeds.</td></tr>
         </tbody>
       </table>
-    </div>
 
-    <p class="disclaimer">
-      Headlines are reproduced verbatim for identification and link to the publisher. Tagging is a keyword heuristic and will produce false positives and misses. Nothing on this page is a registry entry, and nothing here has been reviewed by a human.
-    </p>
+      <p class="footnote">Headlines are quoted for identification and link to the publisher. Tagging uses headlines and publisher summaries, so it misses things and invents things. No row is an allegation about anyone.</p>
+    </div>
+    <aside class="section-margin">
+      <p class="margin-label">Why the gaps</p>
+      <p class="margin-note">Several prohibitions have no live signal today. The chips show zero rather than hiding it.</p>
+    </aside>
   </section>
 
   <section id="prohibitions" class="section">
-    <div class="section-head">
-      <div class="section-title">
-        <span class="idx">[ 02 ]</span>
-        <h2>The prohibitions</h2>
-      </div>
-      <p class="section-note">Eleven practices, each with a red-line test that can be applied to facts. Actor-neutral, and applicable to commercial and state conduct in peacetime.</p>
-    </div>
+    <div class="gutter" aria-hidden="true">&sect;2</div>
+    <div class="section-main">
+      <h2>The eleven</h2>
+      <p class="section-intro">Each prohibition carries a test you can apply to a document: a red line, and the observable facts that show whether it was crossed. They apply equally to a ministry and to a vendor.</p>
 
-    <ol class="prohibitions">
-      <li>
-        <span class="p-code">P01</span>
-        <h3>Mass biometric identification</h3>
-        <p>Identification or tracking by face, voice, gait, or iris across a population or in public space, without individualised judicial authorisation.</p>
-      </li>
-      <li>
-        <span class="p-code">P02</span>
-        <h3>Population-scale social scoring</h3>
-        <p>Composite scores drawn from behaviour or association that materially gate access to services, travel, or employment, without notice, reasons, and appeal.</p>
-      </li>
-      <li>
-        <span class="p-code">P03</span>
-        <h3>Automated censorship at scale</h3>
-        <p>Systematic suppression of lawful expression by keyword, hash, filter, or ranking, under state instruction or state pressure, without individual review.</p>
-      </li>
-      <li>
-        <span class="p-code">P04</span>
-        <h3>Export of repression technology</h3>
-        <p>Transfer of surveillance or population-control capability to a recipient known, or reasonably knowable, to use it against journalists, activists, or minorities.</p>
-      </li>
-      <li>
-        <span class="p-code">P05</span>
-        <h3>Predictive policing</h3>
-        <p>Allocation of stops, searches, or supervision by model output rather than articulable grounds, particularly where the model tracks protected characteristics.</p>
-      </li>
-      <li>
-        <span class="p-code">P06</span>
-        <h3>Manipulative design and covert persuasion</h3>
-        <p>Interfaces engineered to impair informed choice, and undisclosed coordinated influence, applied at population scale.</p>
-      </li>
-      <li>
-        <span class="p-code">P07</span>
-        <h3>Secondary data exploitation</h3>
-        <p>Personal data repurposed to decide access, price, eligibility, or risk, without fresh consent or a statutory basis under independent oversight.</p>
-      </li>
-      <li>
-        <span class="p-code">P08</span>
-        <h3>Workplace and education surveillance</h3>
-        <p>Continuous monitoring or scoring of workers and students, including into private time and inferred emotional or attentional states.</p>
-      </li>
-      <li>
-        <span class="p-code">P09</span>
-        <h3>Compelled insecurity</h3>
-        <p>Compulsion to weaken encryption, insert interception capability, or withhold security updates for a jurisdiction.</p>
-      </li>
-      <li>
-        <span class="p-code">P10</span>
-        <h3>Connectivity and service denial</h3>
-        <p>Shutting down or degrading communications to control a population, beyond a published, time-limited, reviewable emergency.</p>
-      </li>
-      <li>
-        <span class="p-code">P11</span>
-        <h3>Coordinated inauthentic manipulation</h3>
-        <p>Networks concealing common control or sponsorship to shape political opinion, and synthetic media of real persons without disclosure.</p>
-      </li>
-    </ol>
+      <ol class="codes">
+        <li><span class="code">P01</span><div><h3>Mass biometric identification</h3><p>Identifying or tracking people by face, voice, gait, or iris across a population or in public space, without individualised judicial authorisation.</p></div></li>
+        <li><span class="code">P02</span><div><h3>Population-scale social scoring</h3><p>Composite scores drawn from behaviour or association that gate access to services, travel, or work, with no notice, no reasons, and no appeal.</p></div></li>
+        <li><span class="code">P03</span><div><h3>Automated censorship at scale</h3><p>Systematic suppression of lawful expression by keyword, hash, filter, or ranking, under state instruction or state pressure, without individual review.</p></div></li>
+        <li><span class="code">P04</span><div><h3>Export of repression technology</h3><p>Transfer of surveillance or population-control capability to a recipient known, or reasonably knowable, to have used it against journalists, activists, or minorities.</p></div></li>
+        <li><span class="code">P05</span><div><h3>Predictive policing</h3><p>Stops, searches, or supervision allocated by model output rather than articulable grounds, especially where the model tracks protected characteristics.</p></div></li>
+        <li><span class="code">P06</span><div><h3>Manipulative design and covert persuasion</h3><p>Interfaces engineered to impair informed choice, and undisclosed coordinated influence, at population scale.</p></div></li>
+        <li><span class="code">P07</span><div><h3>Secondary data exploitation</h3><p>Personal data repurposed to decide access, price, eligibility, or risk, without fresh consent or a statutory basis under independent oversight.</p></div></li>
+        <li><span class="code">P08</span><div><h3>Workplace and education surveillance</h3><p>Continuous monitoring or scoring of workers and students, including into private time and into inferred emotional or attentional states.</p></div></li>
+        <li><span class="code">P09</span><div><h3>Compelled insecurity</h3><p>Compulsion to weaken encryption, insert interception capability, or withhold security updates for a jurisdiction.</p></div></li>
+        <li><span class="code">P10</span><div><h3>Connectivity and service denial</h3><p>Shutting down or degrading communications to control a population, beyond a published, time-limited, reviewable emergency.</p></div></li>
+        <li><span class="code">P11</span><div><h3>Coordinated inauthentic manipulation</h3><p>Networks that conceal common control or sponsorship to shape political opinion, and synthetic media of real people without disclosure.</p></div></li>
+      </ol>
+    </div>
+    <aside class="section-margin">
+      <p class="margin-label">Out of scope</p>
+      <p class="margin-note">Armed conflict. That is governed by the laws of war and handled by institutions that already exist. Product defects, breaches, and antitrust are out too.</p>
+    </aside>
   </section>
 
   <section id="method" class="section">
-    <div class="section-head">
-      <div class="section-title">
-        <span class="idx">[ 03 ]</span>
-        <h2>Method</h2>
-      </div>
-      <p class="section-note">The evidence standard is the product. An entry that cannot survive it is not published.</p>
-    </div>
+    <div class="gutter" aria-hidden="true">&sect;3</div>
+    <div class="section-main">
+      <h2>How an entry is checked</h2>
+      <p>An entry is not a news story. It is a claim that a named entity meets one of the tests above, supported by documents a stranger can open and check.</p>
+      <p>Evidence is graded. Primary documents come first: judgments, contracts, procurement and export records, regulatory decisions. Reproducible technical work comes second. Reporting comes third, and can open a case but cannot close one. Every citation is opened by a second person, who confirms it supports the sentence it is attached to. The entity named gets fourteen days to respond, and the response is published beside the entry.</p>
+      <p>Two signatures are required before anything is marked verified. There is currently one maintainer, which is why nothing here is verified. That is the rule working, not modesty.</p>
 
-    <ol class="steps">
-      <li>
-        <span class="step-num">01</span>
-        <h3>Collect</h3>
-        <p>Primary documents first: judgments, contracts, procurement and export records, regulatory decisions. Technical analysis where the system itself is the evidence.</p>
-      </li>
-      <li>
-        <span class="step-num">02</span>
-        <h3>Grade</h3>
-        <p>Grade A for primary documents, B for reproducible technical analysis, C for credible reporting. Grade C opens a case and cannot close one.</p>
-      </li>
-      <li>
-        <span class="step-num">03</span>
-        <h3>Check</h3>
-        <p>A second reviewer opens every citation and confirms it supports the sentence it is attached to. Disagreement is recorded, not resolved by seniority.</p>
-      </li>
-      <li>
-        <span class="step-num">04</span>
-        <h3>Contest</h3>
-        <p>The named entity receives the draft and fourteen days to respond. The response is published with the entry, in full or by link.</p>
-      </li>
-    </ol>
+      <dl class="grades">
+        <div><dt>A</dt><dd>Primary document. A court record, contract, licence, or the system's own documentation.</dd></div>
+        <div><dt>B</dt><dd>Reproducible technical analysis. Method published, artefacts retained, author named.</dd></div>
+        <div><dt>C</dt><dd>Credible reporting. Named authors, documented method. Opens a case, never closes one.</dd></div>
+      </dl>
 
-    <div class="legend">
-      <div class="legend-group">
-        <h4>Status</h4>
-        <p><span class="tag alleged">Alleged</span> Sourced, not yet verified.</p>
-        <p><span class="tag verified">Verified</span> Two reviewers, primary evidence.</p>
-        <p><span class="tag disputed">Disputed</span> Material conflict on the record.</p>
-        <p><span class="tag withdrawn">Withdrawn</span> Retained with a reason, never deleted.</p>
-      </div>
-      <div class="legend-group">
-        <h4>Practice</h4>
-        <p>The registry records practices and the entities that deploy them. It does not determine criminal responsibility, does not audit, and does not adjudicate armed conflict.</p>
-      </div>
+      <p class="statuses"><span class="tag alleged">Alleged</span> sourced, unverified. <span class="tag verified">Verified</span> two signatures, primary evidence. <span class="tag disputed">Disputed</span> the record conflicts. <span class="tag withdrawn">Withdrawn</span> kept with a reason. Nothing is ever deleted.</p>
     </div>
+    <aside class="section-margin">
+      <p class="margin-label">Individual</p>
+      <p class="margin-note">The list records practices and the entities that run them. It does not name employees, does not determine guilt, and does not audit anyone.</p>
+    </aside>
+  </section>
+
+  <section id="notes" class="section">
+    <div class="gutter" aria-hidden="true">&sect;4</div>
+    <div class="section-main">
+      <h2>Notes</h2>
+
+      <p class="margin-label">What is missing</p>
+      <ul class="missing">
+        <li>Archived copies for the fourteen sources in the first entry.</li>
+        <li>A second reviewer, so that entry can move past alleged.</li>
+        <li>A legal read of the first entry before it is published as verified.</li>
+        <li>Any kind of public address for corrections. Until then, this repository is it.</li>
+      </ul>
+
+      <p class="margin-label">Changes</p>
+      <ul class="changelog">
+        <li><span class="when">2026-11-28</span> Renamed to Wide Internet Watchlist. Rebuilt as a free project rather than an organisation, and rebuilt the page as an index.</li>
+        <li><span class="when">2026-11-28</span> First entry added, on NSO Group and Pegasus, at alleged.</li>
+        <li><span class="when">2026-11-28</span> Eleven prohibitions drafted, with the evidence standard and the signatory pledge.</li>
+      </ul>
+    </div>
+    <aside class="section-margin">
+      <p class="margin-label">Cost</p>
+      <p class="margin-note">A domain, and nothing else so far. No accounts, no tracking, no analytics, no newsletter.</p>
+    </aside>
   </section>
 
 </main>
 
-<footer class="footer">
-  <div class="footer-grid">
-    <div>
-      <p class="footer-mark">TPR</p>
-      <p class="footer-small">Tech Prohibitions Registry. Working title.</p>
-    </div>
-    <div>
-      <p class="footer-label">Status</p>
-      <p class="footer-small">Phase 1 draft. One case dossier at alleged. No published findings.</p>
-    </div>
-    <div>
-      <p class="footer-label">Form</p>
-      <p class="footer-small">Intended Swiss non-profit. Independent of vendors and governments.</p>
-    </div>
-    <div>
-      <p class="footer-label">Notice</p>
-      <p class="footer-small">Signals are unreviewed aggregation. Nothing here is legal advice.</p>
-    </div>
-  </div>
-  <div class="footer-base">
-    <span>2026</span>
-    <span>Built on public documents.</span>
+<footer class="colophon">
+  <div class="colophon-grid">
+    <p class="colophon-name">Wide Internet Watchlist</p>
+    <p>Free to read, copy, and quote. Corrections are welcome and will be logged.</p>
+    <p>No sponsor, no vendor, no government. Maintained by one person in Switzerland, with help from anyone who wants to check a citation.</p>
+    <p class="colophon-version">v0.1 &middot; 2026</p>
   </div>
 </footer>
 

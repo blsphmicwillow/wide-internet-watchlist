@@ -186,7 +186,7 @@ function classify(item) {
 async function loadFeed(feed) {
   const response = await fetch(feed.url, {
     headers: {
-      "User-Agent": "TPR-SignalBot/0.1 (public registry research)",
+      "User-Agent": "WIW-SignalBot/0.1 (wide internet watchlist)",
       Accept: "application/rss+xml, application/atom+xml, application/xml, text/xml",
     },
     signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),

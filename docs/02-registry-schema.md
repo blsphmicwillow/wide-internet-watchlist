@@ -22,7 +22,7 @@ One row per entry.
 
 | # | Field | Type | Required | Rule |
 | --- | --- | --- | --- | --- |
-| 1 | `entry_id` | text | yes | Format `TPR-YYYY-NNNN`, sequence assigned once, never reused. |
+| 1 | `entry_id` | text | yes | Format `WIW-YYYY-NNNN`, sequence assigned once, never reused. |
 | 2 | `version` | integer | yes | Starts at 1. Any material edit increments. |
 | 3 | `practice_code` | enum | yes | One of P01 to P11 from the manifesto. |
 | 4 | `secondary_codes` | list | no | Other applicable codes, comma separated. |
@@ -187,7 +187,7 @@ One filled row to show the shape, using the structure only. The facts belong in 
 
 | Field | Example value |
 | --- | --- |
-| `entry_id` | TPR-2026-0001 |
+| `entry_id` | WIW-2026-0001 |
 | `practice_code` | P04 |
 | `entity_name` | [entity] |
 | `entity_type` | private_company |
