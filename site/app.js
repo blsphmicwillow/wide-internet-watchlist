@@ -8,7 +8,6 @@ const els = {
   stamp: document.getElementById("stamp"),
   status: document.getElementById("feedStatus"),
   refresh: document.getElementById("refresh"),
-  updated: document.getElementById("updated"),
 };
 
 function el(tag, className, text) {
@@ -88,7 +87,6 @@ function renderRows() {
   const frag = document.createDocumentFragment();
   rows.forEach((item, index) => {
     const tr = el("tr");
-
     tr.append(el("td", "n", String(index + 1).padStart(2, "0")));
     tr.append(el("td", "d", item.published ? item.published.slice(0, 10) : "undated"));
 
@@ -131,10 +129,23 @@ function renderStatus(payload) {
     warn.title = failed.map((f) => `${f.publisher}: ${f.error}`).join("\n");
     els.status.append(warn);
   }
-  if (payload.cached) els.status.append(el("span", null, " (cached)"));
+  if (payload.snapshot) els.status.append(el("span", null, " / snapshot"));
+  else if (payload.cached) els.status.append(el("span", null, " / cached"));
 
   els.stamp.textContent = `updated ${clock(payload.generatedAt)} UTC`;
-  if (els.updated) els.updated.textContent = `${clock(payload.generatedAt)} UTC`;
+}
+
+async function fetchSignals() {
+  try {
+    const live = await fetch("/api/signals", { headers: { Accept: "application/json" } });
+    if (!live.ok) throw new Error(`HTTP ${live.status}`);
+    return await live.json();
+  } catch (error) {
+    const snapshot = await fetch("/data/signals.json", { headers: { Accept: "application/json" } });
+    if (!snapshot.ok) throw error;
+    const payload = await snapshot.json();
+    return { ...payload, snapshot: true };
+  }
 }
 
 async function load() {
@@ -145,9 +156,7 @@ async function load() {
   els.status.textContent = "Connecting to sources.";
 
   try {
-    const response = await fetch("/api/signals", { headers: { Accept: "application/json" } });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const payload = await response.json();
+    const payload = await fetchSignals();
 
     state.items = payload.items || [];
     state.feeds = payload.feeds || [];
@@ -172,5 +181,34 @@ async function load() {
   }
 }
 
+function initTabs() {
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  if (!tabs.length) return;
+
+  const select = (tab) => {
+    for (const other of tabs) {
+      const on = other === tab;
+      other.setAttribute("aria-selected", on ? "true" : "false");
+      other.tabIndex = on ? 0 : -1;
+      document.getElementById(other.getAttribute("aria-controls")).hidden = !on;
+    }
+    tab.focus();
+  };
+
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => select(tab));
+    tab.addEventListener("keydown", (event) => {
+      const i = tabs.indexOf(tab);
+      if (event.key === "ArrowRight") select(tabs[(i + 1) % tabs.length]);
+      else if (event.key === "ArrowLeft") select(tabs[(i - 1 + tabs.length) % tabs.length]);
+      else if (event.key === "Home") select(tabs[0]);
+      else if (event.key === "End") select(tabs[tabs.length - 1]);
+      else return;
+      event.preventDefault();
+    });
+  });
+}
+
+initTabs();
 els.refresh.addEventListener("click", load);
 load();

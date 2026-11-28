@@ -11,11 +11,10 @@
 <body>
 
 <header class="bar">
-  <a class="brand" href="#top">
-    <svg class="mark" viewBox="0 0 22 22" aria-hidden="true">
-      <rect x="0" y="9" width="4" height="13"></rect>
-      <rect x="7" y="4" width="4" height="18"></rect>
-      <rect x="14" y="0" width="4" height="22"></rect>
+  <a class="brand" href="#top" aria-label="Wide Internet Watchlist, home">
+    <svg class="mark" viewBox="0 0 24 18" aria-hidden="true" focusable="false">
+      <path d="M1 9C6 2.5 18 2.5 23 9C18 15.5 6 15.5 1 9Z" fill="none" stroke="currentColor" stroke-width="1.3"></path>
+      <circle cx="12" cy="9" r="3.1"></circle>
     </svg>
     <span class="brand-name">Wide Internet Watchlist</span>
   </a>
@@ -23,6 +22,7 @@
     <a href="#watchlist">Watchlist</a>
     <a href="#prohibitions">Prohibitions</a>
     <a href="#method">Method</a>
+    <a href="#position">Position</a>
   </nav>
 </header>
 
@@ -123,6 +123,66 @@
     </div>
   </section>
 
+  <section id="position" class="section">
+    <div class="section-head">
+      <p class="label">04 / Position</p>
+      <div>
+        <h2>What follows from the record.</h2>
+        <p class="lede">Three arguments: what security work looks like when these tests are taken seriously, why publicly funded code should be open, and why the firms that run these systems owe an account to the people they affect.</p>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <div class="tablist" role="tablist" aria-label="Positions">
+        <button class="tab" role="tab" id="tab-security" aria-controls="panel-security" aria-selected="true">Technological security</button>
+        <button class="tab" role="tab" id="tab-open" aria-controls="panel-open" aria-selected="false" tabindex="-1">An open-source future</button>
+        <button class="tab" role="tab" id="tab-power" aria-controls="panel-power" aria-selected="false" tabindex="-1">Corporations and the public</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-security" aria-labelledby="tab-security" tabindex="0">
+        <div class="panel-text">
+          <p>A system that can identify everyone is not a safer system. It concentrates risk: the database that finds a missing child also finds a dissident, and the interception capability that catches a kidnapper belongs to whoever runs the agency next year.</p>
+          <p>Security work that takes this seriously is unglamorous. Collect less, keep it for less time, make every access attributable, and publish what a system does before selling it. Refuse the capability even when a customer asks, and say so in the contract.</p>
+        </div>
+        <ul class="panel-list">
+          <li>Disclose vulnerabilities through coordinated channels, and give maintainers time to patch before publishing.</li>
+          <li>Ask for the impact assessment and the retention schedule before approving a procurement, not after the first incident.</li>
+          <li>Keep logs that show who accessed what, and delete the rest on a schedule.</li>
+          <li>Fund maintenance of the software you depend on. Unmaintained code is a security failure with a delay fuse.</li>
+          <li>Treat an unsupported end-of-life system as an incident, not a budget line.</li>
+        </ul>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-open" aria-labelledby="tab-open" tabindex="0" hidden>
+        <div class="panel-text">
+          <p>Public money should buy public code. When a government pays for software that runs elections, benefits, or policing, the source and the security review should be published alongside it. A system that cannot be inspected cannot be checked against the tests on this page.</p>
+          <p>Open source is not automatically safe. It moves the burden onto maintainers who are often unpaid, and a dependency can be as opaque as a vendor. The argument is not that open code is trustworthy. It is that open code can be examined, and that examination can be paid for.</p>
+        </div>
+        <ul class="panel-list">
+          <li>Publish source and documentation for software procured with public money, with an exception process that is itself public.</li>
+          <li>Require a software bill of materials and reproducible builds for critical systems.</li>
+          <li>Budget for maintenance and independent review as part of the procurement.</li>
+          <li>Default to open formats and open standards, so that leaving a vendor does not mean losing the record.</li>
+          <li>Treat vendor lock-in as a security risk, because that is what it is.</li>
+        </ul>
+      </div>
+
+      <div class="panel" role="tabpanel" id="panel-power" aria-labelledby="tab-power" tabindex="0" hidden>
+        <div class="panel-text">
+          <p>The firms that build these systems are not marginal. They run the infrastructure of speech, work, credit, and movement for billions of people, and their decisions about who is seen, scored, or silenced are political in effect whether or not they are political in intent.</p>
+          <p>A company that asks for the trust of a population has to answer to it, and not only to a regulator it can lobby and a shareholder it can satisfy. That means saying what the system does, giving affected people a way to challenge a decision, and not using market power to escape rules it asks everyone else to follow.</p>
+        </div>
+        <ul class="panel-list">
+          <li>Publish impact assessments for systems that decide things about people, in language a non-specialist can read.</li>
+          <li>Provide an independent appeal against automated decisions, with a person who can reverse the outcome.</li>
+          <li>Disclose political spending and lobbying against rules the company says it supports.</li>
+          <li>Do not sell a capability to a customer you would not defend in public.</li>
+          <li>Report the number of government requests received, complied with, and refused.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="footer">
@@ -132,6 +192,7 @@
       <a href="#watchlist">Watchlist</a>
       <a href="#prohibitions">Prohibitions</a>
       <a href="#method">Method</a>
+      <a href="#position">Position</a>
     </nav>
     <span class="footer-note">&copy; 2026</span>
   </div>

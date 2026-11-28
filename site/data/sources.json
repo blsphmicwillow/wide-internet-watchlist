@@ -1,0 +1,330 @@
+{
+  "checkedAt": "2026-11-28T14:39:35.071Z",
+  "feeds": [
+    {
+      "publisher": "Citizen Lab",
+      "url": "https://citizenlab.ca/feed/",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "newest": "2026-11-25T18:54:06.000Z",
+      "ms": 521,
+      "sampled": [
+        {
+          "url": "https://citizenlab.ca/",
+          "status": 200
+        },
+        {
+          "url": "https://citizenlab.ca/chilling-effects-a-special-issue-of-the-virginia-journal-of-law-and-technology/",
+          "status": 200
+        },
+        {
+          "url": "https://citizenlab.ca/kate-robertson-delivers-testimony-to-the-senate-committee-on-national-security-defence-and-veterans-affairs/",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "publisher": "EFF",
+      "url": "https://www.eff.org/rss/updates.xml",
+      "ok": true,
+      "status": 200,
+      "items": 50,
+      "newest": "2026-11-27T08:00:01.000Z",
+      "ms": 192,
+      "sampled": [
+        {
+          "url": "https://www.eff.org/rss/updates.xml",
+          "status": 200
+        },
+        {
+          "url": "https://www.eff.org/deeplinks/2026/11/rad-gifts-fund-fight-effs-holiday-merch-guide-2026",
+          "status": 200
+        },
+        {
+          "url": "https://www.eff.org/deeplinks/2026/11/tech-monopolies-make-outages-worse-effector-3820",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "publisher": "The Record",
+      "url": "https://therecord.media/feed",
+      "ok": true,
+      "status": 200,
+      "items": 5,
+      "newest": "2026-11-27T14:15:00.000Z",
+      "ms": 557,
+      "sampled": [
+        {
+          "url": "https://therecord.media/feed",
+          "status": 200
+        },
+        {
+          "url": "https://therecord.media/japan-education-ministry-cyberattack",
+          "status": 200
+        },
+        {
+          "url": "https://therecord.media/sap-germany-cyberattack-github",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "publisher": "Access Now",
+      "url": "https://www.accessnow.org/feed/",
+      "ok": true,
+      "status": 200,
+      "items": 15,
+      "newest": "2026-11-26T08:51:32.000Z",
+      "ms": 328,
+      "sampled": [
+        {
+          "url": "https://www.accessnow.org/",
+          "status": 200
+        },
+        {
+          "url": "https://www.accessnow.org/press-release/supporting-a-progressive-digital-reform-agenda-for-bangladesh/",
+          "status": 200
+        },
+        {
+          "url": "https://www.accessnow.org/datos-para-bienes-comunes-digitales-en-la-era-de-la-ia/?pk_campaign=feed&#038;pk_kwd=datos-para-bienes-comunes-digitales-en-la-era-de-la-ia",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "publisher": "noyb",
+      "url": "https://noyb.eu/en/rss",
+      "ok": true,
+      "status": 200,
+      "items": 294,
+      "newest": "2026-10-29T10:47:23.000Z",
+      "ms": 1028,
+      "sampled": [
+        {
+          "url": "https://noyb.eu/en",
+          "status": 200
+        },
+        {
+          "url": "https://noyb.eu/en/noyb-win-french-electronics-retailer-fnac-darty-fined-eu7-million",
+          "status": 200
+        },
+        {
+          "url": "https://noyb.eu/en/ai-training-platform-outlier-illegally-surveils-european-platform-workers",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "publisher": "Privacy International",
+      "url": "https://privacyinternational.org/rss.xml",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "newest": "2026-11-19T12:26:34.000Z",
+      "ms": 177,
+      "sampled": [
+        {
+          "url": "https://privacyinternational.org/",
+          "status": 200
+        },
+        {
+          "url": "https://privacyinternational.org/news-analysis/5896/win-tribunal-orders-uk-government-come-clean-about-secret-order-apple",
+          "status": 200
+        },
+        {
+          "url": "https://privacyinternational.org/advocacy/5890/pis-submission-uk-governments-make-work-pay-consultation",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "publisher": "Amnesty International",
+      "url": "https://www.amnesty.org/en/latest/news/feed/",
+      "ok": true,
+      "status": 200,
+      "items": 12,
+      "newest": "2026-11-27T14:20:11.000Z",
+      "ms": 120,
+      "sampled": [
+        {
+          "url": "https://www.amnesty.org/en/latest/news/2026/11/georgia-near-total-impunity-after-two-years-of-human-rights-violations-in-response-to-protests/",
+          "status": 200
+        },
+        {
+          "url": "https://www.amnesty.org/en/latest/news/2026/11/philippines-duterte-trial-a-defining-test-for-justice-accountability-and-future-of-the-icc/",
+          "status": 200
+        },
+        {
+          "url": "https://www.amnesty.org/en/latest/news/2026/11/sri-lanka-un-report-underscores-need-to-end-decades-long-impunity-for-conflict-related-crimes/",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "publisher": "AlgorithmWatch",
+      "url": "https://algorithmwatch.org/en/feed/",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "newest": "2026-11-23T06:00:00.000Z",
+      "ms": 353,
+      "sampled": [
+        {
+          "url": "https://algorithmwatch.org",
+          "status": 200
+        },
+        {
+          "url": "https://algorithmwatch.org/de/statement-zum-innenausschuss-algorithmwatch-warnt-vor-fiasko-bei-ki-migrationsverwaltungsgesetz/",
+          "status": 200
+        },
+        {
+          "url": "https://algorithmwatch.org/de/job-opening-operations-managerin/",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "publisher": "Lighthouse Reports",
+      "url": "https://www.lighthousereports.com/feed/",
+      "ok": true,
+      "status": 200,
+      "items": 10,
+      "newest": "2026-11-26T15:31:58.000Z",
+      "ms": 342,
+      "sampled": [
+        {
+          "url": "https://www.lighthousereports.com/",
+          "status": 200
+        },
+        {
+          "url": "https://www.lighthousereports.com/how-to-collaborate-with-scientists/",
+          "status": 200
+        },
+        {
+          "url": "https://www.lighthousereports.com/journalism-q-pitching-stories-career-advice-fellowships-funding-more/",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "publisher": "EDRi",
+      "url": "https://edri.org/feed/",
+      "ok": true,
+      "status": 200,
+      "items": 20,
+      "newest": "2026-11-19T08:50:54.000Z",
+      "ms": 448,
+      "sampled": [
+        {
+          "url": "https://edri.org/",
+          "status": 200
+        },
+        {
+          "url": "https://edri.org/our-work/edri-gram-19-november-2026/",
+          "status": 200
+        },
+        {
+          "url": "https://edri.org/our-work/new-report-documents-authoritarian-use-of-technology-across-the-globe/",
+          "status": 200
+        }
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-4_19-cv-07123/pdf/USCOURTS-cand-4_19-cv-07123-24.pdf",
+      "status": 200,
+      "ok": true,
+      "blocked": false
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-4_19-cv-07123/pdf/USCOURTS-cand-4_19-cv-07123-44.pdf",
+      "status": 200,
+      "ok": true,
+      "blocked": false
+    },
+    {
+      "url": "https://www.commerce.gov/news/press-releases/2021/11/commerce-adds-nso-group-and-other-foreign-companies-entity-list",
+      "status": 403,
+      "ok": false,
+      "blocked": true
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2021/11/04/2021-24123/addition-of-certain-entities-to-the-entity-list",
+      "status": 200,
+      "ok": true,
+      "blocked": false
+    },
+    {
+      "url": "https://citizenlab.ca/blastpass-nso-group-iphone-zero-click-zero-day-exploit-captured-in-the-wild/",
+      "status": 200,
+      "ok": true,
+      "blocked": false
+    },
+    {
+      "url": "https://support.apple.com/en-us/HT213905",
+      "status": 200,
+      "ok": true,
+      "blocked": false
+    },
+    {
+      "url": "https://www.amnesty.org/en/latest/research/2021/07/forensic-methodology-report-how-to-catch-nso-groups-pegasus/",
+      "status": 200,
+      "ok": true,
+      "blocked": false
+    },
+    {
+      "url": "https://www.amnesty.org/en/latest/press-release/2021/07/the-pegasus-project/",
+      "status": 200,
+      "ok": true,
+      "blocked": false
+    },
+    {
+      "url": "https://www.theguardian.com/news/2021/jul/23/demonstrations-and-inquiries-the-global-impact-of-the-pegasus-project",
+      "status": 200,
+      "ok": true,
+      "blocked": false
+    },
+    {
+      "url": "https://www.occrp.org/en/the-pegasus-project/nso-group-responds",
+      "status": 200,
+      "ok": true,
+      "blocked": false
+    },
+    {
+      "url": "https://www.nsogroup.com/wp-content/uploads/2025/02/2024-Transparency-and-Responsibility-Report.pdf",
+      "status": 200,
+      "ok": true,
+      "blocked": false
+    },
+    {
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.350613/gov.uscourts.cand.350613.813.1.pdf",
+      "status": 200,
+      "ok": true,
+      "blocked": false
+    },
+    {
+      "url": "https://www.reuters.com/technology/cybersecurity/us-judge-finds-israels-nso-group-liable-hacking-whatsapp-lawsuit-2024-12-21",
+      "status": 401,
+      "ok": false,
+      "blocked": true
+    },
+    {
+      "url": "https://www.occrp.org/en/the-pegasus-project/about-the-project",
+      "status": 200,
+      "ok": true,
+      "blocked": false
+    }
+  ],
+  "summary": {
+    "feedsOk": 10,
+    "feeds": 10,
+    "linksOk": 30,
+    "links": 30,
+    "citesOk": 12,
+    "citesBlocked": 2,
+    "citations": 14
+  }
+}

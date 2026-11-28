@@ -13,6 +13,14 @@ export default {
           headers: { "Cache-Control": "public, max-age=300" },
         });
       } catch (error) {
+        const snapshot = await env.ASSETS.fetch(new URL("/data/signals.json", url));
+        if (snapshot.ok) {
+          const body = await snapshot.json();
+          return Response.json(
+            { ...body, snapshot: true },
+            { headers: { "Cache-Control": "public, max-age=60" } },
+          );
+        }
         return Response.json(
           { error: "feed aggregation failed", detail: String(error) },
           { status: 502 },

@@ -106,6 +106,7 @@ Archive: pending.
 Quote: "NSO Group and Candiru (Israel) were added to the Entity List based on evidence that these entities developed and supplied spyware to foreign governments that used these tools to maliciously target government officials, journalists, businesspeople, activists, academics, and embassy workers." Also: "These tools have also enabled foreign governments to conduct transnational repression".
 URL: https://www.commerce.gov/news/press-releases/2021/11/commerce-adds-nso-group-and-other-foreign-companies-entity-list
 Archive: pending.
+Access: automated requests receive HTTP 403 from this host. The page is public in a browser. Checked 2026-11-28.
 
 **E-04.** Bureau of Industry and Security, "Addition of Certain Entities to the Entity List", final rule, 86 FR 60759, effective 4 November 2021.
 URL: https://www.federalregister.gov/documents/2021/11/04/2021-24123/addition-of-certain-entities-to-the-entity-list
@@ -145,6 +146,7 @@ URL: https://storage.courtlistener.com/recap/gov.uscourts.cand.350613/gov.uscour
 **E-13.** Reuters, "US judge finds Israel's NSO Group liable for hacking in WhatsApp lawsuit", 21 December 2024.
 Quote: "The lawsuit alleged the intrusion allowed the surveillance of 1,400 people, including journalists, human rights activists and dissidents."
 URL: https://www.reuters.com/technology/cybersecurity/us-judge-finds-israels-nso-group-liable-hacking-whatsapp-lawsuit-2024-12-21
+Access: automated requests receive HTTP 401; the article is subscription-restricted. The underlying facts are carried by E-01 and E-02. Checked 2026-11-28.
 
 **E-14.** OCCRP, "About the Project", 18 July 2021, and "NSO Group Responds", 18 July 2021.
 Quote: "a list of over 50,000 phone numbers in nearly 50 countries, which is believed to be a list of numbers that have been 'selected for targeting' by NSO clients."

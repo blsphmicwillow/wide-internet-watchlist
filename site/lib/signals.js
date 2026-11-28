@@ -1,4 +1,4 @@
-const FEEDS = [
+export const FEEDS = [
   { id: "citizenlab", publisher: "Citizen Lab", url: "https://citizenlab.ca/feed/", kind: "research" },
   { id: "eff", publisher: "EFF", url: "https://www.eff.org/rss/updates.xml", kind: "advocacy" },
   { id: "therecord", publisher: "The Record", url: "https://therecord.media/feed", kind: "news" },

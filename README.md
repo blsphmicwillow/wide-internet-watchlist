@@ -26,6 +26,15 @@ Serves `http://127.0.0.1:8788`, with the feed API at `/api/signals`. No dependen
 
 `site/lib/signals.js` aggregates ten public RSS feeds, tags headlines against P01 to P11 by weighted keyword, and marks every row unreviewed. `site/worker.js` is the Cloudflare Worker entry point for later hosting; it has not been run under workerd yet.
 
+Two maintenance scripts sit beside it:
+
+```
+bun site/refresh.js        # rebuild site/data/signals.json, the static fallback
+bun site/verify-sources.js # check every feed, sample links, re-check dossier citations
+```
+
+`refresh.js` writes only when the collected content changes, so the repository does not fill with identical snapshots. `.github/workflows/refresh.yml` runs it hourly and commits the result, which keeps the list current without anyone opening the page. If live collection fails, the site serves the snapshot and says so.
+
 ## How an entry works
 
 A claim that a named entity meets one stated test, supported by documents anyone can open. Primary documents first, reproducible technical work second, reporting third. A second reviewer opens every citation. The entity gets fourteen days to reply, and the reply is published beside the entry. Two signatures before anything is verified.

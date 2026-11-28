@@ -5,6 +5,8 @@ const STATIC_FILES = new Map([
   ["/index.html", ["index.html", "text/html; charset=utf-8"]],
   ["/styles.css", ["styles.css", "text/css; charset=utf-8"]],
   ["/app.js", ["app.js", "text/javascript; charset=utf-8"]],
+  ["/data/signals.json", ["data/signals.json", "application/json; charset=utf-8"]],
+  ["/data/sources.json", ["data/sources.json", "application/json; charset=utf-8"]],
 ]);
 
 const ROOT = new URL(".", import.meta.url).pathname;
@@ -23,6 +25,18 @@ const server = Bun.serve({
           headers: { "Cache-Control": "public, max-age=300" },
         });
       } catch (error) {
+        const snapshot = Bun.file(ROOT + "data/signals.json");
+        if (await snapshot.exists()) {
+          try {
+            const body = await snapshot.json();
+            return Response.json(
+              { ...body, snapshot: true },
+              { headers: { "Cache-Control": "public, max-age=60" } },
+            );
+          } catch {
+            /* fall through */
+          }
+        }
         return Response.json(
           { error: "feed aggregation failed", detail: String(error) },
           { status: 502 },
