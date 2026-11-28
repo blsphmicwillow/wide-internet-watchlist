@@ -141,14 +141,14 @@
       <p class="label">03 / Method</p>
       <div>
         <h2>What The Watcher reads.</h2>
-        <p class="lede">A score, not a verdict. It is a machine reading of how a claim is reported, and it is published part by part so you can disagree with it.</p>
+        <p class="lede">A machine reading of how a claim is reported, published part by part so you can disagree with it.</p>
       </div>
     </div>
 
     <div class="method" data-reveal>
       <div class="method-text">
         <p>Each item is scored on six things: who published it, whether the text points to a document or a court, whether another publisher ran the same story, whether a practice code matched, whether the headline carries figures, and how recent it is. Hedging and promotion are scored down.</p>
-        <p>At 50 the item moves to the verified base. The word describes the threshold, not a fact. No person has read the article behind it, and nothing on this page has been checked against the underlying claim.</p>
+        <p>At 50 the item moves to the verified base. That word marks the threshold. No person has read the article behind it, and nothing on this page has been checked against the underlying claim.</p>
         <p>The score is kept with its parts. Open any row and you can see which signals produced the number, including the ones that pushed it down.</p>
       </div>
       <dl class="grades">
@@ -173,7 +173,7 @@
           <tr><td colspan="4">Loading.</td></tr>
         </tbody>
       </table>
-      <p class="table-note">A source that never clears is still read. This shows what the rule does with each feed, not whether the feed is worth reading.</p>
+      <p class="table-note">A source that never clears is still read. This table shows what the rule does with each feed. It says nothing about whether the feed is worth reading.</p>
     </div>
   </section>
 
@@ -195,22 +195,22 @@
 
       <div class="panel" role="tabpanel" id="panel-security" aria-labelledby="tab-security" tabindex="0">
         <div class="panel-text">
-          <p>A system that can identify everyone is not a safer system. It concentrates risk: the database that finds a missing child also finds a dissident, and the interception capability that catches a kidnapper belongs to whoever runs the agency next year.</p>
+          <p>A system that can identify everyone concentrates risk: the database that finds a missing child also finds a dissident, and the interception capability that catches a kidnapper belongs to whoever runs the agency next year.</p>
           <p>Security work that takes this seriously is unglamorous. Collect less, keep it for less time, make every access attributable, and publish what a system does before selling it. Refuse the capability even when a customer asks, and say so in the contract.</p>
         </div>
         <ul class="panel-list">
           <li>Disclose vulnerabilities through coordinated channels, and give maintainers time to patch before publishing.</li>
-          <li>Ask for the impact assessment and the retention schedule before approving a procurement, not after the first incident.</li>
+          <li>Ask for the impact assessment and the retention schedule before approving a procurement, while the answer can still change the decision.</li>
           <li>Keep logs that show who accessed what, and delete the rest on a schedule.</li>
           <li>Fund maintenance of the software you depend on. Unmaintained code is a security failure with a delay fuse.</li>
-          <li>Treat an unsupported end-of-life system as an incident, not a budget line.</li>
+          <li>Treat an unsupported end-of-life system as an incident, and fund its replacement.</li>
         </ul>
       </div>
 
       <div class="panel" role="tabpanel" id="panel-open" aria-labelledby="tab-open" tabindex="0" hidden>
         <div class="panel-text">
           <p>Public money should buy public code. When a government pays for software that runs elections, benefits, or policing, the source and the security review should be published alongside it. A system that cannot be inspected cannot be checked against the tests on this page.</p>
-          <p>Open source is not automatically safe. It moves the burden onto maintainers who are often unpaid, and a dependency can be as opaque as a vendor. The argument is not that open code is trustworthy. It is that open code can be examined, and that examination can be paid for.</p>
+          <p>Open source carries its own risk. It moves the burden onto maintainers who are often unpaid, and a dependency can be as opaque as a vendor. Open code can be examined, and that examination can be paid for.</p>
         </div>
         <ul class="panel-list">
           <li>Publish source and documentation for software procured with public money, with an exception process that is itself public.</li>
@@ -224,7 +224,7 @@
       <div class="panel" role="tabpanel" id="panel-power" aria-labelledby="tab-power" tabindex="0" hidden>
         <div class="panel-text">
           <p>The firms that build these systems are not marginal. They run the infrastructure of speech, work, credit, and movement for billions of people, and their decisions about who is seen, scored, or silenced are political in effect whether or not they are political in intent.</p>
-          <p>A company that asks for the trust of a population has to answer to it, and not only to a regulator it can lobby and a shareholder it can satisfy. That means saying what the system does, giving affected people a way to challenge a decision, and not using market power to escape rules it asks everyone else to follow.</p>
+          <p>A company that asks for the trust of a population has to answer to it, beyond the regulator it can lobby and the shareholder it can satisfy. That means saying what the system does, giving affected people a way to challenge a decision, and not using market power to escape rules it asks everyone else to follow.</p>
         </div>
         <ul class="panel-list">
           <li>Publish impact assessments for systems that decide things about people, in language a non-specialist can read.</li>
@@ -257,7 +257,7 @@
         <div class="panel-text">
           <p>Ten public feeds are fetched every ten minutes: research groups, a litigation outlet, advocacy organisations, and one newsroom. Nothing is scraped. Every row is the publisher's own headline, linked to the publisher.</p>
           <p>Each headline is tagged against the eleven prohibitions, then scored by The Watcher. The browser sorts and filters what it receives, so the list responds without another request.</p>
-          <p>Once an hour a scheduled job rebuilds a snapshot and commits it. If live collection fails, the site serves that snapshot and says so. The scoring rule sits in the repository, so changing it changes the history, not only the output.</p>
+          <p>Once an hour a scheduled job rebuilds a snapshot and commits it. If live collection fails, the site serves that snapshot and says so. The scoring rule sits in the repository, so changing it changes the history as well as the output.</p>
         </div>
         <ol class="steps">
           <li><span>01</span><div><b>Collect</b><em>10 feeds, every 10 minutes</em></div></li>
@@ -272,9 +272,10 @@
         <div class="panel-text">
           <p>There is nothing to buy and no account to make. The useful support is distribution and correction: getting the record in front of people who decide, and telling it when it is wrong.</p>
           <p>If you run a site, mirror the repository. If you write, cite a row with its date and score. If you know a document the list has missed, send the link.</p>
+          <p>If you know a site that should be in the record, <a class="inline-link" href="#submit">send it for review</a>.</p>
         </div>
         <ul class="panel-list">
-          <li>Share the page where procurement, policy, or newsroom decisions get made, not only where it is already agreed with.</li>
+          <li>Share the page where procurement, policy, or newsroom decisions get made, including rooms that have not made up their minds.</li>
           <li>Cite a row with its date, publisher, and score, so anyone can trace the claim back.</li>
           <li>Mirror the repository. A record with one host is one outage away from disappearing.</li>
           <li>Send sources in any language, especially court filings, procurement records, and export licences.</li>
@@ -284,7 +285,7 @@
 
       <div class="panel" role="tabpanel" id="panel-speech" aria-labelledby="tab-speech" tabindex="0" hidden>
         <div class="panel-text">
-          <p>Free expression is not only the right to speak. It is the right to reach an audience without a filter deciding, in advance and at scale, that the audience should not hear it.</p>
+          <p>Free expression includes the right to reach an audience without a filter deciding, in advance and at scale, that the audience should not hear it.</p>
           <p>That makes the infrastructure of speech part of the argument: encryption that is not weakened, moderation that is published and appealable, and platforms that cannot be bought into silence by a state or an owner.</p>
         </div>
         <ul class="panel-list">
@@ -298,6 +299,45 @@
     </div>
   </section>
 
+  <section id="submit" class="section">
+    <div class="section-head" data-reveal>
+      <p class="label">06 / Submit</p>
+      <div>
+        <h2>Send a site for review.</h2>
+        <p class="lede">A URL and a few lines about what should be examined. Submissions enter a queue that is read in order, and they stay private.</p>
+      </div>
+    </div>
+
+    <form class="submit-form" id="submitForm" data-reveal novalidate>
+      <div class="field">
+        <label for="submitUrl">Site or document</label>
+        <input id="submitUrl" name="url" type="url" inputmode="url" placeholder="https://example.org/report" maxlength="500" required>
+      </div>
+
+      <div class="field">
+        <label for="submitDetails">What should be reviewed</label>
+        <textarea id="submitDetails" name="details" rows="5" maxlength="2000" required placeholder="The practice, where it is used, and any document that shows it."></textarea>
+      </div>
+
+      <div class="field">
+        <label for="submitContact">Contact, optional</label>
+        <input id="submitContact" name="contact" type="email" maxlength="200" placeholder="you@example.com">
+      </div>
+
+      <div class="field trap" aria-hidden="true">
+        <label for="submitWebsite">Website</label>
+        <input id="submitWebsite" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div class="form-foot">
+        <button class="send" type="submit">Send for review</button>
+        <p class="form-note">Kept private with the project. No account and no tracking.</p>
+      </div>
+
+      <p class="form-status" id="submitStatus" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
 </main>
 
 <footer class="footer">
@@ -309,6 +349,7 @@
       <a href="#method">Method</a>
       <a href="#position">Position</a>
       <a href="#operations">Operations</a>
+      <a href="#submit">Submit</a>
     </nav>
     <span class="footer-note">Text CC BY 4.0, code MIT</span>
   </div>

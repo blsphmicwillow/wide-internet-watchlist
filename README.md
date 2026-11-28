@@ -39,6 +39,10 @@ bun site/verify-sources.js # check every feed, sample links, re-check dossier ci
 
 `refresh.js` writes only when the collected content changes, so the repository does not fill with identical snapshots. `.github/workflows/refresh.yml` runs it hourly and commits the result, which keeps the list current without anyone opening the page. If live collection fails, the site serves the snapshot and says so.
 
+## Submissions
+
+`POST /api/submit` takes a URL, a description, and an optional contact, and appends them to `submissions.json` at the project root. That file is gitignored, because it holds whatever a visitor chose to send. The local server allows five submissions an hour per address and ignores the honeypot field. The static Worker returns 501 because it has no storage binding, so the form works where the local server runs and reports the limitation anywhere else.
+
 ## How an entry works
 
 A claim that a named entity meets one stated test, supported by documents anyone can open. Primary documents first, reproducible technical work second, reporting third.

@@ -6,6 +6,15 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    if (url.pathname === "/api/submit") {
+      // The static Worker has no storage binding, so submissions are only
+      // accepted by the local server. Say so instead of failing silently.
+      return Response.json(
+        { error: "Submissions are not open on this deployment." },
+        { status: 501 },
+      );
+    }
+
     if (url.pathname === "/api/signals") {
       try {
         const payload = await buildSignalFeed();

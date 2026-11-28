@@ -798,6 +798,109 @@ tr.cite-row td { padding: 0 0 18px; border-bottom: 1px solid var(--line); }
   color: var(--dim);
 }
 
+/* submit form */
+
+.inline-link {
+  color: var(--fg);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line-2);
+  transition: border-color 0.15s;
+}
+
+.inline-link:hover { border-bottom-color: var(--fg); }
+
+.submit-form {
+  display: grid;
+  gap: 26px;
+  max-width: 640px;
+}
+
+.field { display: grid; gap: 9px; }
+
+.field label {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--line-2);
+  padding: 7px 0 10px;
+  color: var(--fg);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.5;
+  transition: border-color 0.15s;
+}
+
+.field textarea {
+  min-height: 130px;
+  padding: 12px 14px;
+  border: 1px solid var(--line-2);
+  resize: vertical;
+}
+
+.field input::placeholder,
+.field textarea::placeholder { color: var(--faint); }
+
+.field input:focus,
+.field textarea:focus { outline: none; border-color: var(--fg); }
+
+.form-foot {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.send {
+  background: none;
+  border: 1px solid var(--line-2);
+  padding: 11px 20px;
+  color: var(--fg);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.send:hover { border-color: var(--fg); background: rgba(255, 255, 255, 0.03); }
+.send:disabled { opacity: 0.5; cursor: default; }
+
+.form-note {
+  margin: 0;
+  font-size: 12px;
+  color: var(--faint);
+}
+
+.form-status {
+  margin: 0;
+  min-height: 1.5em;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+}
+
+.form-status.ok { color: var(--accent); }
+.form-status.error { color: var(--warn); }
+
+.trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
 /* publisher table */
 
 .publishers { margin-top: 60px; }

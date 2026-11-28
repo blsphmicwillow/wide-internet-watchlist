@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T15:08:57.086Z",
+  "generatedAt": "2026-11-28T15:22:23.002Z",
   "snapshot": true,
-  "hash": "23cce67159ff7f40",
+  "hash": "6d25d3b4c13d0535",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -1684,7 +1684,7 @@
             "delta": 4
           },
           {
-            "label": "Not a report of an event",
+            "label": "Promotional framing",
             "delta": -15
           }
         ],
@@ -2010,7 +2010,7 @@
             "delta": 4
           },
           {
-            "label": "Not a report of an event",
+            "label": "Promotional framing",
             "delta": -15
           },
           {

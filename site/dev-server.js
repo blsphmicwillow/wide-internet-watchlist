@@ -10,13 +10,83 @@ const STATIC_FILES = new Map([
 ]);
 
 const ROOT = new URL(".", import.meta.url).pathname;
+const INBOX = new URL("../submissions.json", import.meta.url).pathname;
 const PORT = Number(process.env.WIW_PORT || 8788);
+
+// Five submissions an hour per address. The site is local, so this is mostly
+// a guard against a form-filling loop rather than a real abuse control.
+const recent = new Map();
+
+function allow(key) {
+  const now = Date.now();
+  const list = (recent.get(key) || []).filter((t) => now - t < 3600000);
+  if (list.length >= 5) return false;
+  list.push(now);
+  recent.set(key, list);
+  return true;
+}
 
 const server = Bun.serve({
   hostname: "127.0.0.1",
   port: PORT,
   async fetch(request) {
     const url = new URL(request.url);
+
+    if (url.pathname === "/api/submit") {
+      if (request.method !== "POST") {
+        return Response.json({ error: "POST only." }, { status: 405 });
+      }
+
+      const ip = (request.headers.get("x-forwarded-for") || "local").split(",")[0].trim();
+      if (!allow(ip)) {
+        return Response.json({ error: "Too many submissions. Try again in an hour." }, { status: 429 });
+      }
+
+      let body = null;
+      try {
+        body = await request.json();
+      } catch {
+        return Response.json({ error: "Send JSON." }, { status: 400 });
+      }
+
+      // A filled honeypot gets the success response and is dropped.
+      if (body && body.website) return Response.json({ ok: true }, { status: 201 });
+
+      const clean = (value, max) => String(value ?? "").trim().slice(0, max);
+      const site = clean(body.url, 500);
+      const details = clean(body.details, 2000);
+      const contact = clean(body.contact, 200);
+
+      if (!/^https?:\/\/[^\s/]+\.[^\s]+/i.test(site)) {
+        return Response.json({ error: "That address does not look like a URL." }, { status: 400 });
+      }
+      if (details.length < 10) {
+        return Response.json({ error: "Add a sentence about what to review." }, { status: 400 });
+      }
+      if (contact && !contact.includes("@")) {
+        return Response.json({ error: "That contact address looks wrong." }, { status: 400 });
+      }
+
+      const file = Bun.file(INBOX);
+      let inbox = [];
+      if (await file.exists()) {
+        try {
+          inbox = await file.json();
+        } catch {
+          inbox = [];
+        }
+      }
+      inbox.push({
+        id: crypto.randomUUID(),
+        receivedAt: new Date().toISOString(),
+        url: site,
+        details,
+        contact: contact || null,
+      });
+      await Bun.write(INBOX, `${JSON.stringify(inbox, null, 2)}\n`);
+
+      return Response.json({ ok: true }, { status: 201 });
+    }
 
     if (url.pathname === "/api/signals") {
       try {

@@ -110,7 +110,7 @@ export function scoreItem(item, peers = []) {
   const promotion =
     PROMOTION.test(title) ||
     /\b(press release|sponsored|in partnership with|our new|our own|we are proud)\b/.test(text);
-  if (promotion) add("Not a report of an event", -15);
+  if (promotion) add("Promotional framing", -15);
 
   // A vendor announcement can carry documentary words in its own blurb. If
   // the document language exists only outside the headline, and the piece is

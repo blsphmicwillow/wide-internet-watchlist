@@ -289,7 +289,7 @@ export async function buildSignalFeed() {
   const payload = {
     generatedAt: new Date().toISOString(),
     ttlSeconds: CACHE_TTL_MS / 1000,
-    note: "Headlines from public feeds, tagged by keyword and scored by The Watcher. A score is a reading of how the claim is reported, not a finding that it is true.",
+    note: "Headlines from public feeds, tagged by keyword and scored by The Watcher. A score describes the reporting around a claim. It cannot confirm the claim.",
     watcher: shown,
     publishers,
     items: shownItems,

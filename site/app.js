@@ -116,7 +116,7 @@ function codeCell(item) {
   for (const code of item.codes) {
     const chip = el("span", weak ? "code-chip weak" : "code-chip", code);
     const terms = item.matched && item.matched.length ? `matched: ${item.matched.join(", ")}` : "auto-tagged";
-    chip.title = weak ? `${terms} (summary only, not the headline)` : terms;
+    chip.title = weak ? `${terms} (found in the publisher's summary)` : terms;
     cell.append(chip);
   }
   return cell;
@@ -225,7 +225,7 @@ function detailRow(item) {
   }
 
   const note = item.watcher.cleared
-    ? "Above the threshold, with a document or independent corroboration. A machine score, not a fact check."
+    ? "Above the threshold, with a document or independent corroboration. The number reads the reporting, so check the source before relying on it."
     : item.watcher.score >= state.watcher.threshold
       ? `The score clears ${state.watcher.threshold}, but no document or corroboration was found, so it stays in the pool.`
       : "Below the threshold. It stays in the open pool.";
@@ -384,7 +384,7 @@ function renderWatcher() {
   els.countAll.textContent = String(state.items.length);
   animateNumber(els.statRead, watcher.read);
   animateNumber(els.statVerified, watcher.cleared);
-  els.tableNote.textContent = `Scores come from The Watcher, which reads headlines and publisher summaries. At ${watcher.threshold} the item moves to the verified base. A score is not a fact check.`;
+  els.tableNote.textContent = `Scores come from The Watcher, which reads headlines and publisher summaries. At ${watcher.threshold} the item moves to the verified base. The number reads the reporting, so check the source before relying on it.`;
 }
 
 function renderPublishers() {
@@ -583,8 +583,67 @@ function initMotion() {
   for (const target of targets) observer.observe(target);
 }
 
+function initForm() {
+  const form = document.getElementById("submitForm");
+  if (!form) return;
+
+  const status = document.getElementById("submitStatus");
+  const button = form.querySelector('button[type="submit"]');
+  const url = document.getElementById("submitUrl");
+  const details = document.getElementById("submitDetails");
+  const contact = document.getElementById("submitContact");
+  const trap = document.getElementById("submitWebsite");
+
+  const say = (message, kind) => {
+    status.textContent = message;
+    status.className = kind ? `form-status ${kind}` : "form-status";
+  };
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    const data = {
+      url: url.value.trim(),
+      details: details.value.trim(),
+      contact: contact.value.trim(),
+      website: trap.value,
+    };
+
+    if (!/^https?:\/\/[^\s/]+\.[^\s]+/i.test(data.url)) {
+      say("Enter a full address starting with http:// or https://.", "error");
+      url.focus();
+      return;
+    }
+    if (data.details.length < 10) {
+      say("Add a sentence about what should be reviewed.", "error");
+      details.focus();
+      return;
+    }
+
+    button.disabled = true;
+    say("Sending.", "");
+
+    try {
+      const response = await fetch("/api/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(result.error || `HTTP ${response.status}`);
+      form.reset();
+      say("Received. It is in the review queue.", "ok");
+    } catch (error) {
+      say(`Not sent. ${String(error.message || error)}`, "error");
+    } finally {
+      button.disabled = false;
+    }
+  });
+}
+
 initTabs();
 initTools();
+initForm();
 initMotion();
 els.refresh.addEventListener("click", load);
 load();
