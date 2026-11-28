@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T14:45:34.476Z",
+  "checkedAt": "2026-11-28T15:29:21.825Z",
   "fixtures": {
     "total": 20,
     "correct": 20,
@@ -8,22 +8,10 @@
   },
   "live": {
     "items": 60,
-    "tagged": 12,
-    "summaryOnly": 2,
-    "summaryOnlyShare": 0.167,
+    "tagged": 11,
+    "summaryOnly": 1,
+    "summaryOnlyShare": 0.091,
     "examples": [
-      {
-        "codes": [
-          "P07"
-        ],
-        "publisher": "EDRi",
-        "title": "Data retention is mass surveillance of people’s phone and internet activity",
-        "matched": [
-          "location data",
-          "privacy",
-          "data protection"
-        ]
-      },
       {
         "codes": [
           "P04"
@@ -38,5 +26,5 @@
     "feedsOk": 10,
     "feeds": 10
   },
-  "hash": "2a4848747c9b8d12"
+  "hash": "c9e157e35a8d7144"
 }
