@@ -27,17 +27,21 @@ See `docs/01-manifesto.md`, section 1.2, for the full scope statement.
 ## Contents
 
 - `docs/01-manifesto.md` - Manifesto structure: preamble, 11 bright-line prohibitions (P01 to P11), evidence standard, signatory pledge, open questions.
+- `docs/02-registry-schema.md` - Entry, evidence, and audit-log data model, status rules, and the spreadsheet layout.
+- `docs/03-case-dossier-tpr-2026-0001.md` - Proof-of-concept entry on NSO Group and Pegasus, with graded citations and the review gate.
+- `docs/04-funder-brief.md` - One-page brief for funders and partners, with a minimal budget.
 
 ## Status
 
-Phase 1, internal draft. Nothing in this repository is published, citable, or open for signature yet.
+Phase 1, internal draft. Nothing in this repository is published, citable, or open for signature yet. The case dossier is a schema demonstration, not a finding.
 
 ## Roadmap
 
-1. Manifesto structure (current)
-2. Registry schema
-3. First case dossier
-4. Funder and partner brief
+1. Manifesto structure (done, v0.1 draft)
+2. Registry schema (done, v0.1 draft)
+3. First case dossier (done, draft at alleged status)
+4. Funder and partner brief (done, v0.1 draft)
+5. Second review of the first entry, archive copies, and legal opinion on publication liability
 
 ## Legal form
 
