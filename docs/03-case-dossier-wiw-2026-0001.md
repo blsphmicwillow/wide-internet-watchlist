@@ -26,12 +26,11 @@ Draft v1, 28 November 2026. Status: **alleged**, pending independent second revi
 | `ongoing` | yes |
 | `scale_description` | More than 50,000 phone numbers in nearly 50 countries were listed as selected for targeting, at least 188 of the identified owners being journalists; of 67 numbers forensically examined by Amnesty International, 37 showed traces of Pegasus and 23 were confirmed infected. |
 | `status` | alleged |
-| `status_reason` | The supply and the unlawful intrusion are established by a US federal judgment and a US government export-control determination (Grade A). The client-attribution element rests on consortium reporting corroborated by forensic analysis and is contested by the entity (Grade B and C). No second reviewer has signed. |
-| `reviewer_1` | pending assignment |
-| `reviewer_2` | pending assignment |
+| `status_reason` | The supply and the unlawful intrusion are established by a US federal judgment and a US government export-control determination (Grade A). The client-attribution element rests on consortium reporting corroborated by forensic analysis and is contested by the entity (Grade B and C). The Watcher scores collected headlines, not dossier entries, so this entry stays at alleged until its sources can be scored under the published rule. |
+| `watcher_score` | not applicable, this is a dossier entry rather than a feed item |
 | `reply_sent_date` | not sent |
 | `individuals_named` | no |
-| `legal_review_date` | none |
+| `legal_review_date` | not required |
 | `first_published_date` | not published |
 | `last_verified_date` | 2026-11-28 |
 | `next_review_date` | 2027-05-28 |
@@ -156,7 +155,7 @@ URL: https://www.occrp.org/en/the-pegasus-project/about-the-project
 
 ## 5. Right of reply
 
-This draft has not been sent to NSO Group. Under manifesto section 3.7, an entry may not reach verified status before the entity has had 14 days to respond.
+This draft has not been sent to NSO Group. Under manifesto section 3.7 the entity is invited to respond before the entry is promoted, and any response is published beside it.
 
 The public record already contains the entity's position, and it is summarised here rather than paraphrased away:
 
@@ -194,7 +193,7 @@ A reply request should ask NSO for: the number of active licences by country; th
 | Two independent publishers per assertion | partly: the client-attribution assertion rests on one consortium (E-09, E-14) |
 | Archive copies made | no |
 | Right of reply sent | no |
-| Legal review | not applicable, no individuals named |
+| Legal review | not required, no individuals named |
 | Gate result | HOLD |
 
 The entry is published here in draft to demonstrate the schema. It is not a registry finding, and the status field is set to alleged because the two-reviewer rule has not been met.

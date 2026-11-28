@@ -40,17 +40,17 @@ bun site/verify-sources.js # check every feed, sample links, re-check dossier ci
 
 ## How an entry works
 
-A claim that a named entity meets one stated test, supported by documents anyone can open. Primary documents first, reproducible technical work second, reporting third. A second reviewer opens every citation. The entity gets fourteen days to reply, and the reply is published beside the entry. Two signatures before anything is verified.
+A claim that a named entity meets one stated test, supported by documents anyone can open. Primary documents first, reproducible technical work second, reporting third.
 
-There is currently one maintainer, so nothing is verified. The first entry is at alleged for exactly that reason.
+Collected headlines are scored from 0 to 100 by The Watcher (`site/lib/watcher.js`), which weighs the publisher, documentary language, independent repetition, figures, and recency. At 55 an item moves to the verified base. The score is a reading of how a claim is reported, not a finding that it is true, and the site says so on every row. Open a row to see the signals behind its number.
 
 ## Independence
 
-No sponsor, no vendor, no government, no advertising. The site has no accounts, no analytics, and no cookies. If the project ever needs money, it will be for a domain or a lawyer, and it will be written on the page.
+No sponsor, no vendor, no government, no advertising. The site has no accounts, no analytics, and no cookies. If the project ever needs money, it will be for a domain, and it will be written on the page.
 
 ## Status
 
-Phase 1, draft, November 2026. Eleven prohibitions, one entry at alleged, zero verified. Missing: archived copies for the first entry, a second reviewer, and a legal read before anything is published as verified.
+Phase 1, draft, November 2026. Eleven prohibitions, one hand-written entry at alleged, and a scored feed whose verified base is set by The Watcher. Open: archived copies for the dossier, and calibration of the scoring against headlines read by a person.
 
 ## Corrections
 

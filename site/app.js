@@ -1,6 +1,15 @@
 const CODES = ["P01","P02","P03","P04","P05","P06","P07","P08","P09","P10","P11"];
 
-const state = { items: [], feeds: [], filter: "ALL", loading: false };
+const state = {
+  items: [],
+  feeds: [],
+  watcher: { threshold: 55, read: 0, cleared: 0, median: 0 },
+  tier: "verified",
+  filter: "ALL",
+  query: "",
+  sort: "score",
+  loading: false,
+};
 
 const els = {
   filters: document.getElementById("filters"),
@@ -8,6 +17,20 @@ const els = {
   stamp: document.getElementById("stamp"),
   status: document.getElementById("feedStatus"),
   refresh: document.getElementById("refresh"),
+  search: document.getElementById("search"),
+  sort: document.getElementById("sort"),
+  export: document.getElementById("export"),
+  tierVerified: document.getElementById("tierVerified"),
+  tierAll: document.getElementById("tierAll"),
+  countVerified: document.getElementById("countVerified"),
+  countAll: document.getElementById("countAll"),
+  wThreshold: document.getElementById("wThreshold"),
+  wRead: document.getElementById("wRead"),
+  wCleared: document.getElementById("wCleared"),
+  wMedian: document.getElementById("wMedian"),
+  statRead: document.getElementById("statRead"),
+  statVerified: document.getElementById("statVerified"),
+  tableNote: document.querySelector(".table-note"),
 };
 
 function el(tag, className, text) {
@@ -22,6 +45,10 @@ function clock(iso) {
   return `${String(d.getUTCHours()).padStart(2, "0")}:${String(d.getUTCMinutes()).padStart(2, "0")}`;
 }
 
+function day(iso) {
+  return iso ? iso.slice(0, 10) : "undated";
+}
+
 function counts() {
   const map = new Map(CODES.map((code) => [code, 0]));
   for (const item of state.items) {
@@ -30,6 +57,27 @@ function counts() {
     }
   }
   return map;
+}
+
+function visibleRows() {
+  const query = state.query.trim().toLowerCase();
+  let rows = state.items;
+
+  if (state.tier === "verified") rows = rows.filter((item) => item.watcher.cleared);
+  if (state.filter !== "ALL") rows = rows.filter((item) => item.codes.includes(state.filter));
+  if (query) {
+    rows = rows.filter((item) =>
+      [item.title, item.publisher, item.codes.join(" "), (item.matched || []).join(" ")]
+        .join(" ")
+        .toLowerCase()
+        .includes(query),
+    );
+  }
+
+  const time = (item) => (item.published ? Date.parse(item.published) : 0);
+  return [...rows].sort((a, b) =>
+    state.sort === "new" ? time(b) - time(a) : b.watcher.score - a.watcher.score,
+  );
 }
 
 function renderFilters() {
@@ -54,55 +102,65 @@ function renderFilters() {
     }
     els.filters.append(chip);
   }
+}
 
-  els.filters.addEventListener("click", (event) => {
-    const button = event.target.closest("button[data-code]");
-    if (!button || button.disabled) return;
-    state.filter = button.dataset.code;
-    for (const chip of els.filters.querySelectorAll("button")) {
-      const on = chip.dataset.code === state.filter;
-      chip.classList.toggle("active", on);
-      chip.setAttribute("aria-pressed", on ? "true" : "false");
-    }
-    renderRows();
-  });
+function codeCell(item) {
+  const cell = el("td", "c");
+  if (!item.codes.length) {
+    cell.append(el("span", "no-code", "none"));
+    return cell;
+  }
+  const weak = item.matchIn === "summary";
+  for (const code of item.codes) {
+    const chip = el("span", weak ? "code-chip weak" : "code-chip", code);
+    const terms = item.matched && item.matched.length ? `matched: ${item.matched.join(", ")}` : "auto-tagged";
+    chip.title = weak ? `${terms} (summary only, not the headline)` : terms;
+    cell.append(chip);
+  }
+  return cell;
+}
+
+function emptyRow(message) {
+  const tr = el("tr", "filler");
+  const td = el("td", null, message);
+  td.colSpan = 7;
+  tr.append(td);
+  return tr;
 }
 
 function renderRows() {
-  const rows = state.items.filter(
-    (item) => state.filter === "ALL" || item.codes.includes(state.filter),
-  );
-
+  const rows = visibleRows();
   els.body.replaceChildren();
 
   if (!rows.length) {
-    const tr = el("tr", "filler");
-    const td = el("td", null, state.loading ? "Retrieving public feeds." : "Nothing matches this filter.");
-    td.colSpan = 5;
-    tr.append(td);
-    els.body.append(tr);
+    if (state.tier === "verified" && !state.query && state.filter === "ALL") {
+      els.body.append(emptyRow(`Nothing has cleared ${state.watcher.threshold} in this batch. Switch to All to read the pool.`));
+    } else {
+      els.body.append(emptyRow("Nothing matches this filter."));
+    }
     return;
   }
 
   const frag = document.createDocumentFragment();
-  rows.forEach((item, index) => {
-    const tr = el("tr");
-    tr.append(el("td", "n", String(index + 1).padStart(2, "0")));
-    tr.append(el("td", "d", item.published ? item.published.slice(0, 10) : "undated"));
 
-    const codeCell = el("td", "c");
-    if (item.codes.length) {
-      const weak = item.matchIn === "summary";
-      for (const code of item.codes) {
-        const chip = el("span", weak ? "code-chip weak" : "code-chip", code);
-        const terms = item.matched && item.matched.length ? `matched: ${item.matched.join(", ")}` : "auto-tagged";
-        chip.title = weak ? `${terms} (summary only, not the headline)` : terms;
-        codeCell.append(chip);
-      }
-    } else {
-      codeCell.append(el("span", "no-code", "none"));
-    }
-    tr.append(codeCell);
+  rows.forEach((item, index) => {
+    const tr = el("tr", item.watcher.cleared ? "cleared row-in" : "row-in");
+    tr.dataset.url = item.url;
+    tr.style.animationDelay = `${Math.min(index, 14) * 14}ms`;
+    tr.append(el("td", "n", String(index + 1).padStart(2, "0")));
+    tr.append(el("td", "d", day(item.published)));
+
+    const score = el("td", "sc");
+    const inner = el("div", "sc-inner");
+    inner.append(el("span", "score-n", String(item.watcher.score)));
+    const bar = el("span", "bar");
+    const fill = el("i");
+    bar.append(fill);
+    inner.append(bar);
+    score.append(inner);
+    tr.append(score);
+
+    tr.append(codeCell(item));
 
     const titleCell = el("td", "t");
     const link = el("a", null, item.title);
@@ -113,26 +171,231 @@ function renderRows() {
     tr.append(titleCell);
 
     tr.append(el("td", "s", item.publisher));
+
+    const actions = el("td", "a");
+    const why = el("button", "act", "why");
+    why.type = "button";
+    why.dataset.why = "1";
+    const cite = el("button", "act", "cite");
+    cite.type = "button";
+    cite.dataset.cite = "1";
+    actions.append(why, cite);
+    tr.append(actions);
+
     frag.append(tr);
   });
+
   els.body.append(frag);
+
+  requestAnimationFrame(() => {
+    const bars = els.body.querySelectorAll(".bar i");
+    bars.forEach((bar, index) => {
+      bar.style.width = `${rows[index].watcher.score}%`;
+    });
+  });
+}
+
+function citation(item) {
+  const codes = item.codes.length ? ` [${item.codes.join(" ")}]` : "";
+  return `"${item.title}", ${item.publisher}, ${day(item.published)}. ${item.url}${codes} Watcher ${item.watcher.score}/100.`;
+}
+
+function detailRow(item) {
+  const tr = el("tr", "why-row");
+  const td = el("td");
+  td.colSpan = 7;
+
+  const box = el("div", "why");
+  box.append(el("p", "why-head", `The Watcher scored this ${item.watcher.score} of 100.`));
+
+  if (item.watcher.reasons.length) {
+    const list = el("ul");
+    for (const reason of item.watcher.reasons) {
+      const li = el("li");
+      li.append(el("span", null, reason.label));
+      const value = el("b", reason.delta < 0 ? "neg" : null, `${reason.delta > 0 ? "+" : ""}${reason.delta}`);
+      li.append(value);
+      list.append(li);
+    }
+    box.append(list);
+  } else {
+    box.append(el("p", "why-note", "No signal fired."));
+  }
+
+  box.append(
+    el(
+      "p",
+      "why-note",
+      item.watcher.cleared
+        ? "Above the threshold, so it sits in the verified base. A machine score, not a fact check."
+        : "Below the threshold. It stays in the open pool.",
+    ),
+  );
+
+  td.append(box);
+  tr.append(td);
+  return tr;
+}
+
+function showCitation(tr, text) {
+  const next = tr.nextElementSibling;
+  if (next && next.classList.contains("cite-row")) {
+    next.remove();
+    return;
+  }
+  const row = el("tr", "cite-row");
+  const cell = el("td");
+  cell.colSpan = 7;
+  const box = el("div", "why");
+  box.append(el("p", "why-head", "Copy this by hand. The browser refused clipboard access."));
+  const line = el("p", "cite-text", text);
+  box.append(line);
+  cell.append(box);
+  row.append(cell);
+  tr.after(row);
+  const range = document.createRange();
+  range.selectNodeContents(line);
+  const selection = window.getSelection();
+  selection.removeAllRanges();
+  selection.addRange(range);
+}
+
+async function copyCitation(item, button) {
+  const text = citation(item);
+  let copied = false;
+
+  try {
+    await navigator.clipboard.writeText(text);
+    copied = true;
+  } catch {
+    const area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.append(area);
+    area.select();
+    try {
+      copied = document.execCommand("copy");
+    } catch {
+      copied = false;
+    }
+    area.remove();
+  }
+
+  button.textContent = copied ? "copied" : "select";
+  if (!copied) showCitation(button.closest("tr"), text);
+
+  setTimeout(() => {
+    button.textContent = "cite";
+  }, 1600);
+}
+
+function handleTableClick(event) {
+  const button = event.target.closest("button.act");
+  if (!button) return;
+  const tr = button.closest("tr");
+  const item = state.items.find((candidate) => candidate.url === tr.dataset.url);
+  if (!item) return;
+
+  if (button.dataset.cite) {
+    copyCitation(item, button);
+    return;
+  }
+
+  const next = tr.nextElementSibling;
+  if (next && next.classList.contains("why-row")) {
+    next.remove();
+    button.classList.remove("on");
+    return;
+  }
+  button.classList.add("on");
+  tr.after(detailRow(item));
+}
+
+function csvCell(value) {
+  const text = String(value ?? "");
+  return /[",\n]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
+}
+
+function exportCsv() {
+  const rows = visibleRows();
+  if (!rows.length) return;
+  const header = ["date", "score", "codes", "publisher", "title", "url"];
+  const body = rows.map((item) =>
+    [day(item.published), item.watcher.score, item.codes.join(" "), item.publisher, item.title, item.url]
+      .map(csvCell)
+      .join(","),
+  );
+  const blob = new Blob([[header.join(","), ...body].join("\n")], { type: "text/csv;charset=utf-8" });
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = `watchlist-${new Date().toISOString().slice(0, 10)}.csv`;
+  link.click();
+  URL.revokeObjectURL(link.href);
+  els.export.textContent = `CSV ${rows.length}`;
+  setTimeout(() => {
+    els.export.textContent = "Export CSV";
+  }, 1600);
 }
 
 function renderStatus(payload) {
-  const ok = payload.feeds.filter((f) => f.ok).length;
+  const ok = payload.feeds.filter((feed) => feed.ok).length;
   const total = payload.feeds.length;
-  const failed = payload.feeds.filter((f) => !f.ok);
+  const failed = payload.feeds.filter((feed) => !feed.ok);
 
   els.status.replaceChildren(el("span", null, `${total} sources, ${ok} responding`));
   if (failed.length) {
-    const warn = el("span", "warn", `, ${failed.map((f) => f.publisher).join(", ")} unavailable`);
-    warn.title = failed.map((f) => `${f.publisher}: ${f.error}`).join("\n");
+    const warn = el("span", "warn", `, ${failed.map((feed) => feed.publisher).join(", ")} unavailable`);
+    warn.title = failed.map((feed) => `${feed.publisher}: ${feed.error}`).join("\n");
     els.status.append(warn);
   }
   if (payload.snapshot) els.status.append(el("span", null, " / snapshot"));
   else if (payload.cached) els.status.append(el("span", null, " / cached"));
 
   els.stamp.textContent = `updated ${clock(payload.generatedAt)} UTC`;
+}
+
+function animateNumber(node, to) {
+  if (node.dataset.count === String(to)) return;
+  node.dataset.count = String(to);
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce || to === 0) {
+    node.textContent = String(to);
+    return;
+  }
+  const started = performance.now();
+  const from = Number(node.textContent) || 0;
+  const tick = (now) => {
+    const progress = Math.min(1, (now - started) / 700);
+    const eased = 1 - Math.pow(1 - progress, 3);
+    node.textContent = String(Math.round(from + (to - from) * eased));
+    if (progress < 1) requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+
+function renderWatcher() {
+  const watcher = state.watcher;
+  els.wThreshold.textContent = String(watcher.threshold);
+  els.wRead.textContent = String(watcher.read);
+  els.wCleared.textContent = String(watcher.cleared);
+  els.wMedian.textContent = String(watcher.median);
+  els.countVerified.textContent = String(watcher.cleared);
+  els.countAll.textContent = String(state.items.length);
+  animateNumber(els.statRead, watcher.read);
+  animateNumber(els.statVerified, watcher.cleared);
+  els.tableNote.textContent = `Scores come from The Watcher, which reads headlines and publisher summaries. At ${watcher.threshold} the item moves to the verified base. A score is not a fact check.`;
+}
+
+function setTier(tier) {
+  state.tier = tier;
+  for (const button of [els.tierVerified, els.tierAll]) {
+    const on = button.dataset.tier === tier;
+    button.classList.toggle("active", on);
+    button.setAttribute("aria-pressed", on ? "true" : "false");
+  }
+  renderRows();
 }
 
 async function fetchSignals() {
@@ -158,20 +421,35 @@ async function load() {
   try {
     const payload = await fetchSignals();
 
-    state.items = payload.items || [];
+    state.items = (payload.items || []).map((item) => ({
+      ...item,
+      watcher: item.watcher || { score: 0, reasons: [], cleared: false },
+    }));
     state.feeds = payload.feeds || [];
+    state.watcher = payload.watcher || {
+      threshold: 55,
+      read: state.items.length,
+      cleared: state.items.filter((item) => item.watcher.cleared).length,
+      median: 0,
+    };
     state.filter = "ALL";
+    state.query = "";
+    els.search.value = "";
+    if (state.watcher.cleared === 0) state.tier = "all";
+
+    for (const button of [els.tierVerified, els.tierAll]) {
+      const on = button.dataset.tier === state.tier;
+      button.classList.toggle("active", on);
+      button.setAttribute("aria-pressed", on ? "true" : "false");
+    }
 
     renderFilters();
+    renderWatcher();
     renderRows();
     renderStatus(payload);
   } catch (error) {
     els.body.replaceChildren();
-    const tr = el("tr", "filler");
-    const td = el("td", null, `Signals unavailable. ${String(error.message || error)}`);
-    td.colSpan = 5;
-    tr.append(td);
-    els.body.append(tr);
+    els.body.append(emptyRow(`Signals unavailable. ${String(error.message || error)}`));
     els.status.textContent = "Source retrieval failed.";
     els.stamp.textContent = "not updated";
   } finally {
@@ -209,6 +487,48 @@ function initTabs() {
   });
 }
 
+function initTools() {
+  els.filters.addEventListener("click", (event) => {
+    const button = event.target.closest("button[data-code]");
+    if (!button || button.disabled) return;
+    state.filter = button.dataset.code;
+    for (const chip of els.filters.querySelectorAll("button")) {
+      const on = chip.dataset.code === state.filter;
+      chip.classList.toggle("active", on);
+      chip.setAttribute("aria-pressed", on ? "true" : "false");
+    }
+    renderRows();
+  });
+
+  els.tierVerified.addEventListener("click", () => setTier("verified"));
+  els.tierAll.addEventListener("click", () => setTier("all"));
+  els.body.addEventListener("click", handleTableClick);
+  els.export.addEventListener("click", exportCsv);
+
+  els.search.addEventListener("input", () => {
+    state.query = els.search.value;
+    renderRows();
+  });
+
+  els.sort.addEventListener("change", () => {
+    state.sort = els.sort.value;
+    renderRows();
+  });
+
+  document.addEventListener("keydown", (event) => {
+    const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(event.target.tagName);
+    if (event.key === "/" && !typing) {
+      event.preventDefault();
+      els.search.focus();
+    } else if (event.key === "Escape" && event.target === els.search) {
+      els.search.value = "";
+      state.query = "";
+      renderRows();
+      els.search.blur();
+    }
+  });
+}
+
 function initMotion() {
   const targets = [...document.querySelectorAll("[data-reveal], [data-stagger]")];
   if (!targets.length) return;
@@ -238,39 +558,8 @@ function initMotion() {
   for (const target of targets) observer.observe(target);
 }
 
-function initCounters() {
-  const nodes = [...document.querySelectorAll("[data-count]")];
-  if (!nodes.length) return;
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-  const run = (node) => {
-    const to = Number(node.dataset.count);
-    if (!to) return;
-    const started = performance.now();
-    const tick = (now) => {
-      const progress = Math.min(1, (now - started) / 850);
-      node.textContent = String(Math.round(to * (1 - Math.pow(1 - progress, 3))));
-      if (progress < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  };
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        run(entry.target);
-        observer.unobserve(entry.target);
-      }
-    },
-    { threshold: 0.5 },
-  );
-
-  for (const node of nodes) observer.observe(node);
-}
-
 initTabs();
+initTools();
 initMotion();
-initCounters();
 els.refresh.addEventListener("click", load);
 load();

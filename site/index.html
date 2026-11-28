@@ -28,20 +28,22 @@
     <a href="#prohibitions">Prohibitions</a>
     <a href="#method">Method</a>
     <a href="#position">Position</a>
-    <a href="#follow-ups">Follow-ups</a>
   </nav>
 </header>
 
 <main id="top">
 
   <section class="masthead">
-    <h1 data-reveal>Some technology<br>should not be built.</h1>
+    <h1 class="hero" aria-label="Some technology should not be built.">
+      <span class="hl"><span>Some technology</span></span>
+      <span class="hl"><span>should not be built.</span></span>
+    </h1>
     <p class="sub" data-reveal>A public record of the practices that should be prohibited, and where they are in use.</p>
     <div class="statline" data-stagger aria-label="Registry at a glance">
-      <span><b data-count="11">11</b> prohibitions</span>
-      <span><b data-count="1">1</b> entry</span>
-      <span><b data-count="0">0</b> verified</span>
-      <span><b data-count="10">10</b> sources</span>
+      <span><b>11</b> prohibitions</span>
+      <span><b id="statRead" data-count="0">0</b> read</span>
+      <span><b id="statVerified" data-count="0">0</b> verified</span>
+      <span><b>10</b> sources</span>
     </div>
   </section>
 
@@ -49,8 +51,33 @@
     <div class="section-head" data-reveal>
       <p class="label">01 / Watchlist</p>
       <div>
-        <h2>Signals, unreviewed.</h2>
-        <p class="lede">Collected from ten public sources every ten minutes and tagged against the prohibitions by keyword. Nothing here has been read by a person, and most rows are not violations.</p>
+        <h2>Read, scored, sorted.</h2>
+        <p class="lede">The Watcher scores every headline from 0 to 100. At 55 the item moves to the verified base. Below it, the item waits in the open pool.</p>
+      </div>
+    </div>
+
+    <dl class="watcher" data-stagger aria-label="The Watcher, at a glance">
+      <div><dt>Threshold</dt><dd id="wThreshold">55</dd></div>
+      <div><dt>Items read</dt><dd id="wRead">0</dd></div>
+      <div><dt>Verified</dt><dd id="wCleared">0</dd></div>
+      <div><dt>Median score</dt><dd id="wMedian">0</dd></div>
+    </dl>
+
+    <div class="toolbar">
+      <div class="tiers" role="group" aria-label="Base">
+        <button class="tier active" id="tierVerified" data-tier="verified" type="button" aria-pressed="true">Verified <span id="countVerified">0</span></button>
+        <button class="tier" id="tierAll" data-tier="all" type="button" aria-pressed="false">All <span id="countAll">0</span></button>
+      </div>
+      <div class="tools">
+        <label class="search">
+          <span class="visually-hidden">Search the watchlist</span>
+          <input id="search" type="search" placeholder="Search" autocomplete="off" spellcheck="false">
+        </label>
+        <select id="sort" class="sort" aria-label="Order">
+          <option value="score">Highest score</option>
+          <option value="new">Newest</option>
+        </select>
+        <button class="ghost" id="export" type="button">Export CSV</button>
       </div>
     </div>
 
@@ -69,17 +96,19 @@
         <tr>
           <th scope="col" class="n">No.</th>
           <th scope="col" class="d">Date</th>
+          <th scope="col" class="sc">Score</th>
           <th scope="col" class="c">Code</th>
           <th scope="col">Item</th>
           <th scope="col" class="s">Source</th>
+          <th scope="col" class="a"><span class="visually-hidden">Actions</span></th>
         </tr>
       </thead>
       <tbody id="feedBody">
-        <tr class="filler"><td colspan="5">Retrieving public feeds.</td></tr>
+        <tr class="filler"><td colspan="7">Retrieving public feeds.</td></tr>
       </tbody>
     </table>
 
-    <p class="table-note">Headlines are quoted for identification and linked to the publisher. Tagging is a keyword heuristic, not a reading.</p>
+    <p class="table-note">Scores come from The Watcher, which reads headlines and publisher summaries. A score above the threshold means the claim arrives with documents, named institutions, figures, or independent repetition. It does not mean the claim is true.</p>
   </section>
 
   <section id="prohibitions" class="section">
@@ -110,21 +139,21 @@
     <div class="section-head" data-reveal>
       <p class="label">03 / Method</p>
       <div>
-        <h2>What an entry has to survive.</h2>
-        <p class="lede">An entry names an entity, a practice, and the documents that show the test was met. It is not a news story and it is not an opinion.</p>
+        <h2>What The Watcher reads.</h2>
+        <p class="lede">A score, not a verdict. It is a machine reading of how a claim is reported, and it is published part by part so you can disagree with it.</p>
       </div>
     </div>
 
     <div class="method" data-reveal>
       <div class="method-text">
-        <p>Primary documents come first: judgments, contracts, procurement and export records, regulatory decisions. Reproducible technical work comes second. Reporting comes third, and can open a case but cannot close one.</p>
-        <p>Every citation is opened by a second person, who confirms it supports the sentence it is attached to. The entity named gets fourteen days to respond, and the response is published beside the entry.</p>
-        <p>Two signatures are required before anything is marked verified. Nothing on this site has reached that point.</p>
+        <p>Each item is scored on six things: who published it, whether the text points to a document or a court, whether another publisher ran the same story, whether a practice code matched, whether the headline carries figures, and how recent it is. Hedging and promotion are scored down.</p>
+        <p>At 55 the item moves to the verified base. The word describes the threshold, not a fact. No person has read the article behind it, and nothing on this page has been checked against the underlying claim.</p>
+        <p>The score is kept with its parts. Open any row and you can see which signals produced the number, including the ones that pushed it down.</p>
       </div>
       <dl class="grades">
-        <div><dt>A</dt><dd>Primary document. A court record, contract, licence, or the system's own documentation.</dd></div>
-        <div><dt>B</dt><dd>Reproducible technical analysis. Method published, artefacts retained, author named.</dd></div>
-        <div><dt>C</dt><dd>Credible reporting. Named authors, documented method. Opens a case, never closes one.</dd></div>
+        <div><dt>A</dt><dd>Court records, regulatory decisions, contracts, filings. The strongest thing a headline can point at.</dd></div>
+        <div><dt>B</dt><dd>Forensic work, datasets, measurement, published method.</dd></div>
+        <div><dt>C</dt><dd>Reporting from an established outlet. Counts, and less than a document.</dd></div>
       </dl>
     </div>
   </section>
@@ -189,83 +218,6 @@
     </div>
   </section>
 
-  <section id="follow-ups" class="section">
-    <div class="section-head" data-reveal>
-      <p class="label">05 / Follow-ups</p>
-      <div>
-        <h2>What is still missing.</h2>
-        <p class="lede">Kept on the page so the gaps are part of the record. No dates, because a date would be a promise.</p>
-      </div>
-    </div>
-
-    <ol class="follow-ups" data-stagger>
-      <li>
-        <span class="fu-n">01</span>
-        <div>
-          <h3>A second reviewer</h3>
-          <p>The first entry stays at alleged until someone other than its author opens all fourteen citations and signs them.</p>
-        </div>
-        <span class="fu-state">waiting</span>
-      </li>
-      <li>
-        <span class="fu-n">02</span>
-        <div>
-          <h3>Archived copies</h3>
-          <p>A live link is not evidence. Every citation needs a dated archive, because two of them already refuse anything but a browser.</p>
-        </div>
-        <span class="fu-state">open</span>
-      </li>
-      <li>
-        <span class="fu-n">03</span>
-        <div>
-          <h3>A legal read</h3>
-          <p>One lawyer, once, before the first entry is marked verified. Publishing the second one without it would be careless.</p>
-        </div>
-        <span class="fu-state">open</span>
-      </li>
-      <li>
-        <span class="fu-n">04</span>
-        <div>
-          <h3>A corrections address</h3>
-          <p>A mailbox and a public correction log, so that being wrong is visible and can be fixed in the same place it was published.</p>
-        </div>
-        <span class="fu-state">open</span>
-      </li>
-      <li>
-        <span class="fu-n">05</span>
-        <div>
-          <h3>Publishing the site</h3>
-          <p>It runs on a laptop and deploys nowhere. Hosting comes after the review, not before it.</p>
-        </div>
-        <span class="fu-state">open</span>
-      </li>
-      <li>
-        <span class="fu-n">06</span>
-        <div>
-          <h3>An endpoint for entries</h3>
-          <p>The schema exists. A JSON endpoint for entries, separate from the signal feed, does not yet.</p>
-        </div>
-        <span class="fu-state">planned</span>
-      </li>
-      <li>
-        <span class="fu-n">07</span>
-        <div>
-          <h3>Sources outside English</h3>
-          <p>Spanish and Portuguese first, then Arabic and French. The practices are not English-language practices.</p>
-        </div>
-        <span class="fu-state">planned</span>
-      </li>
-      <li>
-        <span class="fu-n">08</span>
-        <div>
-          <h3>A mirror of the record</h3>
-          <p>One maintainer is a single point of failure. The record should survive its author losing interest.</p>
-        </div>
-        <span class="fu-state">planned</span>
-      </li>
-    </ol>
-  </section>
-
 </main>
 
 <footer class="footer">
@@ -276,7 +228,6 @@
       <a href="#prohibitions">Prohibitions</a>
       <a href="#method">Method</a>
       <a href="#position">Position</a>
-      <a href="#follow-ups">Follow-ups</a>
     </nav>
     <span class="footer-note">Text CC BY 4.0, code MIT</span>
   </div>

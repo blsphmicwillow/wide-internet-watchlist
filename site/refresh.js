@@ -21,7 +21,10 @@ if (ok < Math.ceil(payload.feeds.length / 2)) {
   process.exit(1);
 }
 
-const hash = createHash("sha256").update(JSON.stringify(payload.items)).digest("hex").slice(0, 16);
+const hash = createHash("sha256")
+  .update(JSON.stringify({ items: payload.items, watcher: payload.watcher }))
+  .digest("hex")
+  .slice(0, 16);
 
 let previous = null;
 try {
@@ -39,6 +42,7 @@ const snapshot = {
   generatedAt: payload.generatedAt,
   snapshot: true,
   hash,
+  watcher: payload.watcher,
   items: payload.items,
   feeds: payload.feeds,
 };

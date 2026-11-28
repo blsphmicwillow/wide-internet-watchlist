@@ -1,3 +1,5 @@
+import { scoreItems } from "./watcher.js";
+
 export const FEEDS = [
   { id: "citizenlab", publisher: "Citizen Lab", url: "https://citizenlab.ca/feed/", kind: "research" },
   { id: "eff", publisher: "EFF", url: "https://www.eff.org/rss/updates.xml", kind: "advocacy" },
@@ -244,25 +246,42 @@ export async function buildSignalFeed() {
     if (seen.has(item.url)) continue;
     seen.add(item.url);
     const tag = classify(item);
-    const { summary, ...pub } = item;
-    unique.push({ ...pub, codes: tag.codes, matched: tag.matched, matchIn: tag.matchIn });
+    // The summary stays on the object so The Watcher can read it. It is
+    // removed again below, because it is never republished.
+    unique.push({ ...item, codes: tag.codes, matched: tag.matched, matchIn: tag.matchIn });
   }
 
-  // Flagged items first, then newest first within each group. A feed of
-  // 60 chronologically sorted headlines buries the few that matter.
+  const { items: scored, stats } = scoreItems(unique);
+  const publishable = scored.map(({ summary, ...rest }) => rest);
+
+  // Cleared items first, then flagged items, then newest. A feed of 60
+  // chronologically sorted headlines buries the few that matter.
   const time = (item) => (item.published ? Date.parse(item.published) : 0);
-  unique.sort((a, b) => {
+  publishable.sort((a, b) => {
+    const ac = a.watcher.cleared ? 1 : 0;
+    const bc = b.watcher.cleared ? 1 : 0;
+    if (ac !== bc) return bc - ac;
     const af = a.codes.length ? 1 : 0;
     const bf = b.codes.length ? 1 : 0;
     if (af !== bf) return bf - af;
     return time(b) - time(a);
   });
 
+  const shownItems = publishable.slice(0, MAX_ITEMS);
+  const shownScores = shownItems.map((item) => item.watcher.score).sort((a, b) => a - b);
+  const shown = {
+    threshold: stats.threshold,
+    read: shownItems.length,
+    cleared: shownItems.filter((item) => item.watcher.cleared).length,
+    median: shownScores.length ? shownScores[Math.floor(shownScores.length / 2)] : 0,
+  };
+
   const payload = {
     generatedAt: new Date().toISOString(),
     ttlSeconds: CACHE_TTL_MS / 1000,
-    note: "Headlines aggregated from public feeds and auto-tagged by keyword. Not reviewed, not verified, and not registry entries. A tag is a pointer, not a finding.",
-    items: unique.slice(0, MAX_ITEMS),
+    note: "Headlines from public feeds, tagged by keyword and scored by The Watcher. A score is a reading of how the claim is reported, not a finding that it is true.",
+    watcher: shown,
+    items: shownItems,
     feeds: status,
     cached: false,
   };

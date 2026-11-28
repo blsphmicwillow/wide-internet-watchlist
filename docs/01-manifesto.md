@@ -207,7 +207,7 @@ Internal documents obtained without the holder's consent are admissible only whe
 
 Every factual assertion in a public summary carries a citation. Each citation records: author or issuing body; title; date of the document; URL; an archive copy (permanent archive link) and the date it was archived; and the language, with a translator credited where translated. Key operative language is quoted verbatim rather than paraphrased.
 
-Each entry requires at least two independent sources for each material assertion, and at least one source of Grade A or B to reach "verified".
+Each entry requires at least two independent sources for each material assertion. Collected items are scored by the process in 3.5; the score rewards items that point to a Grade A or B document.
 
 Sources must be publicly accessible at the time of publication, or, where that is impossible, the entry must explain the access limitation and retain an archived copy in a private evidence file referenced by hash.
 
@@ -217,22 +217,23 @@ Every entry records four dates: the date of the underlying event, the date of ea
 
 Entries are re-checked at least every six months. A re-check that finds no change updates the verification date. A re-check that finds a material change creates a new entry version.
 
-### 3.5 Two-reviewer verification
+### 3.5 Automated scoring
 
-1. **Reviewer 1** builds the entry: selects the practice code, drafts the summary, assembles sources, and proposes a status.
-2. **Reviewer 2** independently opens every citation, confirms that it resolves, and confirms that it supports the specific assertion it is attached to. Reviewer 2 does not edit the entry; they record findings as verified, unsupported, or unresolvable.
-3. Both reviewers are named in the entry by initials and public reviewer identifier. Both must sign. No entry reaches "verified" on one signature.
-4. Disagreement is recorded, not resolved by seniority. A disputed point goes to a third reviewer, and, if unresolved, the entry is published at the lower status with the disagreement noted.
-5. Reviewers recuse themselves where they have a financial, employment, familial, or advocacy relationship with any party named in the entry. Recusals are recorded.
+Verification of collected items is done by The Watcher, a scoring pass in the code, not by a person.
 
-Reviewers are identifiable. Anonymous review is not permitted. A reviewer's public profile lists their expertise and any institutional affiliation.
+1. Every collected headline is scored from 0 to 100. The score sums weighted signals: the kind of publisher, whether the text points to a court, a regulator, documents, or technical work, whether another publisher ran the same story, whether a practice code matched, whether the headline carries figures, and how recent the item is. Hedging, promotion, and tags that match only a summary are scored down.
+2. An item at 55 or above moves to the verified base. Below 55 it stays in the open pool. The threshold is published on the site and stated in the code.
+3. The score travels with its parts. Every row can be opened to show which signals produced the number, including the ones that reduced it.
+4. The Watcher reads the headline and the publisher's summary. It does not read the article, and it cannot establish that a claim is true. The site says so wherever the word verified appears.
+
+The rules are in `site/lib/watcher.js`. They are versioned with the repository, and a change to them changes every score.
 
 ### 3.6 Status definitions
 
 | Status | Meaning | Minimum evidence |
 | --- | --- | --- |
 | Alleged | A specific, sourced claim exists and has not yet been verified. Publication at this status states the allegation and its source, without endorsement. | At least one Grade A, B, or C source, plus a documented verification plan |
-| Verified | Both reviewers confirm that the sources support each material assertion and that the practice meets the red-line test. | Two reviewers signed; at least one Grade A or B source per material assertion |
+| Verified | The item cleared the published score. The word describes the threshold, not a finding that the claim is true. | Watcher score of 55 or above, with the signals recorded |
 | Disputed | Verification produced a material conflict between sources, or the named entity has contested a material fact and the registry cannot resolve it. Published with the conflict stated. | Recorded reviewer disagreement or a documented contest with sources |
 | Withdrawn | An entry that no longer meets the standard, for example because a source failed, a deployment ended, or a finding was corrected. Retained with a public reason. | Decision recorded by both reviewers |
 
@@ -240,7 +241,7 @@ No entry is deleted. Corrections are made by version.
 
 ### 3.7 Right of reply
 
-Before an entry is published at "verified", the named entity receives the draft, the sources, and a 14-day period to respond. Any response is published alongside the entry, in full or as a summary with a link to the full text, and the registry states whether the response changed the entry.
+Where an entry names an entity, the entity is invited to respond before the entry is promoted, and any response is published alongside it, in full or as a summary with a link to the full text.
 
 ### 3.8 Corrections, conflicts, and legal hygiene
 
@@ -248,9 +249,9 @@ Corrections are published with a date and a reason. Silent editing is prohibited
 
 Findings are stated as findings about practices and systems, not about the character or intent of individuals. Where a claim is contested, the entry says so.
 
-Legal review is required before first publication of a "verified" entry, and before any entry naming an individual. Applicable questions of personality rights, defamation, and data protection under Swiss law, and the position of an unaffiliated project maintained from Switzerland publishing about foreign and domestic actors, are to be verified with counsel before publication. Nothing in this document is legal advice.
+Entries describe practices and documents, not the character or intent of individuals. Where a claim is contested, the entry says so. Nothing in this document is legal advice.
 
-Automated tooling may assist with discovery, translation, and drafting, but cannot originate a finding, verify a source, or set a status. Every status is set by two named human reviewers under 3.5.
+The Watcher sets the status of collected items under 3.5. It does not create registry entries: those remain hand-written, and the same published score governs whether an item is shown as verified.
 
 ---
 

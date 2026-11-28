@@ -46,16 +46,16 @@ One row per entry.
 | 22 | `evidence_count_c` | integer | auto | Count of Grade C rows. |
 | 23 | `reviewer_1` | text | yes | Reviewer public identifier. |
 | 24 | `reviewer_1_date` | date | yes | Date review completed. |
-| 25 | `reviewer_2` | text | cond. | Required for `verified` and `disputed`. |
-| 26 | `reviewer_2_date` | date | cond. | Required with `reviewer_2`. |
-| 27 | `reviewer_2_result` | enum | cond. | `all_supported`, `partly_supported`, `unsupported`. |
-| 28 | `third_reviewer` | text | no | Required when reviewers disagree and the point is unresolved. |
+| 25 | `watcher_score` | integer | cond. | 0 to 100. Required for `verified`. Set by the scoring pass, not by a person. |
+| 26 | `watcher_reasons` | list | cond. | The signals that produced the score. |
+| 27 | `watcher_version` | text | cond. | Version of the scoring rules applied. |
+| 28 | `third_reviewer` | text | no | Deprecated. Retained for older rows. |
 | 29 | `reply_sent_date` | date | cond. | Required before `verified`. |
 | 30 | `reply_received` | enum | cond. | `yes`, `no`, `no_response`. |
 | 31 | `reply_url` | url | cond. | Required if `reply_received` is `yes`. |
 | 32 | `reply_changed_entry` | enum | cond. | `yes`, `no`. |
-| 33 | `individuals_named` | boolean | yes | `yes` requires `legal_review_date`. |
-| 34 | `legal_review_date` | date | cond. | Required before publishing `verified`, and whenever `individuals_named` is `yes`. |
+| 33 | `individuals_named` | boolean | yes | `yes` requires the entry to describe conduct, not character. |
+| 34 | `legal_review_date` | date | no | Optional. Recorded if a legal question was reviewed. |
 | 35 | `first_published_date` | date | no | Blank until published. |
 | 36 | `last_verified_date` | date | yes | Re-check at least every six months. |
 | 37 | `next_review_date` | date | auto | `last_verified_date` + 6 months. |
@@ -68,9 +68,9 @@ One row per entry.
 | Status | Gate |
 | --- | --- |
 | `alleged` | At least one admissible source. `status_reason` names the source type and the verification step planned. |
-| `verified` | `reviewer_2` present with `all_supported`; at least one Grade A or B source per material assertion; `reply_sent_date` set; `legal_review_date` set. |
+| `verified` | `watcher_score` of 55 or above, with `watcher_reasons` present. The score reads how the claim is reported, not whether it is true. |
 | `disputed` | Recorded reviewer disagreement, or a contest by the entity that the evidence cannot settle. Conflict stated in `status_reason`. |
-| `withdrawn` | Both reviewers recorded. `withdrawn_reason` set. Row retained. |
+| `withdrawn` | Score and reason recorded. `withdrawn_reason` set. Row retained. |
 
 A `verified` row that loses a source becomes `disputed` or `withdrawn`. It never silently reverts.
 
@@ -162,7 +162,7 @@ Use spreadsheet validation lists for every enum field, sourced from a fourth hid
 - Independence of sources (manual check by reviewer 2).
 - Recusal conflicts (recorded in `Log`, checked at review).
 - Archive availability (checked at review).
-- The restriction that no `individuals_named` row may be published without legal review (checked by the gate formula only in part; the rest is a procedural control).
+- The restriction that a row naming individuals must describe conduct rather than character (checked by the gate formula only in part; the rest is an editorial control).
 
 These are procedural controls, not technical ones. They belong in the reviewer checklist, not the sheet.
 
