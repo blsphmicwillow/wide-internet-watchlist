@@ -31,6 +31,23 @@ See `docs/01-manifesto.md`, section 1.2, for the full scope statement.
 - `docs/03-case-dossier-tpr-2026-0001.md` - Proof-of-concept entry on NSO Group and Pegasus, with graded citations and the review gate.
 - `docs/04-funder-brief.md` - One-page brief for funders and partners, with a minimal budget.
 
+## Website
+
+`site/` holds the public site and the signal service.
+
+- `index.html`, `styles.css`, `app.js`: the static front end.
+- `lib/signals.js`: feed list, RSS parser, keyword tagger, cache.
+- `dev-server.js`: local preview, no dependencies, on `127.0.0.1:8788`.
+- `worker.js`: Cloudflare Worker entry point serving assets and `/api/signals`.
+
+Run it locally:
+
+```
+bun site/dev-server.js
+```
+
+The signals feed aggregates ten public RSS feeds, tags headlines against P01 to P11 by keyword, and marks every item unreviewed. It is not part of the registry and makes no findings.
+
 ## Status
 
 Phase 1, internal draft. Nothing in this repository is published, citable, or open for signature yet. The case dossier is a schema demonstration, not a finding.
