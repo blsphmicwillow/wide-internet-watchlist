@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T15:34:09.006Z",
+  "generatedAt": "2026-11-29T03:06:53.298Z",
   "snapshot": true,
-  "hash": "6412e6a95ed2d68b",
+  "hash": "33f0e7f5f0a2d01c",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -796,15 +796,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 22,
         "reasons": [
           {
             "label": "Established newsroom",
             "delta": 15
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -827,15 +827,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 22,
         "reasons": [
           {
             "label": "Established newsroom",
             "delta": 15
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
