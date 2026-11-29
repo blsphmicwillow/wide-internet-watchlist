@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T03:06:53.298Z",
+  "generatedAt": "2026-11-29T12:13:14.052Z",
   "snapshot": true,
-  "hash": "33f0e7f5f0a2d01c",
+  "hash": "89e95032798519f1",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -761,7 +761,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 36,
+        "score": 33,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -772,8 +772,8 @@
             "delta": 8
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
