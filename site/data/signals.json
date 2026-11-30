@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T20:43:40.733Z",
+  "generatedAt": "2026-11-30T14:00:36.693Z",
   "snapshot": true,
-  "hash": "4342ed561d7acee1",
+  "hash": "763a2538c815a999",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -685,6 +685,68 @@
       }
     },
     {
+      "title": "Japan’s JERA power company says it was hacked",
+      "url": "https://therecord.media/japan-jera-cyberattack-energy",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-11-30T13:30:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Czechia suspends government portals, digital ID service after cyberattack",
+      "url": "https://therecord.media/czechia-cyberattack-europe-hackers",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-11-30T13:15:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "Japan’s education ministry discloses breach of government procurement system",
       "url": "https://therecord.media/japan-education-ministry-cyberattack",
       "publisher": "The Record",
@@ -817,37 +879,6 @@
       }
     },
     {
-      "title": "British government takes services offline following ‘cyber incident’",
-      "url": "https://therecord.media/uk-department-work-pensions-cyber-incident",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-11-27T00:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 22,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "Supporting a progressive digital reform agenda for Bangladesh",
       "url": "https://www.accessnow.org/press-release/supporting-a-progressive-digital-reform-agenda-for-bangladesh/",
       "publisher": "Access Now",
@@ -863,41 +894,6 @@
           {
             "label": "Advocacy organisation",
             "delta": 18
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "UK’s long-awaited National Cyber Action Plan delayed until December",
-      "url": "https://therecord.media/britain-delays-national-cyber-action-plan-again",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-11-26T00:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 32,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Documents or records",
-            "delta": 10
           },
           {
             "label": "Published this week",
