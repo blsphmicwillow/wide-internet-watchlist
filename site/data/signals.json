@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T04:48:32.990Z",
+  "generatedAt": "2026-12-02T00:02:36.710Z",
   "snapshot": true,
-  "hash": "016ce449fb6076fe",
+  "hash": "2d70a476ff14638a",
   "watcher": {
     "threshold": 50,
     "read": 60,
-    "cleared": 8,
+    "cleared": 7,
     "median": 32
   },
   "publishers": [
@@ -25,7 +25,7 @@
       "publisher": "The Record",
       "kind": "news",
       "items": 5,
-      "cleared": 1
+      "cleared": 0
     },
     {
       "publisher": "Access Now",
@@ -86,7 +86,7 @@
       ],
       "matchIn": "title",
       "watcher": {
-        "score": 62,
+        "score": 59,
         "reasons": [
           {
             "label": "Research organisation",
@@ -101,8 +101,8 @@
             "delta": 10
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -194,41 +194,6 @@
           {
             "label": "Quantified claim",
             "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": true
-      }
-    },
-    {
-      "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
-      "url": "https://therecord.media/russia-post-cyberattack-sentencing",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-11-30T15:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 50,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 25
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
           }
         ],
         "corroborating": 0,
@@ -382,46 +347,6 @@
         "limited": false,
         "gate": true,
         "cleared": true
-      }
-    },
-    {
-      "title": "Download our Teacher's Guide to Facial Recognition in Schools: UK Edition",
-      "url": "https://privacyinternational.org/report/5904/download-our-teachers-guide-facial-recognition-schools-uk-edition",
-      "publisher": "Privacy International",
-      "feedId": "privacyinternational",
-      "feedKind": "research",
-      "published": "2026-11-30T15:59:03.000Z",
-      "codes": [
-        "P01"
-      ],
-      "matched": [
-        "facial recognition",
-        "facial"
-      ],
-      "matchIn": "title",
-      "watcher": {
-        "score": 45,
-        "reasons": [
-          {
-            "label": "Research organisation",
-            "delta": 25
-          },
-          {
-            "label": "Practice matched",
-            "delta": 10
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
       }
     },
     {
@@ -654,30 +579,29 @@
       }
     },
     {
-      "title": "Deliberately forgotten: internet shutdowns with no end",
-      "url": "https://www.accessnow.org/indefinite-internet-shutdowns/?pk_campaign=feed&pk_kwd=indefinite-internet-shutdowns",
-      "publisher": "Access Now",
-      "feedId": "accessnow",
+      "title": "A New Tactic for Copyright Trolls Emerges",
+      "url": "https://www.eff.org/deeplinks/2026/12/new-tactic-copyright-trolls-emerges",
+      "publisher": "EFF",
+      "feedId": "eff",
       "feedKind": "advocacy",
-      "published": "2026-10-20T09:41:13.000Z",
-      "codes": [
-        "P10"
-      ],
-      "matched": [
-        "internet shutdown",
-        "shutdown"
-      ],
+      "published": "2026-12-01T20:39:48.000Z",
+      "codes": [],
+      "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 28,
+        "score": 24,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Practice matched",
+            "label": "Published in the last two days",
             "delta": 10
+          },
+          {
+            "label": "Hedged language",
+            "delta": -4
           }
         ],
         "corroborating": 0,
@@ -690,47 +614,12 @@
       }
     },
     {
-      "title": "Beware of spyware: Access Now urges pension funds to scrutinize investments for spyware exposure",
-      "url": "https://www.accessnow.org/press-release/beware-of-spyware-pension-funds/",
-      "publisher": "Access Now",
-      "feedId": "accessnow",
-      "feedKind": "advocacy",
-      "published": "2026-10-13T12:15:48.000Z",
-      "codes": [
-        "P04"
-      ],
-      "matched": [
-        "spyware"
-      ],
-      "matchIn": "title",
-      "watcher": {
-        "score": 28,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Practice matched",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Google to stop blocking search history for users who opt not to share it for AI training",
-      "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+      "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
+      "url": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
       "publisher": "The Record",
       "feedId": "therecord",
       "feedKind": "news",
-      "published": "2026-11-30T21:30:00.000Z",
+      "published": "2026-12-01T19:30:00.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
@@ -756,12 +645,82 @@
       }
     },
     {
-      "title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
-      "url": "https://therecord.media/ghana-cyberattack-financial-system",
+      "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
+      "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
       "publisher": "The Record",
       "feedId": "therecord",
       "feedKind": "news",
-      "published": "2026-11-30T21:15:00.000Z",
+      "published": "2026-12-01T19:25:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 45,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Regulatory finding",
+            "delta": 20
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+      "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-01T18:39:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 38,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Court or legal record",
+            "delta": 13
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Tech startup founders get FBI warning about emerging crypto theft scam",
+      "url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-01T18:09:00.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
@@ -771,6 +730,270 @@
           {
             "label": "Established newsroom",
             "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+      "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-01T16:59:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Privacy's Defenders Podcast: Privacy's Relay Race",
+      "url": "https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-01T16:00:36.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 11,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Documents or records",
+            "delta": 10
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          },
+          {
+            "label": "Promotional framing",
+            "delta": -15
+          },
+          {
+            "label": "Documents appear only in its own promotion",
+            "delta": -12
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": true,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Mathematics, cryptography and AI",
+      "url": "https://privacyinternational.org/news-analysis/5907/mathematics-cryptography-and-ai",
+      "publisher": "Privacy International",
+      "feedId": "privacyinternational",
+      "feedKind": "research",
+      "published": "2026-12-01T14:46:18.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 35,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "GDPRhub Academy: noyb launches GDPR learning platform",
+      "url": "https://noyb.eu/en/gdprhub-academy-noyb-launches-gdpr-learning-platform",
+      "publisher": "noyb",
+      "feedId": "noyb",
+      "feedKind": "litigation",
+      "published": "2026-12-01T10:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 32,
+        "reasons": [
+          {
+            "label": "Litigation outlet",
+            "delta": 22
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Protopterus: New Windows malware targets Azerbaijani civil society – technical report",
+      "url": "https://www.accessnow.org/publication/azerbaijan-malware-tech-report/",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2026-12-01T09:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 48,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Documents or records",
+            "delta": 20
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Through the Windows darkly: new malware targets families and colleagues of Azerbaijani political prisoners",
+      "url": "https://www.accessnow.org/azerbaijan-malware/?pk_campaign=feed&pk_kwd=azerbaijan-malware",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2026-12-01T09:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 28,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Protopterus: new Windows malware targets families and colleagues of Azerbaijani political prisoners",
+      "url": "https://www.accessnow.org/press-release/protopterus-new-windows-malware-targets-azerbaijan/",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2026-12-01T08:59:29.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 28,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "🔌 Get Amped⚡ Your Donation Gets a Free Match!",
+      "url": "https://www.eff.org/deeplinks/2026/11/get-amped-your-donation-gets-free-match",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-01T08:07:05.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 28,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
           },
           {
             "label": "Published in the last two days",
@@ -837,72 +1060,6 @@
           {
             "label": "Regulatory finding",
             "delta": 10
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
-      "url": "https://therecord.media/cyberattack-college-board-ai",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-11-30T16:45:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
-      "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-11-30T15:55:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 33,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
           },
           {
             "label": "Published in the last two days",
@@ -1127,15 +1284,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 22,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -1158,15 +1315,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 22,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -1322,111 +1479,6 @@
           {
             "label": "Advocacy organisation",
             "delta": 18
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Surveillance Isn't Safety: A Comic About Organizing Against Flock and Other Foes",
-      "url": "https://www.eff.org/deeplinks/2026/11/surveillance-isnt-safety-comic-about-organizing-against-surveillance",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-11-18T15:10:53.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 32,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Documents or records",
-            "delta": 10
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Voters Reject ALPRs and Surveillance Tech at the Ballot Box",
-      "url": "https://www.eff.org/deeplinks/2026/11/voters-reject-alprs-and-surveillance-tech-ballot-box",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-11-18T15:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 32,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Documents or records",
-            "delta": 10
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "The Justice Department Wants To Give Patent Trolls More Power",
-      "url": "https://www.eff.org/deeplinks/2026/11/justice-department-wants-give-patent-trolls-more-power",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-11-17T21:08:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 35,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 13
           },
           {
             "label": "Published this month",
@@ -1873,37 +1925,6 @@
       }
     },
     {
-      "title": "Access Now at CIPESA’s 2026 FIFAfrica",
-      "url": "https://www.accessnow.org/event/2026-fifafrica/",
-      "publisher": "Access Now",
-      "feedId": "accessnow",
-      "feedKind": "advocacy",
-      "published": "2026-10-01T13:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 26,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "AI: EU Member States plan “digital expropriation” of Europeans in the interest of AI companies",
       "url": "https://noyb.eu/en/ai-eu-member-states-plan-digital-expropriation-europeans-interest-ai-companies",
       "publisher": "noyb",
@@ -2016,37 +2037,6 @@
           {
             "label": "Court or legal record",
             "delta": 25
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": false
-      }
-    },
-    {
-      "title": "‘Shadow database’ scandal: noyb sends SCHUFA cease-and-desist letter; interest list for class action opened",
-      "url": "https://noyb.eu/en/shadow-database-scandal-noyb-sends-schufa-cease-and-desist-letter-interest-list-class-action",
-      "publisher": "noyb",
-      "feedId": "noyb",
-      "feedKind": "litigation",
-      "published": "2026-08-26T04:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 42,
-        "reasons": [
-          {
-            "label": "Litigation outlet",
-            "delta": 22
-          },
-          {
-            "label": "Documents or records",
-            "delta": 20
           }
         ],
         "corroborating": 0,
