@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T00:02:36.710Z",
+  "generatedAt": "2026-12-02T21:45:27.257Z",
   "snapshot": true,
-  "hash": "2d70a476ff14638a",
+  "hash": "4dbfcc18d4c323eb",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -216,7 +216,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 57,
+        "score": 54,
         "reasons": [
           {
             "label": "Research organisation",
@@ -227,8 +227,8 @@
             "delta": 25
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -350,6 +350,46 @@
       }
     },
     {
+      "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
+      "url": "https://therecord.media/spyware-pegasus-poland-israel",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-02T19:15:00.000Z",
+      "codes": [
+        "P04"
+      ],
+      "matched": [
+        "spyware",
+        "nso group"
+      ],
+      "matchIn": "title",
+      "watcher": {
+        "score": 35,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Practice matched",
+            "delta": 10
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "“Gangsters Run the World”: Citizen Lab Founder Ron Deibert Warns of Unchecked Spyware Abuse",
       "url": "https://citizenlab.ca/gangsters-run-the-world-citizen-lab-founder-ron-deibert-warns-of-unchecked-spyware-buse/",
       "publisher": "Citizen Lab",
@@ -429,42 +469,6 @@
       }
     },
     {
-      "title": "Mapping Facial Recognition use in Schools",
-      "url": "https://privacyinternational.org/key-resources/5878/mapping-facial-recognition-use-schools",
-      "publisher": "Privacy International",
-      "feedId": "privacyinternational",
-      "feedKind": "research",
-      "published": "2026-10-28T18:03:36.000Z",
-      "codes": [
-        "P01"
-      ],
-      "matched": [
-        "facial recognition",
-        "facial"
-      ],
-      "matchIn": "title",
-      "watcher": {
-        "score": 35,
-        "reasons": [
-          {
-            "label": "Research organisation",
-            "delta": 25
-          },
-          {
-            "label": "Practice matched",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "Politicians in U.S. and E.U. Say Targeted Ads Are a Security Risk",
       "url": "https://citizenlab.ca/politicians-in-u-s-and-e-u-say-targeted-ads-are-a-security-risk/",
       "publisher": "Citizen Lab",
@@ -492,41 +496,6 @@
           {
             "label": "Tag matched in summary only",
             "delta": -5
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Serbian Prosecutor Who Investigated Belgrade Trump Tower Project ‘Targeted with Spyware’",
-      "url": "https://citizenlab.ca/serbian-prosecutor-who-investigated-belgrade-trump-tower-project-targeted-with-spyware/",
-      "publisher": "Citizen Lab",
-      "feedId": "citizenlab",
-      "feedKind": "research",
-      "published": "2026-10-27T16:49:55.000Z",
-      "codes": [
-        "P04"
-      ],
-      "matched": [
-        "spyware"
-      ],
-      "matchIn": "title",
-      "watcher": {
-        "score": 35,
-        "reasons": [
-          {
-            "label": "Research organisation",
-            "delta": 25
-          },
-          {
-            "label": "Practice matched",
-            "delta": 10
           }
         ],
         "corroborating": 0,
@@ -579,6 +548,208 @@
       }
     },
     {
+      "title": "Flock announces major staff reduction amid ongoing backlash",
+      "url": "https://therecord.media/flock-safety-cameras-layoffs",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-02T21:30:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 8,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Documents or records",
+            "delta": 10
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          },
+          {
+            "label": "Promotional framing",
+            "delta": -15
+          },
+          {
+            "label": "Documents appear only in its own promotion",
+            "delta": -12
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": true,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Chinese Police Contacted Members of WeChat Group Discussing Melbourne Vigil",
+      "url": "https://citizenlab.ca/chinese-police-contacted-members-of-wechat-group-discussing-melbourne-vigil/",
+      "publisher": "Citizen Lab",
+      "feedId": "citizenlab",
+      "feedKind": "research",
+      "published": "2026-12-02T20:55:32.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 35,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
+      "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-02T18:30:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 17,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          },
+          {
+            "label": "Hedged language",
+            "delta": -8
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
+      "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-02T17:55:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
+      "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-02T15:45:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Legal Briefing: Challenging Tech-Enabled Human Rights Abuses in Migration Enforcement and Border Control",
+      "url": "https://privacyinternational.org/report/5908/legal-briefing-challenging-tech-enabled-human-rights-abuses-migration-enforcement-and",
+      "publisher": "Privacy International",
+      "feedId": "privacyinternational",
+      "feedKind": "research",
+      "published": "2026-12-02T11:14:58.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 35,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "A New Tactic for Copyright Trolls Emerges",
       "url": "https://www.eff.org/deeplinks/2026/12/new-tactic-copyright-trolls-emerges",
       "publisher": "EFF",
@@ -602,169 +773,6 @@
           {
             "label": "Hedged language",
             "delta": -4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
-      "url": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-01T19:30:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
-      "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-01T19:25:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 45,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Regulatory finding",
-            "delta": 20
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
-      "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-01T18:39:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 38,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 13
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Tech startup founders get FBI warning about emerging crypto theft scam",
-      "url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-01T18:09:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
-      "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-01T16:59:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
           }
         ],
         "corroborating": 0,
@@ -1020,15 +1028,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 28,
+        "score": 25,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -1051,7 +1059,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 38,
+        "score": 35,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1062,8 +1070,8 @@
             "delta": 10
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -1183,7 +1191,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 39,
+        "score": 36,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1194,8 +1202,8 @@
             "delta": 14
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 1,
@@ -1218,15 +1226,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 32,
+        "score": 29,
         "reasons": [
           {
             "label": "Research organisation",
             "delta": 25
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -1249,7 +1257,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 33,
+        "score": 30,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1260,8 +1268,8 @@
             "delta": 8
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 0,
