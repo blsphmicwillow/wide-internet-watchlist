@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T21:45:27.257Z",
+  "generatedAt": "2026-12-03T21:38:09.822Z",
   "snapshot": true,
-  "hash": "4dbfcc18d4c323eb",
+  "hash": "e3517843c824eba4",
   "watcher": {
     "threshold": 50,
     "read": 60,
     "cleared": 7,
-    "median": 32
+    "median": 33
   },
   "publishers": [
     {
@@ -350,34 +350,34 @@
       }
     },
     {
-      "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
-      "url": "https://therecord.media/spyware-pegasus-poland-israel",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-02T19:15:00.000Z",
+      "title": "Download our Teacher's Guide to Facial Recognition in Schools: UK Edition",
+      "url": "https://privacyinternational.org/report/5904/download-our-teachers-guide-facial-recognition-schools-uk-edition",
+      "publisher": "Privacy International",
+      "feedId": "privacyinternational",
+      "feedKind": "research",
+      "published": "2026-11-30T15:59:03.000Z",
       "codes": [
-        "P04"
+        "P01"
       ],
       "matched": [
-        "spyware",
-        "nso group"
+        "facial recognition",
+        "facial"
       ],
       "matchIn": "title",
       "watcher": {
-        "score": 35,
+        "score": 42,
         "reasons": [
           {
-            "label": "Established newsroom",
-            "delta": 15
+            "label": "Research organisation",
+            "delta": 25
           },
           {
             "label": "Practice matched",
             "delta": 10
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -401,6 +401,46 @@
       ],
       "matched": [
         "spyware"
+      ],
+      "matchIn": "title",
+      "watcher": {
+        "score": 39,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Practice matched",
+            "delta": 10
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Teacher's Guide to Facial Recognition in Schools: UK Edition",
+      "url": "https://privacyinternational.org/news-analysis/5886/teachers-guide-facial-recognition-schools-uk-edition",
+      "publisher": "Privacy International",
+      "feedId": "privacyinternational",
+      "feedKind": "research",
+      "published": "2026-11-09T14:33:14.000Z",
+      "codes": [
+        "P01"
+      ],
+      "matched": [
+        "facial recognition",
+        "facial"
       ],
       "matchIn": "title",
       "watcher": {
@@ -548,17 +588,207 @@
       }
     },
     {
-      "title": "Flock announces major staff reduction amid ongoing backlash",
-      "url": "https://therecord.media/flock-safety-cameras-layoffs",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-02T21:30:00.000Z",
+      "title": "What This Week's Cryptography News Means for You",
+      "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-03T20:38:31.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 8,
+        "score": 28,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "The Justice Department Is Helping Patent Owners Dodge Antitrust Scrutiny",
+      "url": "https://www.eff.org/deeplinks/2026/12/justice-department-helping-patent-owners-dodge-antitrust-scrutiny",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-03T20:30:16.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 28,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "European Commission: Meta likely broke the law by allowing scam ads",
+      "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-03T20:18:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 45,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Regulatory finding",
+            "delta": 20
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Port of Rotterdam investigating theft of employee data",
+      "url": "https://therecord.media/rotterdam-port-cyberattack-data",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-03T17:45:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+      "url": "https://therecord.media/france-cyberattack-bred-breach",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-03T16:15:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+      "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-03T15:15:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+      "url": "https://therecord.media/ransomware-united-kingdom-ban",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-03T13:30:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 35,
         "reasons": [
           {
             "label": "Established newsroom",
@@ -571,19 +801,11 @@
           {
             "label": "Published in the last two days",
             "delta": 10
-          },
-          {
-            "label": "Promotional framing",
-            "delta": -15
-          },
-          {
-            "label": "Documents appear only in its own promotion",
-            "delta": -12
           }
         ],
         "corroborating": 0,
         "documentary": false,
-        "promotional": true,
+        "promotional": false,
         "submitted": false,
         "limited": false,
         "gate": false,
@@ -606,103 +828,6 @@
           {
             "label": "Research organisation",
             "delta": 25
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Accenture, Foxconn confirm breaches after ransomware groups claim attacks",
-      "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-02T18:30:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 17,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          },
-          {
-            "label": "Hedged language",
-            "delta": -8
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
-      "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-02T17:55:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Russian hackers target Kyiv electric utility website amid widespread power outages",
-      "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-02T15:45:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
           },
           {
             "label": "Published in the last two days",
@@ -750,6 +875,72 @@
       }
     },
     {
+      "title": "Consent in Schools: Who? What? When? How?",
+      "url": "https://privacyinternational.org/long-read/5909/consent-schools-who-what-when-how",
+      "publisher": "Privacy International",
+      "feedId": "privacyinternational",
+      "feedKind": "research",
+      "published": "2026-12-02T11:13:57.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 35,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Over 450 civil society organisations urge UN Secretary-General candidates to strengthen support for human rights",
+      "url": "https://www.accessnow.org/press-release/civil-society-organisations-urge-un-secretary-general-candidates-to-strengthen-support-for-human-rights/",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2026-12-02T00:19:48.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 36,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "A New Tactic for Copyright Trolls Emerges",
       "url": "https://www.eff.org/deeplinks/2026/12/new-tactic-copyright-trolls-emerges",
       "publisher": "EFF",
@@ -760,15 +951,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 24,
+        "score": 21,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           },
           {
             "label": "Hedged language",
@@ -795,7 +986,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 11,
+        "score": 8,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -806,8 +997,8 @@
             "delta": 10
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           },
           {
             "label": "Promotional framing",
@@ -838,15 +1029,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 35,
+        "score": 32,
         "reasons": [
           {
             "label": "Research organisation",
             "delta": 25
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -869,15 +1060,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 32,
+        "score": 29,
         "reasons": [
           {
             "label": "Litigation outlet",
             "delta": 22
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -900,7 +1091,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 48,
+        "score": 45,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -911,8 +1102,8 @@
             "delta": 20
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -935,15 +1126,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 28,
+        "score": 25,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -966,15 +1157,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 28,
+        "score": 25,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -997,15 +1188,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 28,
+        "score": 25,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -1129,15 +1320,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 32,
+        "score": 29,
         "reasons": [
           {
             "label": "Research organisation",
             "delta": 25
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -1160,15 +1351,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 22,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -1441,68 +1632,6 @@
       }
     },
     {
-      "title": "Outage Chaos: Who Turned Off All The Computer?",
-      "url": "https://www.eff.org/deeplinks/2026/11/outage-chaos-who-turned-all-computer",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-11-19T23:30:50.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 22,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Outage Chaos: When Tech is too Big to Fail",
-      "url": "https://www.eff.org/deeplinks/2026/11/outage-chaos-when-tech-too-big-fail",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-11-18T19:52:17.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 22,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "PI's submission to the UK government's Make Work Pay consultation",
       "url": "https://privacyinternational.org/advocacy/5890/pis-submission-uk-governments-make-work-pay-consultation",
       "publisher": "Privacy International",
@@ -1575,108 +1704,11 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 29,
+        "score": 25,
         "reasons": [
           {
             "label": "Research organisation",
             "delta": 25
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "What are the dangers of Intelligence Agencies using AI tools for surveillance?",
-      "url": "https://privacyinternational.org/news-analysis/5881/what-are-dangers-intelligence-agencies-using-ai-tools-surveillance",
-      "publisher": "Privacy International",
-      "feedId": "privacyinternational",
-      "feedKind": "research",
-      "published": "2026-11-03T15:09:54.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 29,
-        "reasons": [
-          {
-            "label": "Research organisation",
-            "delta": 25
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Artifical Intelligence Agencies: The Use and Regulation of AI in UK Intelligence Agencies",
-      "url": "https://privacyinternational.org/report/5880/artifical-intelligence-agencies-use-and-regulation-ai-uk-intelligence-agencies",
-      "publisher": "Privacy International",
-      "feedId": "privacyinternational",
-      "feedKind": "research",
-      "published": "2026-11-03T14:57:24.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 29,
-        "reasons": [
-          {
-            "label": "Research organisation",
-            "delta": 25
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Artificial Intelligence Agencies",
-      "url": "https://privacyinternational.org/long-read/5879/artificial-intelligence-agencies",
-      "publisher": "Privacy International",
-      "feedId": "privacyinternational",
-      "feedKind": "research",
-      "published": "2026-11-03T14:25:35.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 29,
-        "reasons": [
-          {
-            "label": "Research organisation",
-            "delta": 25
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -1824,33 +1856,6 @@
           {
             "label": "Litigation outlet",
             "delta": 22
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Openness in AI development: a path to long-term independence",
-      "url": "https://www.accessnow.org/openness-in-ai-development/?pk_campaign=feed&pk_kwd=openness-in-ai-development",
-      "publisher": "Access Now",
-      "feedId": "accessnow",
-      "feedKind": "advocacy",
-      "published": "2026-10-21T14:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 18,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
           }
         ],
         "corroborating": 0,
