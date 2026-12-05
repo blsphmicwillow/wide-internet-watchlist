@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T19:47:29.096Z",
+  "generatedAt": "2026-12-05T02:32:16.161Z",
   "snapshot": true,
-  "hash": "393f1047ae3f7f48",
+  "hash": "3cc8584b39b22a2e",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -588,6 +588,103 @@
       }
     },
     {
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-05T00:04:57.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 28,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "How EFF and Certbot Are Working to Protect Websites",
+      "url": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-04T23:38:28.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 28,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-04T21:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 33,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
       "url": "https://therecord.media/artificial-intelligence-doj-regulation",
       "publisher": "The Record",
@@ -720,37 +817,6 @@
       }
     },
     {
-      "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
-      "url": "https://therecord.media/cryptography-google-chrome-security",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-04T14:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "EFF's Reflections from MozFest 2026",
       "url": "https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026",
       "publisher": "EFF",
@@ -858,15 +924,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 35,
+        "score": 32,
         "reasons": [
           {
             "label": "Research organisation",
             "delta": 25
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -1492,68 +1558,6 @@
           {
             "label": "Named figures",
             "delta": 8
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "New York and California Age Gating Rules Go Into Effect in the New Year",
-      "url": "https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-11-24T22:35:05.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 22,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Signal Moves to Block AI Agents",
-      "url": "https://www.eff.org/deeplinks/2026/11/signal-now-blocks-ai-agents",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-11-24T19:43:49.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 22,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
           },
           {
             "label": "Published this month",
