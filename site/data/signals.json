@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T01:57:03.007Z",
+  "generatedAt": "2026-12-09T15:06:33.886Z",
   "snapshot": true,
-  "hash": "887cfb42e2b10120",
+  "hash": "e7799136556d37d3",
   "watcher": {
     "threshold": 50,
     "read": 60,
     "cleared": 8,
-    "median": 32
+    "median": 30
   },
   "publishers": [
     {
@@ -479,7 +479,7 @@
       ],
       "matchIn": "title",
       "watcher": {
-        "score": 39,
+        "score": 35,
         "reasons": [
           {
             "label": "Research organisation",
@@ -488,10 +488,6 @@
           {
             "label": "Practice matched",
             "delta": 10
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -519,7 +515,7 @@
       ],
       "matchIn": "title",
       "watcher": {
-        "score": 39,
+        "score": 35,
         "reasons": [
           {
             "label": "Research organisation",
@@ -528,10 +524,6 @@
           {
             "label": "Practice matched",
             "delta": 10
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -611,6 +603,103 @@
           {
             "label": "Practice matched",
             "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Japanese opposition party discloses data breach affecting hundreds of members",
+      "url": "https://therecord.media/japan-cyberattack-political-party",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-09T13:45:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+      "url": "https://therecord.media/china-anthropic-mythos-kimi",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-09T13:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "UK launches long-delayed National Cyber Action Plan",
+      "url": "https://therecord.media/uk-national-cyber-action-plan",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-09T00:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 10,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          },
+          {
+            "label": "Promotional framing",
+            "delta": -15
           }
         ],
         "corroborating": 0,
@@ -724,107 +813,6 @@
       }
     },
     {
-      "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
-      "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-08T18:08:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 40,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
-          },
-          {
-            "label": "Quantified claim",
-            "delta": 7
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
-      "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-08T15:45:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "California lawmakers push aggressive new AI safety legislation",
-      "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-08T15:08:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds",
       "url": "https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds",
       "publisher": "EFF",
@@ -870,7 +858,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 47,
+        "score": 44,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -885,8 +873,8 @@
             "delta": 8
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           },
           {
             "label": "Hedged language",
@@ -1103,15 +1091,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 32,
+        "score": 29,
         "reasons": [
           {
             "label": "Research organisation",
             "delta": 25
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -1134,15 +1122,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 32,
+        "score": 29,
         "reasons": [
           {
             "label": "Research organisation",
             "delta": 25
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 0,
