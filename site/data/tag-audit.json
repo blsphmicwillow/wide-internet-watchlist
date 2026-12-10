@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T21:38:11.617Z",
+  "checkedAt": "2026-12-10T05:49:40.409Z",
   "fixtures": {
     "total": 20,
     "correct": 20,
@@ -8,23 +8,12 @@
   },
   "live": {
     "items": 60,
-    "tagged": 9,
-    "summaryOnly": 1,
-    "summaryOnlyShare": 0.111,
-    "examples": [
-      {
-        "codes": [
-          "P04"
-        ],
-        "publisher": "Citizen Lab",
-        "title": "Politicians in U.S. and E.U. Say Targeted Ads Are a Security Risk",
-        "matched": [
-          "spyware"
-        ]
-      }
-    ],
+    "tagged": 8,
+    "summaryOnly": 0,
+    "summaryOnlyShare": 0,
+    "examples": [],
     "feedsOk": 10,
     "feeds": 10
   },
-  "hash": "4af66e0bfcaa786c"
+  "hash": "e8c31e858c9e63ee"
 }
