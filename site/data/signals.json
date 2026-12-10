@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T05:49:39.048Z",
+  "generatedAt": "2026-12-10T23:10:51.951Z",
   "snapshot": true,
-  "hash": "7ebf48ab1153441f",
+  "hash": "d1507690c8548564",
   "watcher": {
     "threshold": 50,
     "read": 60,
-    "cleared": 10,
-    "median": 36
+    "cleared": 9,
+    "median": 35
   },
   "publishers": [
     {
@@ -25,7 +25,7 @@
       "publisher": "The Record",
       "kind": "news",
       "items": 5,
-      "cleared": 1
+      "cleared": 0
     },
     {
       "publisher": "Access Now",
@@ -71,54 +71,6 @@
     }
   ],
   "items": [
-    {
-      "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
-      "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-09T21:32:00.000Z",
-      "codes": [
-        "P07"
-      ],
-      "matched": [
-        "data broker",
-        "privacy"
-      ],
-      "matchIn": "title",
-      "watcher": {
-        "score": 68,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 25
-          },
-          {
-            "label": "Practice matched",
-            "delta": 10
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": true
-      }
-    },
     {
       "title": "The Biometric Dragnet",
       "url": "https://citizenlab.ca/the-biometric-dragnet/",
@@ -472,6 +424,45 @@
       }
     },
     {
+      "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+      "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-10T22:01:00.000Z",
+      "codes": [
+        "P04"
+      ],
+      "matched": [
+        "spyware"
+      ],
+      "matchIn": "title",
+      "watcher": {
+        "score": 35,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Practice matched",
+            "delta": 10
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "Download our Teacher's Guide to Facial Recognition in Schools: UK Edition",
       "url": "https://privacyinternational.org/report/5904/download-our-teachers-guide-facial-recognition-schools-uk-edition",
       "publisher": "Privacy International",
@@ -587,29 +578,24 @@
       }
     },
     {
-      "title": "Mapping Facial Recognition in Schools",
-      "url": "https://privacyinternational.org/explainer/5885/mapping-facial-recognition-schools",
-      "publisher": "Privacy International",
-      "feedId": "privacyinternational",
-      "feedKind": "research",
-      "published": "2026-11-09T13:35:34.000Z",
-      "codes": [
-        "P01"
-      ],
-      "matched": [
-        "facial recognition",
-        "facial"
-      ],
+      "title": "EFF Fights for the Right to Post Repair Guides Online",
+      "url": "https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-10T21:48:27.000Z",
+      "codes": [],
+      "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 35,
+        "score": 28,
         "reasons": [
           {
-            "label": "Research organisation",
-            "delta": 25
+            "label": "Advocacy organisation",
+            "delta": 18
           },
           {
-            "label": "Practice matched",
+            "label": "Published in the last two days",
             "delta": 10
           }
         ],
@@ -619,6 +605,294 @@
         "submitted": false,
         "limited": false,
         "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Congress Can Learn Lessons From a Video Privacy Law Passed in the 1980s",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-can-learn-lessons-video-privacy-law-passed-1980s",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-10T21:45:25.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 36,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
+      "url": "https://therecord.media/national-cyber-director-trump",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-10T18:45:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 33,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
+      "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-10T17:09:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+      "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-10T14:21:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 21,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          },
+          {
+            "label": "Hedged language",
+            "delta": -4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Major Australian grocery chain takes down online platforms following cyber incident",
+      "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-10T14:10:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Livestreaming genocide: online content governance and platform accountability in the war on Gaza",
+      "url": "https://www.accessnow.org/publication/livestreaming-genocide/",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2026-12-10T09:12:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 11,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Documents or records",
+            "delta": 10
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          },
+          {
+            "label": "Promotional framing",
+            "delta": -15
+          },
+          {
+            "label": "Documents appear only in its own promotion",
+            "delta": -12
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": true,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Livestreaming genocide: how social media became a stage for atrocity crimes in Gaza",
+      "url": "https://www.accessnow.org/livestreaming-genocide-in-gaza/?pk_campaign=feed&pk_kwd=livestreaming-genocide-in-gaza",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2026-12-10T09:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 11,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Documents or records",
+            "delta": 10
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          },
+          {
+            "label": "Promotional framing",
+            "delta": -15
+          },
+          {
+            "label": "Documents appear only in its own promotion",
+            "delta": -12
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": true,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Livestreaming genocide: new report exposes how social media platforms facilitated atrocities in Gaza",
+      "url": "https://www.accessnow.org/press-release/livestreaming-genocide-new-report-gaza/",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2026-12-10T09:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 48,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Documents or records",
+            "delta": 20
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
         "cleared": false
       }
     },
@@ -728,41 +1002,6 @@
       }
     },
     {
-      "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
-      "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-09T19:51:56.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 45,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Documents or records",
-            "delta": 20
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": false
-      }
-    },
-    {
       "title": "Congress Can Take Action Now To Restore Strong Patent Reviews",
       "url": "https://www.eff.org/deeplinks/2026/12/congress-can-take-action-now-restore-strong-patent-reviews",
       "publisher": "EFF",
@@ -778,37 +1017,6 @@
           {
             "label": "Advocacy organisation",
             "delta": 18
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
-      "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-09T17:30:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
           },
           {
             "label": "Published in the last two days",
@@ -895,52 +1103,21 @@
       }
     },
     {
-      "title": "Japanese opposition party discloses data breach affecting hundreds of members",
-      "url": "https://therecord.media/japan-cyberattack-political-party",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-09T13:45:00.000Z",
+      "title": "Controllers Out of Control?",
+      "url": "https://privacyinternational.org/news-analysis/5910/controllers-out-control",
+      "publisher": "Privacy International",
+      "feedId": "privacyinternational",
+      "feedKind": "research",
+      "published": "2026-12-09T11:54:40.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 35,
         "reasons": [
           {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
-      "url": "https://therecord.media/china-anthropic-mythos-kimi",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-09T13:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
+            "label": "Research organisation",
+            "delta": 25
           },
           {
             "label": "Published in the last two days",
@@ -967,15 +1144,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 28,
+        "score": 25,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -1147,68 +1324,6 @@
           {
             "label": "Named figures",
             "delta": 8
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "What This Week's Cryptography News Means for You",
-      "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-12-03T20:38:31.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "The Justice Department Is Helping Patent Owners Dodge Antitrust Scrutiny",
-      "url": "https://www.eff.org/deeplinks/2026/12/justice-department-helping-patent-owners-dodge-antitrust-scrutiny",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-12-03T20:30:16.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
           },
           {
             "label": "Published this week",
@@ -1415,6 +1530,37 @@
       }
     },
     {
+      "title": "Through the Windows darkly: new malware targets families and colleagues of Azerbaijani political prisoners",
+      "url": "https://www.accessnow.org/azerbaijan-malware/?pk_campaign=feed&pk_kwd=azerbaijan-malware",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2026-12-01T09:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 22,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "Protopterus: New Windows malware targets Azerbaijani civil society – technical report",
       "url": "https://www.accessnow.org/publication/azerbaijan-malware-tech-report/",
       "publisher": "Access Now",
@@ -1446,37 +1592,6 @@
         "submitted": false,
         "limited": false,
         "gate": true,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Through the Windows darkly: new malware targets families and colleagues of Azerbaijani political prisoners",
-      "url": "https://www.accessnow.org/azerbaijan-malware/?pk_campaign=feed&pk_kwd=azerbaijan-malware",
-      "publisher": "Access Now",
-      "feedId": "accessnow",
-      "feedKind": "advocacy",
-      "published": "2026-12-01T09:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 22,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
         "cleared": false
       }
     },
@@ -1570,41 +1685,6 @@
         "submitted": false,
         "limited": false,
         "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Digital Borders Exposed: an online launch by Protect Not Surveil",
-      "url": "https://www.accessnow.org/event/digital-borders-exposed/",
-      "publisher": "Access Now",
-      "feedId": "accessnow",
-      "feedKind": "advocacy",
-      "published": "2026-11-25T21:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 36,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Independent corroboration",
-            "delta": 14
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 1,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
         "cleared": false
       }
     },
@@ -1787,37 +1867,6 @@
         "submitted": false,
         "limited": false,
         "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "CPJ outraged by Egypt court conviction of journalist Lina Attalah, order of Mada Masr’s closure",
-      "url": "https://www.accessnow.org/press-release/mada-masrs-closure/",
-      "publisher": "Access Now",
-      "feedId": "accessnow",
-      "feedKind": "advocacy",
-      "published": "2026-10-28T20:26:06.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 43,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 25
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
         "cleared": false
       }
     },
@@ -2070,41 +2119,6 @@
         "submitted": false,
         "limited": false,
         "gate": true,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Protecting Defenders Online: United Nations Human Rights Council 49th Session Side Event",
-      "url": "https://www.accessnow.org/event/protecting-defenders-online-united-nations-human-rights-council-49th-session-side-event/",
-      "publisher": "Access Now",
-      "feedId": "accessnow",
-      "feedKind": "advocacy",
-      "published": "2022-03-29T17:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 11,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
-          },
-          {
-            "label": "Promotional framing",
-            "delta": -15
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
         "cleared": false
       }
     }
