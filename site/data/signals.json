@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-11T12:09:03.975Z",
+  "generatedAt": "2026-12-12T05:58:55.692Z",
   "snapshot": true,
-  "hash": "6c37b371687774e6",
+  "hash": "69a2b4acc3cf4a16",
   "watcher": {
     "threshold": 50,
     "read": 60,
-    "cleared": 9,
-    "median": 35
+    "cleared": 8,
+    "median": 33
   },
   "publishers": [
     {
       "publisher": "Citizen Lab",
       "kind": "research",
       "items": 10,
-      "cleared": 4
+      "cleared": 3
     },
     {
       "publisher": "EFF",
@@ -206,45 +206,6 @@
       }
     },
     {
-      "title": "Silencing the Truth: Fake Copyright Claims Filed to Target Journalism",
-      "url": "https://citizenlab.ca/silencing-the-truth-fake-copyright-claims-filed-to-target-journalism/",
-      "publisher": "Citizen Lab",
-      "feedId": "citizenlab",
-      "feedKind": "research",
-      "published": "2026-12-09T16:09:42.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 52,
-        "reasons": [
-          {
-            "label": "Research organisation",
-            "delta": 25
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 25
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          },
-          {
-            "label": "Hedged language",
-            "delta": -8
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": true
-      }
-    },
-    {
       "title": "EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition",
       "url": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition",
       "publisher": "EFF",
@@ -424,45 +385,6 @@
       }
     },
     {
-      "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
-      "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-10T22:01:00.000Z",
-      "codes": [
-        "P04"
-      ],
-      "matched": [
-        "spyware"
-      ],
-      "matchIn": "title",
-      "watcher": {
-        "score": 35,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Practice matched",
-            "delta": 10
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "Download our Teacher's Guide to Facial Recognition in Schools: UK Edition",
       "url": "https://privacyinternational.org/report/5904/download-our-teachers-guide-facial-recognition-schools-uk-edition",
       "publisher": "Privacy International",
@@ -578,12 +500,210 @@
       }
     },
     {
-      "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
-      "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+      "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+      "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
       "publisher": "The Record",
       "feedId": "therecord",
       "feedKind": "news",
-      "published": "2026-12-11T00:00:00.000Z",
+      "published": "2026-12-11T21:22:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 43,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Documents or records",
+            "delta": 10
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+      "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-11T21:02:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Certbot 5.11.0, Out Now, Strengthens the Web’s Encryption",
+      "url": "https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-11T20:12:41.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 36,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
+      "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-11T19:44:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+      "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-11T18:55:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "The U.S. Combined Federal Campaign Is Back",
+      "url": "https://www.eff.org/deeplinks/2026/12/cfc-back-year",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-11T17:23:06.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 28,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+      "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-11T16:28:00.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
@@ -698,107 +818,6 @@
           {
             "label": "Published in the last two days",
             "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
-      "url": "https://therecord.media/national-cyber-director-trump",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-10T18:45:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 33,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
-      "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-10T17:09:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
-      "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-10T14:21:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 21,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          },
-          {
-            "label": "Hedged language",
-            "delta": -4
           }
         ],
         "corroborating": 0,
@@ -942,7 +961,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 36,
+        "score": 33,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -953,8 +972,8 @@
             "delta": 8
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -977,7 +996,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 36,
+        "score": 33,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -988,8 +1007,8 @@
             "delta": 8
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -1012,7 +1031,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 36,
+        "score": 33,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1023,8 +1042,8 @@
             "delta": 8
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -1047,15 +1066,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 28,
+        "score": 25,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -1078,7 +1097,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 36,
+        "score": 33,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1089,8 +1108,8 @@
             "delta": 8
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -1113,7 +1132,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 36,
+        "score": 33,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1124,8 +1143,8 @@
             "delta": 8
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -1134,6 +1153,45 @@
         "submitted": false,
         "limited": false,
         "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Silencing the Truth: Fake Copyright Claims Filed to Target Journalism",
+      "url": "https://citizenlab.ca/silencing-the-truth-fake-copyright-claims-filed-to-target-journalism/",
+      "publisher": "Citizen Lab",
+      "feedId": "citizenlab",
+      "feedKind": "research",
+      "published": "2026-12-09T16:09:42.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 49,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Court or legal record",
+            "delta": 25
+          },
+          {
+            "label": "Published this week",
+            "delta": 7
+          },
+          {
+            "label": "Hedged language",
+            "delta": -8
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
         "cleared": false
       }
     },
@@ -1274,68 +1332,6 @@
         "submitted": false,
         "limited": false,
         "gate": true,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote",
-      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-12-05T00:04:57.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "How EFF and Certbot Are Working to Protect Websites",
-      "url": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-12-04T23:38:28.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
         "cleared": false
       }
     },
