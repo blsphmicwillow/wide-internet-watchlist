@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T10:04:40.875Z",
+  "generatedAt": "2026-12-14T02:02:00.177Z",
   "snapshot": true,
-  "hash": "8257406097f53979",
+  "hash": "df9eea6cfcf52f5c",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -510,7 +510,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 43,
+        "score": 40,
         "reasons": [
           {
             "label": "Established newsroom",
@@ -525,8 +525,8 @@
             "delta": 8
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -549,15 +549,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 22,
         "reasons": [
           {
             "label": "Established newsroom",
             "delta": 15
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -580,7 +580,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 36,
+        "score": 33,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -591,8 +591,8 @@
             "delta": 8
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -615,15 +615,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 22,
         "reasons": [
           {
             "label": "Established newsroom",
             "delta": 15
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -646,15 +646,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 22,
         "reasons": [
           {
             "label": "Established newsroom",
             "delta": 15
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -677,15 +677,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 28,
+        "score": 25,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -708,15 +708,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 22,
         "reasons": [
           {
             "label": "Established newsroom",
             "delta": 15
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
