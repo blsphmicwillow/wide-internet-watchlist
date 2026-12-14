@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T05:58:57.402Z",
+  "checkedAt": "2026-12-14T17:42:38.486Z",
   "fixtures": {
     "total": 20,
     "correct": 20,
@@ -8,12 +8,23 @@
   },
   "live": {
     "items": 60,
-    "tagged": 6,
-    "summaryOnly": 0,
-    "summaryOnlyShare": 0,
-    "examples": [],
+    "tagged": 7,
+    "summaryOnly": 1,
+    "summaryOnlyShare": 0.143,
+    "examples": [
+      {
+        "codes": [
+          "P04"
+        ],
+        "publisher": "Citizen Lab",
+        "title": "John Scott-Railton Testifies Before the European Parliament",
+        "matched": [
+          "spyware"
+        ]
+      }
+    ],
     "feedsOk": 10,
     "feeds": 10
   },
-  "hash": "64d399ec5a066360"
+  "hash": "0c76dd17a1c874a8"
 }
