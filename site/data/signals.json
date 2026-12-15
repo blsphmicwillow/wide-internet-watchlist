@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-14T17:42:36.320Z",
+  "generatedAt": "2026-12-15T14:12:17.611Z",
   "snapshot": true,
-  "hash": "b4ea65ed293e184b",
+  "hash": "533259e8a1d6ebcf",
   "watcher": {
     "threshold": 50,
     "read": 60,
-    "cleared": 8,
-    "median": 32
+    "cleared": 9,
+    "median": 33
   },
   "publishers": [
     {
@@ -37,7 +37,7 @@
       "publisher": "noyb",
       "kind": "litigation",
       "items": 12,
-      "cleared": 3
+      "cleared": 4
     },
     {
       "publisher": "Privacy International",
@@ -241,6 +241,41 @@
           {
             "label": "Quantified claim",
             "delta": 7
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": true
+      }
+    },
+    {
+      "title": "noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon",
+      "url": "https://noyb.eu/en/noyb-takes-luxembourgish-and-austrian-dpas-court-shielding-amazon",
+      "publisher": "noyb",
+      "feedId": "noyb",
+      "feedKind": "litigation",
+      "published": "2026-12-15T06:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 57,
+        "reasons": [
+          {
+            "label": "Litigation outlet",
+            "delta": 22
+          },
+          {
+            "label": "Court or legal record",
+            "delta": 25
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
           }
         ],
         "corroborating": 0,
@@ -512,6 +547,158 @@
       }
     },
     {
+      "title": "Frontiers of privacy: defending digital rights in the age of advanced AI",
+      "url": "https://www.accessnow.org/publication/frontiers-of-privacy-part-1/",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2026-12-15T09:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 11,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Documents or records",
+            "delta": 10
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          },
+          {
+            "label": "Promotional framing",
+            "delta": -15
+          },
+          {
+            "label": "Documents appear only in its own promotion",
+            "delta": -12
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": true,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Frontiers of privacy: unpacking the puzzle of AI and privacy",
+      "url": "https://www.accessnow.org/frontiers-of-privacy-unpacking-ai-and-privacy/?pk_campaign=feed&pk_kwd=frontiers-of-privacy-unpacking-ai-and-privacy",
+      "publisher": "Access Now",
+      "feedId": "accessnow",
+      "feedKind": "advocacy",
+      "published": "2026-12-15T09:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 11,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Documents or records",
+            "delta": 10
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          },
+          {
+            "label": "Promotional framing",
+            "delta": -15
+          },
+          {
+            "label": "Documents appear only in its own promotion",
+            "delta": -12
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": true,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
+      "url": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-14T22:01:02.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 38,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Documents or records",
+            "delta": 10
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+      "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-14T20:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "International law enforcement maneuver takes down Akira ransomware gang",
       "url": "https://therecord.media/akira-ransomware-takedown",
       "publisher": "The Record",
@@ -574,7 +761,7 @@
       }
     },
     {
-      "title": "Just the Links: Giving you Control Over AI Overviews",
+      "title": "Just the Links: Giving You Control Over AI Overviews",
       "url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
       "publisher": "EFF",
       "feedId": "eff",
@@ -673,37 +860,6 @@
       "feedId": "therecord",
       "feedKind": "news",
       "published": "2026-12-14T14:24:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
-      "url": "https://therecord.media/poland-airline-cyberattack-europe",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-14T13:15:00.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
@@ -1355,37 +1511,6 @@
       }
     },
     {
-      "title": "Keeping the Public in the Dark? There’s an Award for That.",
-      "url": "https://www.eff.org/deeplinks/2026/12/keeping-public-dark-theres-award",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-12-08T20:22:30.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "Chinese Police Contacted Members of WeChat Group Discussing Melbourne Vigil",
       "url": "https://citizenlab.ca/chinese-police-contacted-members-of-wechat-group-discussing-melbourne-vigil/",
       "publisher": "Citizen Lab",
@@ -1642,37 +1767,6 @@
       }
     },
     {
-      "title": "Protopterus: new Windows malware targets families and colleagues of Azerbaijani political prisoners",
-      "url": "https://www.accessnow.org/press-release/protopterus-new-windows-malware-targets-azerbaijan/",
-      "publisher": "Access Now",
-      "feedId": "accessnow",
-      "feedKind": "advocacy",
-      "published": "2026-12-01T08:59:29.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 22,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "Is Your Doctor an App Now?",
       "url": "https://privacyinternational.org/long-read/5902/your-doctor-app-now",
       "publisher": "Privacy International",
@@ -1688,37 +1782,6 @@
           {
             "label": "Research organisation",
             "delta": 25
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Supporting a progressive digital reform agenda for Bangladesh",
-      "url": "https://www.accessnow.org/press-release/supporting-a-progressive-digital-reform-agenda-for-bangladesh/",
-      "publisher": "Access Now",
-      "feedId": "accessnow",
-      "feedKind": "advocacy",
-      "published": "2026-11-26T08:51:32.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 22,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
           },
           {
             "label": "Published this month",
@@ -2064,37 +2127,6 @@
           {
             "label": "Regulatory finding",
             "delta": 20
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Supreme Court: CRIF illegally collected data of millions in Austria. Way clear for class action!",
-      "url": "https://noyb.eu/en/supreme-court-crif-illegally-collected-data-millions-austria-way-clear-class-action",
-      "publisher": "noyb",
-      "feedId": "noyb",
-      "feedKind": "litigation",
-      "published": "2026-09-01T08:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 47,
-        "reasons": [
-          {
-            "label": "Litigation outlet",
-            "delta": 22
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 25
           }
         ],
         "corroborating": 0,
