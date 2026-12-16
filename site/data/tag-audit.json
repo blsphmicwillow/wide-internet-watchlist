@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T07:03:39.491Z",
+  "checkedAt": "2026-12-16T18:08:31.771Z",
   "fixtures": {
     "total": 20,
     "correct": 20,
@@ -8,9 +8,9 @@
   },
   "live": {
     "items": 60,
-    "tagged": 8,
+    "tagged": 7,
     "summaryOnly": 1,
-    "summaryOnlyShare": 0.125,
+    "summaryOnlyShare": 0.143,
     "examples": [
       {
         "codes": [
@@ -26,5 +26,5 @@
     "feedsOk": 10,
     "feeds": 10
   },
-  "hash": "9dce61d176130a36"
+  "hash": "0c76dd17a1c874a8"
 }
