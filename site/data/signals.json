@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T14:12:17.611Z",
+  "generatedAt": "2026-12-16T07:03:37.572Z",
   "snapshot": true,
-  "hash": "533259e8a1d6ebcf",
+  "hash": "9a209731c5109ba0",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -432,6 +432,45 @@
       }
     },
     {
+      "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
+      "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-15T14:05:00.000Z",
+      "codes": [
+        "P11"
+      ],
+      "matched": [
+        "deepfake"
+      ],
+      "matchIn": "title",
+      "watcher": {
+        "score": 35,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Practice matched",
+            "delta": 10
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "Download our Teacher's Guide to Facial Recognition in Schools: UK Edition",
       "url": "https://privacyinternational.org/report/5904/download-our-teachers-guide-facial-recognition-schools-uk-edition",
       "publisher": "Privacy International",
@@ -534,6 +573,107 @@
           },
           {
             "label": "Practice matched",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
+      "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-15T19:31:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+      "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-15T18:26:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 35,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Regulatory finding",
+            "delta": 10
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+      "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-15T16:11:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 35,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Documents or records",
+            "delta": 10
+          },
+          {
+            "label": "Published in the last two days",
             "delta": 10
           }
         ],
@@ -699,37 +839,6 @@
       }
     },
     {
-      "title": "International law enforcement maneuver takes down Akira ransomware gang",
-      "url": "https://therecord.media/akira-ransomware-takedown",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-14T17:09:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "EFF Launches Tool to Help People Take Control of AI",
       "url": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
       "publisher": "EFF",
@@ -776,99 +885,6 @@
           {
             "label": "Advocacy organisation",
             "delta": 18
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
-      "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-14T14:45:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
-      "url": "https://therecord.media/iran-cyberattacks-france-eu",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-14T14:30:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Social Security Administration cuts links to state systems",
-      "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-14T14:24:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
           },
           {
             "label": "Published in the last two days",
