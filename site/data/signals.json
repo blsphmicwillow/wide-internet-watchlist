@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T00:22:39.610Z",
+  "generatedAt": "2026-12-17T06:19:06.423Z",
   "snapshot": true,
-  "hash": "54bc5e2d388e9e4a",
+  "hash": "3cb44c7220859328",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -263,7 +263,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 57,
+        "score": 54,
         "reasons": [
           {
             "label": "Litigation outlet",
@@ -274,8 +274,8 @@
             "delta": 25
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
