@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T06:19:06.423Z",
+  "generatedAt": "2026-12-17T13:31:41.018Z",
   "snapshot": true,
-  "hash": "3cb44c7220859328",
+  "hash": "73abe147f8b782ca",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -543,6 +543,99 @@
       }
     },
     {
+      "title": "Germany commandeers Android malware to alert victims to device infections",
+      "url": "https://therecord.media/germany-android-malware-infection",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-17T13:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
+      "url": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-17T10:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+      "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-17T00:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "Warner plans AI focus as Senate Intel Committee chair",
       "url": "https://therecord.media/warner-senate-intelligence-ai",
       "publisher": "The Record",
@@ -605,37 +698,6 @@
       }
     },
     {
-      "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
-      "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-16T20:43:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
       "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
       "publisher": "EFF",
@@ -667,72 +729,6 @@
       }
     },
     {
-      "title": "States sue AI giants to halt development of new models",
-      "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-16T18:54:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 38,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 13
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "City of Omaha and surrounding county government offices closed after cyberattack",
-      "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-16T17:24:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "Frontiers of privacy: defending digital rights in the age of advanced AI",
       "url": "https://www.accessnow.org/publication/frontiers-of-privacy-part-1/",
       "publisher": "Access Now",
@@ -743,7 +739,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 11,
+        "score": 8,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -754,8 +750,8 @@
             "delta": 10
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           },
           {
             "label": "Promotional framing",
@@ -786,7 +782,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 11,
+        "score": 8,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -797,8 +793,8 @@
             "delta": 10
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           },
           {
             "label": "Promotional framing",
@@ -1155,7 +1151,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 8,
+        "score": 5,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1166,8 +1162,8 @@
             "delta": 10
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           },
           {
             "label": "Promotional framing",
@@ -1198,7 +1194,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 8,
+        "score": 5,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1209,8 +1205,8 @@
             "delta": 10
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           },
           {
             "label": "Promotional framing",
@@ -1241,7 +1237,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 45,
+        "score": 42,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -1252,8 +1248,8 @@
             "delta": 20
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 0,
