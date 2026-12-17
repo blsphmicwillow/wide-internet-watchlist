@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T13:31:41.018Z",
+  "generatedAt": "2026-12-17T19:08:25.909Z",
   "snapshot": true,
-  "hash": "73abe147f8b782ca",
+  "hash": "6b59828abc8dbb62",
   "watcher": {
     "threshold": 50,
     "read": 60,
-    "cleared": 9,
+    "cleared": 10,
     "median": 30
   },
   "publishers": [
@@ -25,7 +25,7 @@
       "publisher": "The Record",
       "kind": "news",
       "items": 5,
-      "cleared": 0
+      "cleared": 1
     },
     {
       "publisher": "Access Now",
@@ -241,6 +241,49 @@
           {
             "label": "Quantified claim",
             "delta": 7
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": true
+      }
+    },
+    {
+      "title": "Google agrees to $1 billion fine for requiring AI search for children",
+      "url": "https://therecord.media/google-ai-overview-ftc",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-17T14:30:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 65,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Court or legal record",
+            "delta": 25
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Quantified claim",
+            "delta": 7
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
           }
         ],
         "corroborating": 0,
@@ -543,12 +586,12 @@
       }
     },
     {
-      "title": "Germany commandeers Android malware to alert victims to device infections",
-      "url": "https://therecord.media/germany-android-malware-infection",
+      "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+      "url": "https://therecord.media/canada-alberta-cyberattack-data",
       "publisher": "The Record",
       "feedId": "therecord",
       "feedKind": "news",
-      "published": "2026-12-17T13:00:00.000Z",
+      "published": "2026-12-17T17:45:00.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
@@ -574,12 +617,12 @@
       }
     },
     {
-      "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
-      "url": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
+      "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+      "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
       "publisher": "The Record",
       "feedId": "therecord",
       "feedKind": "news",
-      "published": "2026-12-17T10:00:00.000Z",
+      "published": "2026-12-17T14:59:00.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
@@ -605,21 +648,21 @@
       }
     },
     {
-      "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
-      "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-17T00:00:00.000Z",
+      "title": "Brazil Passes Crucial Law Stepping Up Digital Competition",
+      "url": "https://www.eff.org/deeplinks/2026/12/brazil-passes-crucial-law-stepping-digital-competition",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-17T14:36:13.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 28,
         "reasons": [
           {
-            "label": "Established newsroom",
-            "delta": 15
+            "label": "Advocacy organisation",
+            "delta": 18
           },
           {
             "label": "Published in the last two days",
@@ -636,17 +679,17 @@
       }
     },
     {
-      "title": "Warner plans AI focus as Senate Intel Committee chair",
-      "url": "https://therecord.media/warner-senate-intelligence-ai",
+      "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
+      "url": "https://therecord.media/belarus-silver-fox-china-malware",
       "publisher": "The Record",
       "feedId": "therecord",
       "feedKind": "news",
-      "published": "2026-12-16T21:00:00.000Z",
+      "published": "2026-12-17T14:28:00.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 21,
         "reasons": [
           {
             "label": "Established newsroom",
@@ -655,6 +698,10 @@
           {
             "label": "Published in the last two days",
             "delta": 10
+          },
+          {
+            "label": "Hedged language",
+            "delta": -4
           }
         ],
         "corroborating": 0,
@@ -667,21 +714,60 @@
       }
     },
     {
-      "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
-      "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+      "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+      "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
       "publisher": "The Record",
       "feedId": "therecord",
       "feedKind": "news",
-      "published": "2026-12-16T20:52:00.000Z",
+      "published": "2026-12-17T14:15:00.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 17,
         "reasons": [
           {
             "label": "Established newsroom",
             "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          },
+          {
+            "label": "Hedged language",
+            "delta": -8
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "California’s Incarcerated Youth Need Access to Technology as Law Requires",
+      "url": "https://www.eff.org/press/releases/californias-incarcerated-youth-need-access-technology-law-requires",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-17T08:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 38,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Documents or records",
+            "delta": 10
           },
           {
             "label": "Published in the last two days",
@@ -1338,72 +1424,6 @@
       "feedId": "accessnow",
       "feedKind": "advocacy",
       "published": "2026-12-09T20:26:53.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 30,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Congress Can Take Action Now To Restore Strong Patent Reviews",
-      "url": "https://www.eff.org/deeplinks/2026/12/congress-can-take-action-now-restore-strong-patent-reviews",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-12-09T18:01:09.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 22,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "🔞 New Year, New Age Gates | EFFector 38.22",
-      "url": "https://www.eff.org/deeplinks/2026/12/new-year-new-age-gates-effector-3822",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-12-09T17:02:25.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
