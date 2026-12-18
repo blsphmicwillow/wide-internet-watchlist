@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T02:30:44.264Z",
+  "generatedAt": "2026-12-18T09:52:27.967Z",
   "snapshot": true,
-  "hash": "0ad57d19e8eaea3c",
+  "hash": "e1923890a584232c",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -253,25 +253,25 @@
       }
     },
     {
-      "title": "Google agrees to $1 billion fine for requiring AI search for children",
-      "url": "https://therecord.media/google-ai-overview-ftc",
+      "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+      "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
       "publisher": "The Record",
       "feedId": "therecord",
       "feedKind": "news",
-      "published": "2026-12-17T14:30:00.000Z",
+      "published": "2026-12-18T00:00:00.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 65,
+        "score": 60,
         "reasons": [
           {
             "label": "Established newsroom",
             "delta": 15
           },
           {
-            "label": "Court or legal record",
-            "delta": 25
+            "label": "Documents or records",
+            "delta": 20
           },
           {
             "label": "Named figures",
@@ -627,6 +627,37 @@
       }
     },
     {
+      "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+      "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-18T00:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
       "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
       "publisher": "EFF",
@@ -743,41 +774,6 @@
           {
             "label": "Published in the last two days",
             "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
-      "url": "https://therecord.media/belarus-silver-fox-china-malware",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-17T14:28:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 21,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          },
-          {
-            "label": "Hedged language",
-            "delta": -4
           }
         ],
         "corroborating": 0,
