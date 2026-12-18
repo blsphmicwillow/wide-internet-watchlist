@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T09:52:27.967Z",
+  "generatedAt": "2026-12-18T16:23:09.552Z",
   "snapshot": true,
-  "hash": "e1923890a584232c",
+  "hash": "0d3d3fb06268d324",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -258,7 +258,7 @@
       "publisher": "The Record",
       "feedId": "therecord",
       "feedKind": "news",
-      "published": "2026-12-18T00:00:00.000Z",
+      "published": "2026-12-18T09:17:00.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
@@ -471,47 +471,6 @@
       }
     },
     {
-      "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-      "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-17T19:33:00.000Z",
-      "codes": [
-        "P04"
-      ],
-      "matched": [
-        "spyware",
-        "candiru",
-        "surveillance"
-      ],
-      "matchIn": "title",
-      "watcher": {
-        "score": 35,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Practice matched",
-            "delta": 10
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "Download our Teacher's Guide to Facial Recognition in Schools: UK Edition",
       "url": "https://privacyinternational.org/report/5904/download-our-teachers-guide-facial-recognition-schools-uk-edition",
       "publisher": "Privacy International",
@@ -627,12 +586,90 @@
       }
     },
     {
-      "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
-      "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+      "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
       "publisher": "The Record",
       "feedId": "therecord",
       "feedKind": "news",
-      "published": "2026-12-18T00:00:00.000Z",
+      "published": "2026-12-18T15:22:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 50,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Regulatory finding",
+            "delta": 10
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Quantified claim",
+            "delta": 7
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+      "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-18T15:21:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 45,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Documents or records",
+            "delta": 20
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": false
+      }
+    },
+    {
+      "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+      "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-18T14:20:00.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
@@ -642,6 +679,41 @@
           {
             "label": "Established newsroom",
             "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-18T11:26:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 33,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
           },
           {
             "label": "Published in the last two days",
@@ -677,68 +749,6 @@
           {
             "label": "Court or legal record",
             "delta": 13
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
-      "url": "https://therecord.media/canada-alberta-cyberattack-data",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-17T17:45:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
-      "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-17T14:59:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
           },
           {
             "label": "Published in the last two days",
