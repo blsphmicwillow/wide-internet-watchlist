@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T20:41:37.248Z",
+  "generatedAt": "2026-12-19T00:43:11.520Z",
   "snapshot": true,
-  "hash": "695f174ffb2fd7dd",
+  "hash": "96f6acae94a5d0a3",
   "watcher": {
     "threshold": 50,
     "read": 60,
-    "cleared": 9,
+    "cleared": 10,
     "median": 30
   },
   "publishers": [
@@ -13,7 +13,7 @@
       "publisher": "Citizen Lab",
       "kind": "research",
       "items": 10,
-      "cleared": 4
+      "cleared": 5
     },
     {
       "publisher": "EFF",
@@ -241,6 +241,45 @@
           {
             "label": "Quantified claim",
             "delta": 7
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": true
+      }
+    },
+    {
+      "title": "The Citizen Lab at 25: Impact Report",
+      "url": "https://citizenlab.ca/cl-25-impact-report/",
+      "publisher": "Citizen Lab",
+      "feedId": "citizenlab",
+      "feedKind": "research",
+      "published": "2026-12-18T21:14:37.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 63,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Documents or records",
+            "delta": 20
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
           }
         ],
         "corroborating": 0,
@@ -1874,33 +1913,6 @@
       "feedId": "privacyinternational",
       "feedKind": "research",
       "published": "2026-11-16T10:54:48.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Research organisation",
-            "delta": 25
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Security Agencies Worldwide Found to Use Ad-Based Surveillance System",
-      "url": "https://citizenlab.ca/security-agencies-worldwide-found-to-use-ad-based-surveillance-system/",
-      "publisher": "Citizen Lab",
-      "feedId": "citizenlab",
-      "feedKind": "research",
-      "published": "2026-11-12T20:31:26.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
