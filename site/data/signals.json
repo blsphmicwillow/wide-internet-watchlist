@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T13:34:57.380Z",
+  "generatedAt": "2026-12-20T18:38:43.067Z",
   "snapshot": true,
-  "hash": "f58a7d1b7d00c69c",
+  "hash": "2e32cd5c4ad271d0",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -578,6 +578,68 @@
       }
     },
     {
+      "title": "Senate approves FISA renewal, sending it to Trump",
+      "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-20T16:43:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+      "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-20T16:22:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
       "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
       "publisher": "EFF",
@@ -619,15 +681,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 22,
         "reasons": [
           {
             "label": "Established newsroom",
             "delta": 15
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -650,15 +712,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 28,
+        "score": 25,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -681,7 +743,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 50,
+        "score": 47,
         "reasons": [
           {
             "label": "Established newsroom",
@@ -700,8 +762,8 @@
             "delta": 7
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -724,7 +786,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 45,
+        "score": 42,
         "reasons": [
           {
             "label": "Established newsroom",
@@ -735,8 +797,8 @@
             "delta": 20
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -745,72 +807,6 @@
         "submitted": false,
         "limited": false,
         "gate": true,
-        "cleared": false
-      }
-    },
-    {
-      "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-      "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-18T14:20:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-      "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-18T11:26:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 30,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
-          },
-          {
-            "label": "Published this week",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
         "cleared": false
       }
     },
