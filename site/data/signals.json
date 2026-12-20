@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T22:21:09.580Z",
+  "generatedAt": "2026-12-20T13:34:57.380Z",
   "snapshot": true,
-  "hash": "44b1f393f45090a0",
+  "hash": "f58a7d1b7d00c69c",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -790,7 +790,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 33,
+        "score": 30,
         "reasons": [
           {
             "label": "Established newsroom",
@@ -801,8 +801,8 @@
             "delta": 8
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
