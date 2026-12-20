@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T18:38:43.067Z",
+  "generatedAt": "2026-12-20T22:35:36.504Z",
   "snapshot": true,
-  "hash": "2e32cd5c4ad271d0",
+  "hash": "61d942309aa8b226",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -263,7 +263,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 63,
+        "score": 60,
         "reasons": [
           {
             "label": "Research organisation",
@@ -278,8 +278,8 @@
             "delta": 8
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -650,15 +650,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 28,
+        "score": 25,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
