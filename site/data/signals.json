@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T09:13:09.077Z",
+  "generatedAt": "2026-12-22T16:59:19.566Z",
   "snapshot": true,
-  "hash": "4b7601aa63ebfac9",
+  "hash": "9306bbca87b2d94f",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -578,6 +578,181 @@
       }
     },
     {
+      "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+      "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-22T16:20:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+      "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-22T15:30:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+      "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-22T14:15:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 17,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          },
+          {
+            "label": "Hedged language",
+            "delta": -8
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "AI agents used in hacking campaign targeting US, European defense industries",
+      "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-22T12:19:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 35,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Documents or records",
+            "delta": 10
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
+      "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-22T11:55:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 36,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Quantified claim",
+            "delta": 7
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          },
+          {
+            "label": "Hedged language",
+            "delta": -4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "In This Challenge, We All Win",
       "url": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win",
       "publisher": "EFF",
@@ -609,37 +784,6 @@
       }
     },
     {
-      "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
-      "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-21T21:20:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "Victory! New York Governor Vetoes Threat to the Open Web",
       "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
       "publisher": "EFF",
@@ -655,146 +799,6 @@
           {
             "label": "Advocacy organisation",
             "delta": 18
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
-      "url": "https://therecord.media/quest-cyberattack-data-sec",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-21T16:15:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 50,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Regulatory finding",
-            "delta": 10
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
-          },
-          {
-            "label": "Quantified claim",
-            "delta": 7
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
-      "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-21T15:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
-      "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-21T13:15:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 21,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          },
-          {
-            "label": "Hedged language",
-            "delta": -4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Senate approves FISA renewal, sending it to Trump",
-      "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-20T16:43:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
           },
           {
             "label": "Published in the last two days",
