@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T16:59:19.566Z",
+  "generatedAt": "2026-12-22T22:13:03.623Z",
   "snapshot": true,
-  "hash": "9306bbca87b2d94f",
+  "hash": "67d0c0ba77631cf3",
   "watcher": {
     "threshold": 50,
     "read": 60,
-    "cleared": 10,
+    "cleared": 11,
     "median": 30
   },
   "publishers": [
@@ -13,7 +13,7 @@
       "publisher": "Citizen Lab",
       "kind": "research",
       "items": 10,
-      "cleared": 5
+      "cleared": 6
     },
     {
       "publisher": "EFF",
@@ -71,6 +71,54 @@
     }
   ],
   "items": [
+    {
+      "title": "EU Plenary Debate on AdFection",
+      "url": "https://citizenlab.ca/eu-plenary-debate-on-adfection/",
+      "publisher": "Citizen Lab",
+      "feedId": "citizenlab",
+      "feedKind": "research",
+      "published": "2026-12-22T19:29:21.000Z",
+      "codes": [
+        "P04"
+      ],
+      "matched": [
+        "spyware",
+        "mercenary"
+      ],
+      "matchIn": "summary",
+      "watcher": {
+        "score": 60,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Documents or records",
+            "delta": 20
+          },
+          {
+            "label": "Practice matched",
+            "delta": 10
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          },
+          {
+            "label": "Tag matched in summary only",
+            "delta": -5
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": true
+      }
+    },
     {
       "title": "John Scott-Railton Testifies Before the European Parliament",
       "url": "https://citizenlab.ca/john-scott-railton-testifies-before-the-european-parliament/",
@@ -253,6 +301,45 @@
       }
     },
     {
+      "title": "Submissions to Canada’s House of Commons Standing Committee on the Status of Women: Study on the Impacts of AI on Women, Girls, and 2SLGBTQIA+ Individuals",
+      "url": "https://citizenlab.ca/submissions-to-standing-committee-on-the-status-of-women-study-on-the-impacts-of-ai-on-women/",
+      "publisher": "Citizen Lab",
+      "feedId": "citizenlab",
+      "feedKind": "research",
+      "published": "2026-12-22T19:47:48.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 58,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Technical or research work",
+            "delta": 15
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": true
+      }
+    },
+    {
       "title": "The Citizen Lab at 25: Impact Report",
       "url": "https://citizenlab.ca/cl-25-impact-report/",
       "publisher": "Citizen Lab",
@@ -368,37 +455,6 @@
       "feedId": "privacyinternational",
       "feedKind": "research",
       "published": "2026-11-19T12:26:34.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 50,
-        "reasons": [
-          {
-            "label": "Research organisation",
-            "delta": 25
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 25
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": true
-      }
-    },
-    {
-      "title": "Jon Penney Delivers Testimony to the House of Commons Sub-Committee on International Human Rights",
-      "url": "https://citizenlab.ca/jon-penney-delivers-testimony-to-the-house-of-commons-sub-committee-on-international-human-rights/",
-      "publisher": "Citizen Lab",
-      "feedId": "citizenlab",
-      "feedKind": "research",
-      "published": "2026-11-16T18:33:54.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
@@ -578,6 +634,189 @@
       }
     },
     {
+      "title": "EFF to 8th Circuit: South Dakota Law Criminalizing Online Abortion Speech is Unlawful and Unconstitutional",
+      "url": "https://www.eff.org/deeplinks/2026/12/eff-8th-circuit-south-dakota-law-criminalizing-online-abortion-speech-unlawful-and",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-22T22:04:26.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 49,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Court or legal record",
+            "delta": 13
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Section 702: Reauthorized But Still Needs a Warrant Requirement",
+      "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-22T21:32:12.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 46,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Documents or records",
+            "delta": 10
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+      "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-22T18:51:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 53,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Court or legal record",
+            "delta": 13
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Quantified claim",
+            "delta": 7
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+      "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-22T18:14:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+      "url": "https://therecord.media/uk-labor-party-data-breach",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-22T17:39:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
       "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
       "publisher": "The Record",
@@ -628,119 +867,6 @@
           {
             "label": "Published in the last two days",
             "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
-      "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-22T14:15:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 17,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          },
-          {
-            "label": "Hedged language",
-            "delta": -8
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "AI agents used in hacking campaign targeting US, European defense industries",
-      "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-22T12:19:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 35,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Documents or records",
-            "delta": 10
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
-      "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-22T11:55:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 36,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
-          },
-          {
-            "label": "Quantified claim",
-            "delta": 7
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          },
-          {
-            "label": "Hedged language",
-            "delta": -4
           }
         ],
         "corroborating": 0,
@@ -1161,74 +1287,12 @@
       }
     },
     {
-      "title": "Just the Links: Giving You Control Over AI Overviews",
-      "url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-12-14T17:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 22,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "Defending the defenders: Access Now’s Digital Security Helpline",
       "url": "https://www.accessnow.org/digital-security-helpline-protects-journalists/?pk_campaign=feed&pk_kwd=digital-security-helpline-protects-journalists",
       "publisher": "Access Now",
       "feedId": "accessnow",
       "feedKind": "advocacy",
       "published": "2026-12-14T09:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 22,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Who's Watching AI? We Are. Tell Your AI: We Say Hi.",
-      "url": "https://www.eff.org/deeplinks/2026/12/tell-your-ai-we-say-hi",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-12-11T20:27:49.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
@@ -1843,37 +1907,6 @@
       "feedId": "citizenlab",
       "feedKind": "research",
       "published": "2026-11-25T18:54:06.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 29,
-        "reasons": [
-          {
-            "label": "Research organisation",
-            "delta": 25
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Who Does AI Listen To?",
-      "url": "https://citizenlab.ca/who-does-ai-listen-to/",
-      "publisher": "Citizen Lab",
-      "feedId": "citizenlab",
-      "feedKind": "research",
-      "published": "2026-11-23T14:49:29.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",

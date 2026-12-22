@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T16:23:11.600Z",
+  "checkedAt": "2026-12-22T22:13:05.971Z",
   "fixtures": {
     "total": 20,
     "correct": 20,
@@ -8,10 +8,21 @@
   },
   "live": {
     "items": 60,
-    "tagged": 7,
-    "summaryOnly": 1,
-    "summaryOnlyShare": 0.143,
+    "tagged": 8,
+    "summaryOnly": 2,
+    "summaryOnlyShare": 0.25,
     "examples": [
+      {
+        "codes": [
+          "P04"
+        ],
+        "publisher": "Citizen Lab",
+        "title": "EU Plenary Debate on AdFection",
+        "matched": [
+          "spyware",
+          "mercenary"
+        ]
+      },
       {
         "codes": [
           "P04"
@@ -26,5 +37,5 @@
     "feedsOk": 10,
     "feeds": 10
   },
-  "hash": "0c76dd17a1c874a8"
+  "hash": "8ccc1d1e6b87b704"
 }
