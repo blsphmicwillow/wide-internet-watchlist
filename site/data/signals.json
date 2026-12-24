@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T11:44:34.250Z",
+  "generatedAt": "2026-12-24T18:58:49.876Z",
   "snapshot": true,
-  "hash": "79ebb2d677f117ed",
+  "hash": "151f336aaba759a8",
   "watcher": {
     "threshold": 50,
     "read": 60,
     "cleared": 12,
-    "median": 32
+    "median": 33
   },
   "publishers": [
     {
@@ -181,7 +181,7 @@
       ],
       "matchIn": "title",
       "watcher": {
-        "score": 59,
+        "score": 55,
         "reasons": [
           {
             "label": "Research organisation",
@@ -194,10 +194,6 @@
           {
             "label": "Practice matched",
             "delta": 10
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -562,6 +558,49 @@
       }
     },
     {
+      "title": "Meeting the Moment: Standing Up to Online Intimidation",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-24T17:16:02.000Z",
+      "codes": [
+        "P03"
+      ],
+      "matched": [
+        "censorship"
+      ],
+      "matchIn": "summary",
+      "watcher": {
+        "score": 33,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Practice matched",
+            "delta": 10
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          },
+          {
+            "label": "Tag matched in summary only",
+            "delta": -5
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "Download our Teacher's Guide to Facial Recognition in Schools: UK Edition",
       "url": "https://privacyinternational.org/report/5904/download-our-teachers-guide-facial-recognition-schools-uk-edition",
       "publisher": "Privacy International",
@@ -673,12 +712,43 @@
       }
     },
     {
+      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+      "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-24T15:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
       "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
       "publisher": "The Record",
       "feedId": "therecord",
       "feedKind": "news",
-      "published": "2026-12-24T00:00:00.000Z",
+      "published": "2026-12-24T09:30:00.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
@@ -824,45 +894,6 @@
           {
             "label": "Published in the last two days",
             "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Suspected scam compound boss extradited to US from Japan",
-      "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-23T15:20:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 30,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 13
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          },
-          {
-            "label": "Hedged language",
-            "delta": -8
           }
         ],
         "corroborating": 0,
@@ -1122,15 +1153,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 22,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -1162,37 +1193,6 @@
           {
             "label": "Documents or records",
             "delta": 10
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
-      "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-12-16T20:20:49.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 22,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
           },
           {
             "label": "Published this month",
