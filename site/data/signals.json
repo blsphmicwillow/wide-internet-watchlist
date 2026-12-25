@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T23:37:15.501Z",
+  "generatedAt": "2026-12-25T20:41:31.504Z",
   "snapshot": true,
-  "hash": "df64dc72a653c88e",
+  "hash": "db919f2f84971965",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -463,7 +463,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 54,
+        "score": 50,
         "reasons": [
           {
             "label": "Research organisation",
@@ -472,10 +472,6 @@
           {
             "label": "Court or legal record",
             "delta": 25
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -712,6 +708,37 @@
       }
     },
     {
+      "title": "Meeting the Moment: A Global Fight for a Free Internet",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-25T17:01:59.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 28,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
       "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
       "publisher": "The Record",
@@ -784,15 +811,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 22,
         "reasons": [
           {
             "label": "Established newsroom",
             "delta": 15
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -815,15 +842,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 28,
+        "score": 25,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -846,7 +873,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 45,
+        "score": 42,
         "reasons": [
           {
             "label": "Established newsroom",
@@ -857,8 +884,8 @@
             "delta": 20
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -881,7 +908,7 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 36,
+        "score": 33,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -892,8 +919,8 @@
             "delta": 8
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -1056,15 +1083,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 22,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -1087,15 +1114,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 22,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 0,
@@ -1158,41 +1185,6 @@
           {
             "label": "Advocacy organisation",
             "delta": 18
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "California’s Incarcerated Youth Need Access to Technology as Law Requires",
-      "url": "https://www.eff.org/press/releases/californias-incarcerated-youth-need-access-technology-law-requires",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-12-17T08:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 32,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Documents or records",
-            "delta": 10
           },
           {
             "label": "Published this month",
@@ -1919,15 +1911,11 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 29,
+        "score": 25,
         "reasons": [
           {
             "label": "Research organisation",
             "delta": 25
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
           }
         ],
         "corroborating": 0,
