@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T20:12:54.054Z",
+  "generatedAt": "2026-12-27T13:41:13.996Z",
   "snapshot": true,
-  "hash": "e5fd4804419e9637",
+  "hash": "cdef652c2af2a8b2",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -708,6 +708,72 @@
       }
     },
     {
+      "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-27T11:48:05.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 28,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "40c3 - Sources and Materials",
+      "url": "https://noyb.eu/en/40c3-sources-and-materials",
+      "publisher": "noyb",
+      "feedId": "noyb",
+      "feedKind": "litigation",
+      "published": "2026-12-27T11:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 40,
+        "reasons": [
+          {
+            "label": "Litigation outlet",
+            "delta": 22
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "Meeting the Moment: Reclaiming Control of Your Data",
       "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
       "publisher": "EFF",
@@ -1150,41 +1216,6 @@
           {
             "label": "Advocacy organisation",
             "delta": 18
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
-      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
-      "publisher": "EFF",
-      "feedId": "eff",
-      "feedKind": "advocacy",
-      "published": "2026-12-17T21:52:28.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 35,
-        "reasons": [
-          {
-            "label": "Advocacy organisation",
-            "delta": 18
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 13
           },
           {
             "label": "Published this month",
@@ -2129,37 +2160,6 @@
           {
             "label": "Court or legal record",
             "delta": 25
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Open Letter: Civil society coalition urges EU to kill the cookie banner!",
-      "url": "https://noyb.eu/en/open-letter-civil-society-coalition-urges-eu-kill-cookie-banner",
-      "publisher": "noyb",
-      "feedId": "noyb",
-      "feedKind": "litigation",
-      "published": "2026-09-10T05:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 42,
-        "reasons": [
-          {
-            "label": "Litigation outlet",
-            "delta": 22
-          },
-          {
-            "label": "Regulatory finding",
-            "delta": 20
           }
         ],
         "corroborating": 0,
