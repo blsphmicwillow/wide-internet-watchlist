@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T02:01:48.012Z",
+  "generatedAt": "2026-12-30T09:36:29.974Z",
   "snapshot": true,
-  "hash": "2d6cc689638a4824",
+  "hash": "1bfd2705ae420a31",
   "watcher": {
     "threshold": 50,
     "read": 60,
-    "cleared": 11,
-    "median": 30
+    "cleared": 7,
+    "median": 29
   },
   "publishers": [
     {
@@ -36,19 +36,19 @@
     {
       "publisher": "noyb",
       "kind": "litigation",
-      "items": 12,
-      "cleared": 4
+      "items": 0,
+      "cleared": 0
     },
     {
       "publisher": "Privacy International",
       "kind": "research",
-      "items": 9,
+      "items": 10,
       "cleared": 1
     },
     {
       "publisher": "Amnesty International",
       "kind": "advocacy",
-      "items": 0,
+      "items": 11,
       "cleared": 0
     },
     {
@@ -206,97 +206,6 @@
       }
     },
     {
-      "title": "noyb win: German DPA finds microtargeting by major political parties illegal",
-      "url": "https://noyb.eu/en/noyb-win-german-dpa-finds-microtargeting-major-political-parties-illegal",
-      "publisher": "noyb",
-      "feedId": "noyb",
-      "feedKind": "litigation",
-      "published": "2026-10-21T05:00:00.000Z",
-      "codes": [
-        "P06"
-      ],
-      "matched": [
-        "microtarget",
-        "manipulat",
-        "targeting"
-      ],
-      "matchIn": "title",
-      "watcher": {
-        "score": 57,
-        "reasons": [
-          {
-            "label": "Litigation outlet",
-            "delta": 22
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 25
-          },
-          {
-            "label": "Practice matched",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": true
-      }
-    },
-    {
-      "title": "Privacy win: Norwegian Authority fines Microsoft’s Xandr € 8.5 Million",
-      "url": "https://noyb.eu/en/privacy-win-norwegian-authority-fines-microsofts-xandr-eur-85-million",
-      "publisher": "noyb",
-      "feedId": "noyb",
-      "feedKind": "litigation",
-      "published": "2026-10-12T05:15:00.000Z",
-      "codes": [
-        "P07"
-      ],
-      "matched": [
-        "adtech",
-        "personal data",
-        "privacy",
-        "tracking"
-      ],
-      "matchIn": "title",
-      "watcher": {
-        "score": 72,
-        "reasons": [
-          {
-            "label": "Litigation outlet",
-            "delta": 22
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 25
-          },
-          {
-            "label": "Practice matched",
-            "delta": 10
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
-          },
-          {
-            "label": "Quantified claim",
-            "delta": 7
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": true
-      }
-    },
-    {
       "title": "Submissions to Canada’s House of Commons Standing Committee on the Status of Women: Study on the Impacts of AI on Women, Girls, and 2SLGBTQIA+ Individuals",
       "url": "https://citizenlab.ca/submissions-to-standing-committee-on-the-status-of-women-study-on-the-impacts-of-ai-on-women/",
       "publisher": "Citizen Lab",
@@ -375,41 +284,6 @@
       }
     },
     {
-      "title": "noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon",
-      "url": "https://noyb.eu/en/noyb-takes-luxembourgish-and-austrian-dpas-court-shielding-amazon",
-      "publisher": "noyb",
-      "feedId": "noyb",
-      "feedKind": "litigation",
-      "published": "2026-12-15T06:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 51,
-        "reasons": [
-          {
-            "label": "Litigation outlet",
-            "delta": 22
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 25
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": true
-      }
-    },
-    {
       "title": "Kate Robertson Delivers Testimony to the Senate Committee on National Security, Defence and Veterans Affairs",
       "url": "https://citizenlab.ca/kate-robertson-delivers-testimony-to-the-senate-committee-on-national-security-defence-and-veterans-affairs/",
       "publisher": "Citizen Lab",
@@ -460,45 +334,6 @@
           {
             "label": "Court or legal record",
             "delta": 25
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": true
-      }
-    },
-    {
-      "title": "noyb win: French electronics retailer Fnac Darty fined €7 million",
-      "url": "https://noyb.eu/en/noyb-win-french-electronics-retailer-fnac-darty-fined-eu7-million",
-      "publisher": "noyb",
-      "feedId": "noyb",
-      "feedKind": "litigation",
-      "published": "2026-10-29T10:47:23.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 62,
-        "reasons": [
-          {
-            "label": "Litigation outlet",
-            "delta": 22
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 25
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
-          },
-          {
-            "label": "Quantified claim",
-            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -635,6 +470,42 @@
       "feedId": "privacyinternational",
       "feedKind": "research",
       "published": "2026-11-09T14:33:14.000Z",
+      "codes": [
+        "P01"
+      ],
+      "matched": [
+        "facial recognition",
+        "facial"
+      ],
+      "matchIn": "title",
+      "watcher": {
+        "score": 35,
+        "reasons": [
+          {
+            "label": "Research organisation",
+            "delta": 25
+          },
+          {
+            "label": "Practice matched",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Mapping Facial Recognition in Schools",
+      "url": "https://privacyinternational.org/explainer/5885/mapping-facial-recognition-schools",
+      "publisher": "Privacy International",
+      "feedId": "privacyinternational",
+      "feedKind": "research",
+      "published": "2026-11-09T13:35:34.000Z",
       "codes": [
         "P01"
       ],
@@ -890,6 +761,37 @@
       }
     },
     {
+      "title": "Global: Likely unlawful US military attack threatens to further deteriorate the rights of the Cuban people",
+      "url": "https://www.amnesty.org/en/latest/news/2026/12/global-el-ataque-militar-de-estados-unidos-contra-cuba-probablemente-ilicito-amenaza-con-deteriorar-aun-mas-los-derechos-del-pueblo-cubano/",
+      "publisher": "Amnesty International",
+      "feedId": "amnesty",
+      "feedKind": "advocacy",
+      "published": "2026-12-28T22:15:56.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 28,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
       "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
       "publisher": "EFF",
@@ -921,21 +823,25 @@
       }
     },
     {
-      "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
-      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
-      "publisher": "EFF",
-      "feedId": "eff",
+      "title": "Japan: Cruel executions ignore lessons of past injustice",
+      "url": "https://www.amnesty.org/en/latest/news/2026/12/japan-cruel-executions-ignore-lessons-of-past-injustice/",
+      "publisher": "Amnesty International",
+      "feedId": "amnesty",
       "feedKind": "advocacy",
-      "published": "2026-12-27T11:48:05.000Z",
+      "published": "2026-12-28T09:00:40.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 35,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
+          },
+          {
+            "label": "Regulatory finding",
+            "delta": 10
           },
           {
             "label": "Published this week",
@@ -952,25 +858,21 @@
       }
     },
     {
-      "title": "40c3 - Sources and Materials",
-      "url": "https://noyb.eu/en/40c3-sources-and-materials",
-      "publisher": "noyb",
-      "feedId": "noyb",
-      "feedKind": "litigation",
-      "published": "2026-12-27T11:00:00.000Z",
+      "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
+      "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+      "publisher": "EFF",
+      "feedId": "eff",
+      "feedKind": "advocacy",
+      "published": "2026-12-27T11:48:05.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 37,
+        "score": 25,
         "reasons": [
           {
-            "label": "Litigation outlet",
-            "delta": 22
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
+            "label": "Advocacy organisation",
+            "delta": 18
           },
           {
             "label": "Published this week",
@@ -1193,6 +1095,68 @@
       }
     },
     {
+      "title": "Daria Apakhonchich, designated as a “foreign agent” in Russia: “I became an ‘enemy of the people’ because of my professional work”",
+      "url": "https://www.amnesty.org/en/latest/news/2026/12/daria-apakhonchich-designated-as-a-foreign-agent-in-russia-i-became-an-enemy-of-the-people-because-of-my-professional-work/",
+      "publisher": "Amnesty International",
+      "feedId": "amnesty",
+      "feedKind": "advocacy",
+      "published": "2026-12-22T19:18:17.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 22,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Zambia: Authorities must uphold detainees’ rights and ensure safety and access to health care",
+      "url": "https://www.amnesty.org/en/latest/news/2026/12/zambia-detainees-rights/",
+      "publisher": "Amnesty International",
+      "feedId": "amnesty",
+      "feedKind": "advocacy",
+      "published": "2026-12-22T16:31:55.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 22,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "In This Challenge, We All Win",
       "url": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win",
       "publisher": "EFF",
@@ -1212,6 +1176,243 @@
           {
             "label": "Published this month",
             "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Libya: At least 10 men forcibly disappeared are at risk of execution",
+      "url": "https://www.amnesty.org/en/latest/news/2026/12/libya-at-least-10-men-forcibly-disappeared-are-at-risk-of-execution/",
+      "publisher": "Amnesty International",
+      "feedId": "amnesty",
+      "feedKind": "advocacy",
+      "published": "2026-12-21T12:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 30,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Afghanistan: Taliban must halt forced evictions in Kabul’s predominantly Shia-Hazara neighbourhood",
+      "url": "https://www.amnesty.org/en/latest/news/2026/12/afghanistan-taliban-must-halt-forced-evictions-in-kabul/",
+      "publisher": "Amnesty International",
+      "feedId": "amnesty",
+      "feedKind": "advocacy",
+      "published": "2026-12-21T09:56:27.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 22,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Ecuador: Women searchers of missing persons face state abandonment",
+      "url": "https://www.amnesty.org/en/latest/news/2026/12/ecuador-mujeres-buscadoras-de-personas-desaparecidas-se-enfrentan-a-abandono-estatal/",
+      "publisher": "Amnesty International",
+      "feedId": "amnesty",
+      "feedKind": "advocacy",
+      "published": "2026-12-18T01:11:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 18,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          },
+          {
+            "label": "Hedged language",
+            "delta": -4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "El Salvador: The Bukele administration must end the state of exception that perpetuates arbitrary detentions and a justice system without safeguards",
+      "url": "https://www.amnesty.org/en/latest/news/2026/12/el-salvador-el-gobierno-de-bukele-debe-poner-fin-al-regimen-de-excepcion-que-perpetua-las-detenciones-arbitrarias-y-un-sistema-de-justicia-sin-garantias/",
+      "publisher": "Amnesty International",
+      "feedId": "amnesty",
+      "feedKind": "advocacy",
+      "published": "2026-12-17T21:44:09.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 22,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Venezuela: ICC arrest warrants bring victims one step closer to justice",
+      "url": "https://www.amnesty.org/en/latest/news/2026/12/venezuela-icc-arrest-warrants-bring-victims-one-step-closer-to-justice/",
+      "publisher": "Amnesty International",
+      "feedId": "amnesty",
+      "feedKind": "advocacy",
+      "published": "2026-12-17T20:41:13.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 35,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Court or legal record",
+            "delta": 13
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Amnesty International briefing to the UN Security Council on the situation in Gaza",
+      "url": "https://www.amnesty.org/en/latest/news/2026/12/amnesty-international-briefing-to-the-un-security-council-on-the-situation-in-gaza/",
+      "publisher": "Amnesty International",
+      "feedId": "amnesty",
+      "feedKind": "advocacy",
+      "published": "2026-12-17T17:01:17.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 22,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Saudi Arabia: Authorities continue to execute people for alleged crimes committed as children, as Shia minority bears brunt",
+      "url": "https://www.amnesty.org/en/latest/news/2026/12/saudi-arabia-authorities-continue-to-execute-people-for-alleged-crimes-committed-as-children/",
+      "publisher": "Amnesty International",
+      "feedId": "amnesty",
+      "feedKind": "advocacy",
+      "published": "2026-12-17T13:57:59.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 28,
+        "reasons": [
+          {
+            "label": "Advocacy organisation",
+            "delta": 18
+          },
+          {
+            "label": "Regulatory finding",
+            "delta": 10
+          },
+          {
+            "label": "Published this month",
+            "delta": 4
+          },
+          {
+            "label": "Hedged language",
+            "delta": -4
           }
         ],
         "corroborating": 0,
@@ -1796,37 +1997,6 @@
       }
     },
     {
-      "title": "GDPRhub Academy: noyb launches GDPR learning platform",
-      "url": "https://noyb.eu/en/gdprhub-academy-noyb-launches-gdpr-learning-platform",
-      "publisher": "noyb",
-      "feedId": "noyb",
-      "feedKind": "litigation",
-      "published": "2026-12-01T10:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 26,
-        "reasons": [
-          {
-            "label": "Litigation outlet",
-            "delta": 22
-          },
-          {
-            "label": "Published this month",
-            "delta": 4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
       "title": "Protopterus: New Windows malware targets Azerbaijani civil society – technical report",
       "url": "https://www.accessnow.org/publication/azerbaijan-malware-tech-report/",
       "publisher": "Access Now",
@@ -1972,196 +2142,6 @@
         "gate": false,
         "cleared": false
       }
-    },
-    {
-      "title": "AI training platform Outlier illegally surveils European platform workers",
-      "url": "https://noyb.eu/en/ai-training-platform-outlier-illegally-surveils-european-platform-workers",
-      "publisher": "noyb",
-      "feedId": "noyb",
-      "feedKind": "litigation",
-      "published": "2026-10-27T06:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 42,
-        "reasons": [
-          {
-            "label": "Litigation outlet",
-            "delta": 22
-          },
-          {
-            "label": "Documents or records",
-            "delta": 20
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": false
-      }
-    },
-    {
-      "title": "AI: EU Member States approve “digital expropriation” for AI companies",
-      "url": "https://noyb.eu/en/ai-eu-member-states-approve-digital-expropriation-europeans-ai-companies",
-      "publisher": "noyb",
-      "feedId": "noyb",
-      "feedKind": "litigation",
-      "published": "2026-10-23T10:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 22,
-        "reasons": [
-          {
-            "label": "Litigation outlet",
-            "delta": 22
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Annual Report 2025 out now!",
-      "url": "https://noyb.eu/en/annual-report-2025-out-now",
-      "publisher": "noyb",
-      "feedId": "noyb",
-      "feedKind": "litigation",
-      "published": "2026-10-13T07:29:34.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 40,
-        "reasons": [
-          {
-            "label": "Litigation outlet",
-            "delta": 22
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 25
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
-          },
-          {
-            "label": "Promotional framing",
-            "delta": -15
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Ranking: Who in the EU Parliament fights for your privacy – and who for Big Tech?!",
-      "url": "https://noyb.eu/en/ranking-who-eu-parliament-fights-your-privacy-and-who-big-tech",
-      "publisher": "noyb",
-      "feedId": "noyb",
-      "feedKind": "litigation",
-      "published": "2026-10-12T04:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 42,
-        "reasons": [
-          {
-            "label": "Litigation outlet",
-            "delta": 22
-          },
-          {
-            "label": "Regulatory finding",
-            "delta": 20
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": false
-      }
-    },
-    {
-      "title": "AI: EU Member States plan “digital expropriation” of Europeans in the interest of AI companies",
-      "url": "https://noyb.eu/en/ai-eu-member-states-plan-digital-expropriation-europeans-interest-ai-companies",
-      "publisher": "noyb",
-      "feedId": "noyb",
-      "feedKind": "litigation",
-      "published": "2026-09-21T04:06:31.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 42,
-        "reasons": [
-          {
-            "label": "Litigation outlet",
-            "delta": 22
-          },
-          {
-            "label": "Documents or records",
-            "delta": 20
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": false
-      }
-    },
-    {
-      "title": "SCHUFA insists on shadow database. noyb lawsuit now certain",
-      "url": "https://noyb.eu/en/schufa-insists-shadow-database-noyb-lawsuit-now-certain",
-      "publisher": "noyb",
-      "feedId": "noyb",
-      "feedKind": "litigation",
-      "published": "2026-09-10T06:31:49.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 47,
-        "reasons": [
-          {
-            "label": "Litigation outlet",
-            "delta": 22
-          },
-          {
-            "label": "Court or legal record",
-            "delta": 25
-          }
-        ],
-        "corroborating": 0,
-        "documentary": true,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": true,
-        "cleared": false
-      }
     }
   ],
   "feeds": [
@@ -2192,8 +2172,9 @@
     {
       "id": "noyb",
       "publisher": "noyb",
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 0,
+      "error": "The operation timed out."
     },
     {
       "id": "privacyinternational",
