@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T17:49:29.591Z",
+  "generatedAt": "2026-12-30T23:48:57.410Z",
   "snapshot": true,
-  "hash": "d0dcc6c0becb6d8a",
+  "hash": "fde4f88350755f58",
   "watcher": {
     "threshold": 50,
     "read": 60,
-    "cleared": 11,
+    "cleared": 12,
     "median": 30
   },
   "publishers": [
@@ -25,7 +25,7 @@
       "publisher": "The Record",
       "kind": "news",
       "items": 5,
-      "cleared": 0
+      "cleared": 1
     },
     {
       "publisher": "Access Now",
@@ -285,6 +285,41 @@
           {
             "label": "Quantified claim",
             "delta": 7
+          }
+        ],
+        "corroborating": 0,
+        "documentary": true,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": true,
+        "cleared": true
+      }
+    },
+    {
+      "title": "Rhode Island cancels New Year court dates after cyberattack",
+      "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-30T19:55:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 50,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Court or legal record",
+            "delta": 25
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
           }
         ],
         "corroborating": 0,
@@ -661,6 +696,111 @@
       }
     },
     {
+      "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+      "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-30T22:00:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+      "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-30T20:52:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 53,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Court or legal record",
+            "delta": 13
+          },
+          {
+            "label": "Named figures",
+            "delta": 8
+          },
+          {
+            "label": "Quantified claim",
+            "delta": 7
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
+      "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+      "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+      "publisher": "The Record",
+      "feedId": "therecord",
+      "feedKind": "news",
+      "published": "2026-12-30T18:30:00.000Z",
+      "codes": [],
+      "matched": [],
+      "matchIn": "title",
+      "watcher": {
+        "score": 25,
+        "reasons": [
+          {
+            "label": "Established newsroom",
+            "delta": 15
+          },
+          {
+            "label": "Published in the last two days",
+            "delta": 10
+          }
+        ],
+        "corroborating": 0,
+        "documentary": false,
+        "promotional": false,
+        "submitted": false,
+        "limited": false,
+        "gate": false,
+        "cleared": false
+      }
+    },
+    {
       "title": "Meeting the Moment and Building the Future in 2027",
       "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-and-building-future-2027",
       "publisher": "EFF",
@@ -702,103 +842,6 @@
       "feedId": "therecord",
       "feedKind": "news",
       "published": "2026-12-30T13:15:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
-      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-30T13:00:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 21,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          },
-          {
-            "label": "Hedged language",
-            "delta": -4
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
-      "url": "https://therecord.media/wyoming-state-government-cyberattacks",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-29T21:19:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 25,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
-      "url": "https://therecord.media/playstation-privacy-policy-ai",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-29T19:45:00.000Z",
       "codes": [],
       "matched": [],
       "matchIn": "title",
@@ -870,45 +913,6 @@
           {
             "label": "Advocacy organisation",
             "delta": 18
-          },
-          {
-            "label": "Published in the last two days",
-            "delta": 10
-          }
-        ],
-        "corroborating": 0,
-        "documentary": false,
-        "promotional": false,
-        "submitted": false,
-        "limited": false,
-        "gate": false,
-        "cleared": false
-      }
-    },
-    {
-      "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
-      "url": "https://therecord.media/starlink-hack-vienna-students",
-      "publisher": "The Record",
-      "feedId": "therecord",
-      "feedKind": "news",
-      "published": "2026-12-29T16:45:00.000Z",
-      "codes": [],
-      "matched": [],
-      "matchIn": "title",
-      "watcher": {
-        "score": 40,
-        "reasons": [
-          {
-            "label": "Established newsroom",
-            "delta": 15
-          },
-          {
-            "label": "Named figures",
-            "delta": 8
-          },
-          {
-            "label": "Quantified claim",
-            "delta": 7
           },
           {
             "label": "Published in the last two days",
@@ -1094,15 +1098,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 25,
+        "score": 22,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           }
         ],
         "corroborating": 0,
