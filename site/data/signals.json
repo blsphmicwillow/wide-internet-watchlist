@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T15:29:41.857Z",
+  "generatedAt": "2026-12-31T21:58:53.304Z",
   "snapshot": true,
-  "hash": "d6fd334d7bd84d9e",
+  "hash": "f678535770a1f0f4",
   "watcher": {
     "threshold": 50,
     "read": 60,
@@ -525,7 +525,7 @@
       ],
       "matchIn": "summary",
       "watcher": {
-        "score": 30,
+        "score": 27,
         "reasons": [
           {
             "label": "Advocacy organisation",
@@ -536,8 +536,8 @@
             "delta": 10
           },
           {
-            "label": "Published this week",
-            "delta": 7
+            "label": "Published this month",
+            "delta": 4
           },
           {
             "label": "Tag matched in summary only",
@@ -865,15 +865,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 28,
+        "score": 25,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
@@ -896,15 +896,15 @@
       "matched": [],
       "matchIn": "title",
       "watcher": {
-        "score": 28,
+        "score": 25,
         "reasons": [
           {
             "label": "Advocacy organisation",
             "delta": 18
           },
           {
-            "label": "Published in the last two days",
-            "delta": 10
+            "label": "Published this week",
+            "delta": 7
           }
         ],
         "corroborating": 0,
